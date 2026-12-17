@@ -67,9 +67,12 @@
     /// <summary>Raised after "save as" stored the file under a new name.</summary>
     [Parameter] public EventCallback<string> Renamed { get; set; }
 
-    private static readonly RenderFragment<string> MarkdownPreview = text => @<MudMarkdown Value="@text" OverrideTypo="SmallerHeadings" />;
+    private static readonly RenderFragment<string> MarkdownPreview = text => @<MudMarkdown Value="@text" Props="MarkdownProps" />;
 
     // MudMarkdown maps "#" to Typo.h1 (poster size); document headings read better three steps smaller.
+    // MudBlazor.Markdown 9.x takes this via Props.Heading, not as a parameter of its own.
+    private static readonly MudMarkdownProps MarkdownProps = new() { Heading = { OverrideTypo = SmallerHeadings } };
+
     private static Typo SmallerHeadings(Typo typo) => typo switch
     {
         Typo.h1 => Typo.h4,
