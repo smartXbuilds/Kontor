@@ -1,26 +1,16 @@
 ﻿@inherits LayoutComponentBase
-@implements IDisposable
-@inject KeyboardPreferenceService KeyboardPreference
 
 <MudThemeProvider Theme="@_theme" IsDarkMode="_isDarkMode" />
 <MudPopoverProvider />
 <MudDialogProvider />
 <MudSnackbarProvider />
-@if (KeyboardPreference.Enabled)
-{
-    <MudKeyboardHost ShowValuePreview="true" ShowBackdrop="true" />
-}
 <MudLayout>
     <MudAppBar Elevation="1">
         <MudIconButton Icon="@Icons.Material.Filled.Menu" Color="Color.Inherit" Edge="Edge.Start" OnClick="@((e) => DrawerToggle())" />
-        <MudText Typo="Typo.h5" Class="ml-3">@Locals.AppTitle</MudText>
+        <MudLink Href="/" Typo="Typo.h5" Color="Color.Inherit" Underline="Underline.None" Class="ml-3">@Locals.AppTitle</MudLink>
         <MudSpacer />
         <CultureSelector />
         <MudIconButton Icon="@(DarkLightModeButtonIcon)" Color="Color.Inherit" OnClick="@DarkModeToggle" />
-        <MudMenu Icon="@Icons.Material.Filled.MoreVert" Color="Color.Inherit"
-                 AnchorOrigin="Origin.BottomRight" TransformOrigin="Origin.TopRight">
-            <MudMenuItem Icon="@Icons.Material.Filled.Settings" Href="/settings">@Locals.NavSettings</MudMenuItem>
-        </MudMenu>
     </MudAppBar>
     <MudDrawer id="nav-drawer" @bind-Open="_drawerOpen" ClipMode="DrawerClipMode.Always" Elevation="2">
         <NavMenu />
@@ -38,7 +28,7 @@
 </div>
 
 @code {
-    private bool _drawerOpen = true;
+    private bool _drawerOpen = false;
     private bool _isDarkMode = true;
     private MudTheme? _theme = null;
 
@@ -52,21 +42,6 @@
             PaletteDark = _darkPalette,
             LayoutProperties = new LayoutProperties()
         };
-
-        KeyboardPreference.OnChange += StateHasChanged;
-    }
-
-    protected override async Task OnAfterRenderAsync(bool firstRender)
-    {
-        if (firstRender)
-        {
-            await KeyboardPreference.InitializeAsync();
-        }
-    }
-
-    public void Dispose()
-    {
-        KeyboardPreference.OnChange -= StateHasChanged;
     }
 
     private void DrawerToggle()

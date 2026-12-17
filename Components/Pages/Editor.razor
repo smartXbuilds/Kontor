@@ -1,0 +1,178 @@
+@page "/edit"
+@implements IAsyncDisposable
+@inject DocumentStore Store
+@inject NavigationManager Navigation
+@inject IDialogService DialogService
+@inject ISnackbar Snackbar
+
+<PageTitle>@(_isDirty ? "● " : "")@(_fileName ?? Locals.PageTitleEditor) – Kontor</PageTitle>
+
+<NavigationLock ConfirmExternalNavigation="@_isDirty" OnBeforeInternalNavigation="ConfirmLeaveAsync" />
+
+<MudStack Row="true" AlignItems="AlignItems.Center" Spacing="1" Class="mb-2">
+    <MudIconButton Icon="@Icons.Material.Filled.ArrowBack" Href="/" title="@Locals.EditorBack" />
+    <MudIcon Icon="@DocumentKinds.Icon(_kind)" Color="@DocumentKinds.Color(_kind)" />
+    <MudText Typo="Typo.h6">@_fileName</MudText>
+    @if (_isDirty)
+    {
+        <MudChip T="string" Size="Size.Small" Color="Color.Warning" Variant="Variant.Text">@Locals.EditorUnsaved</MudChip>
+    }
+</MudStack>
+
+@if (_error != null)
+{
+    <MudAlert Severity="Severity.Error">@_error</MudAlert>
+}
+else if (_infos != null)
+{
+    <div class="kontor-editor">
+        @switch (_kind)
+        {
+            case DocumentKind.Document:
+                <MudExDocumentEditor FileDisplayInfos="_infos" AllowLocalSave="false"
+                                     SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
+                break;
+            case DocumentKind.Spreadsheet:
+                <MudExSpreadsheetEditor FileDisplayInfos="_infos" AllowLocalSave="false"
+                                        SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
+                break;
+            case DocumentKind.Presentation:
+                <MudExSlideEditor FileDisplayInfos="_infos" AllowLocalSave="false"
+                                  SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
+                break;
+            case DocumentKind.Notebook:
+                <MudExNotebookEditor FileDisplayInfos="_infos" AllowLocalSave="false"
+                                     SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
+                break;
+        }
+    </div>
+}
+
+@code {
+    [SupplyParameterFromQuery(Name = "file")]
+    public string? File { get; set; }
+
+    private string? _fileName;
+    private DocumentKind _kind;
+    private StoredFileInfos? _infos;
+    private string? _error;
+    private bool _isDirty;
+    private string? _navigateAfterSave;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        // After "save as" the URL is updated to the new name; the editor already shows that file.
+        if (File == _fileName)
+            return;
+
+        await DisposeContentAsync();
+        _error = null;
+        _fileName = File;
+        _kind = File is null ? DocumentKind.Unknown : DocumentKinds.FromFileName(File);
+
+        if (File is null || !DocumentStore.IsValidName(File) || !Store.Exists(File))
+        {
+            _error = string.Format(Locals.EditorNotFound, File);
+            return;
+        }
+
+        _infos = new StoredFileInfos(File, await Store.ReadAsync(File));
+    }
+
+    /// <summary>
+    /// Takes over every save of the editor: writes to the documents folder instead of a local download.
+    /// "Save as", export of a copy and saving in another format ask for a file name first.
+    /// </summary>
+    private async Task OnSaveRequestedAsync(MudExFileSaveRequest request)
+    {
+        var target = _fileName!;
+        if (request.SaveAs || request.IsCopy)
+        {
+            var extension = Path.GetExtension(request.Content.FileName);
+            var name = await DialogService.PromptAsync(
+                request.IsCopy ? Locals.EditorSaveCopy : Locals.EditorSaveAs,
+                string.Format(Locals.EditorSaveAsPrompt, extension),
+                initialValue: Path.GetFileNameWithoutExtension(request.Content.FileName),
+                buttonOkText: Locals.ButtonSave, buttonCancelText: Locals.ButtonCancel,
+                canConfirm: n => DocumentStore.IsValidName(n + extension));
+            if (string.IsNullOrWhiteSpace(name))
+            {
+                request.Cancel = true;
+                return;
+            }
+
+            target = name.Trim() + extension;
+            if (target != _fileName && Store.Exists(target))
+            {
+                var overwrite = await DialogService.ShowMessageBoxAsync(Locals.EditorSaveAs,
+                    string.Format(Locals.EditorOverwriteConfirm, target),
+                    yesText: Locals.EditorOverwrite, cancelText: Locals.ButtonCancel);
+                if (overwrite != true)
+                {
+                    request.Cancel = true;
+                    return;
+                }
+            }
+        }
+
+        try
+        {
+            if (request.Content.Stream.CanSeek)
+                request.Content.Stream.Position = 0;
+            await Store.SaveAsync(target, request.Content.Stream);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            Snackbar.Add(string.Format(Locals.EditorSaveFailed, ex.Message), Severity.Error);
+            request.Cancel = true;
+            return;
+        }
+
+        request.Handled = true;
+        if (request.IsCopy)
+        {
+            Snackbar.Add(string.Format(Locals.EditorSaved, target), Severity.Success);
+        }
+        else if (target != _fileName)
+        {
+            _fileName = target;
+            _kind = DocumentKinds.FromFileName(target);
+            _navigateAfterSave = $"edit?file={Uri.EscapeDataString(target)}";
+        }
+    }
+
+    private Task OnSavedAsync(MudExFileSavedEventArgs args)
+    {
+        Snackbar.Add(string.Format(Locals.EditorSaved, _fileName), Severity.Success);
+        if (_navigateAfterSave is { } url)
+        {
+            _navigateAfterSave = null;
+            // The editor marked the document clean before Saved, so the NavigationLock does not ask.
+            Navigation.NavigateTo(url, replace: true);
+        }
+        return Task.CompletedTask;
+    }
+
+    private void OnDirtyChanged(bool dirty) => _isDirty = dirty;
+
+    private async Task ConfirmLeaveAsync(LocationChangingContext context)
+    {
+        if (!_isDirty)
+            return;
+
+        var leave = await DialogService.ShowMessageBoxAsync(Locals.EditorUnsaved,
+            string.Format(Locals.EditorLeaveConfirm, _fileName),
+            yesText: Locals.EditorDiscard, cancelText: Locals.ButtonCancel);
+        if (leave != true)
+            context.PreventNavigation();
+    }
+
+    private async Task DisposeContentAsync()
+    {
+        if (_infos?.ContentStream is { } stream)
+            await stream.DisposeAsync();
+        _infos = null;
+    }
+
+    public async ValueTask DisposeAsync() => await DisposeContentAsync();
+}

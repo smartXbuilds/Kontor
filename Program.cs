@@ -1,7 +1,8 @@
 using MudBlazor.Services;
 using Kontor.Components;
 using Microsoft.AspNetCore.Localization;
-using MudKeyboard.Extensions;
+using MudBlazor.Extensions;
+using Kontor.Services;
 using OpenTelemetry;
 using OpenTelemetry.Exporter;
 using OpenTelemetry.Logs;
@@ -21,11 +22,12 @@ var builder = WebApplication.CreateBuilder(args);
 // Add MudBlazor services
 builder.Services.AddMudServices();
 
-// On-screen keyboard (MudKeyboard): global docked keyboard, attaches to every
-// editable field by default (KeyboardAttachMode.AllInputs). See MainLayout.razor
-// for the <MudKeyboardHost /> placement.
-builder.Services.AddMudKeyboard();
-builder.Services.AddScoped<Kontor.Services.KeyboardPreferenceService>();
+// MudBlazor.Extensions: provides the office editors (document, spreadsheet, slides, notebook)
+builder.Services.AddMudExtensions();
+
+// File storage for the office documents (plain files in a folder, see Kontor:DocumentsPath)
+builder.Services.Configure<KontorOptions>(builder.Configuration.GetSection(KontorOptions.SectionName));
+builder.Services.AddSingleton<DocumentStore>();
 
 // Localization: RESX-backed UI strings (see Resources/Locals.resx), switched via
 // the Culture/Set cookie endpoint below — no IStringLocalizer, no client-side i18n JS.
@@ -72,9 +74,12 @@ var app = builder.Build();
 
 app.UseRequestLocalization(new RequestLocalizationOptions
 {
-    DefaultRequestCulture = new RequestCulture("en-US"),
+    DefaultRequestCulture = new RequestCulture("de-DE"),
     SupportedCultures = supportedCultures,
-    SupportedUICultures = supportedCultures
+    SupportedUICultures = supportedCultures,
+    // Only the culture cookie (set by CultureSelector) counts; the browser's Accept-Language is
+    // ignored so the app stays German unless switched explicitly.
+    RequestCultureProviders = [new CookieRequestCultureProvider()]
 });
 
 // Configure the HTTP request pipeline.
@@ -88,6 +93,10 @@ app.UseStatusCodePagesWithReExecute("/not-found", createScopeForStatusCodePages:
 
 app.UseHttpsRedirection();
 
+
+// Required by MudBlazor.Extensions on Blazor Server: hands the IJSRuntime to its JS import helper.
+// Note: it is stored in a static field, which is fine for a single-user app.
+app.Use(MudExWebApp.MudExMiddleware);
 
 app.UseAntiforgery();
 

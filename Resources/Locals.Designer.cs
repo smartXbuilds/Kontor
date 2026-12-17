@@ -55,62 +55,76 @@ namespace Kontor.Resources
 
         public static string NavHome => ResourceManager.GetString("NavHome", resourceCulture)!;
 
-        public static string NavCounter => ResourceManager.GetString("NavCounter", resourceCulture)!;
-
-        public static string NavWeather => ResourceManager.GetString("NavWeather", resourceCulture)!;
-
         public static string PageTitleHome => ResourceManager.GetString("PageTitleHome", resourceCulture)!;
 
-        public static string PageTitleCounter => ResourceManager.GetString("PageTitleCounter", resourceCulture)!;
+        public static string PageTitleEditor => ResourceManager.GetString("PageTitleEditor", resourceCulture)!;
 
-        public static string PageTitleWeather => ResourceManager.GetString("PageTitleWeather", resourceCulture)!;
+        public static string ButtonCancel => ResourceManager.GetString("ButtonCancel", resourceCulture)!;
 
-        public static string HomeGreeting => ResourceManager.GetString("HomeGreeting", resourceCulture)!;
+        public static string ButtonCreate => ResourceManager.GetString("ButtonCreate", resourceCulture)!;
 
-        public static string HomeWelcome => ResourceManager.GetString("HomeWelcome", resourceCulture)!;
+        public static string ButtonOk => ResourceManager.GetString("ButtonOk", resourceCulture)!;
 
-        public static string CounterHeading => ResourceManager.GetString("CounterHeading", resourceCulture)!;
+        public static string ButtonSave => ResourceManager.GetString("ButtonSave", resourceCulture)!;
 
-        public static string CounterCurrentCount => ResourceManager.GetString("CounterCurrentCount", resourceCulture)!;
+        public static string KindDocument => ResourceManager.GetString("KindDocument", resourceCulture)!;
 
-        public static string CounterClickMe => ResourceManager.GetString("CounterClickMe", resourceCulture)!;
+        public static string KindSpreadsheet => ResourceManager.GetString("KindSpreadsheet", resourceCulture)!;
 
-        public static string WeatherHeading => ResourceManager.GetString("WeatherHeading", resourceCulture)!;
+        public static string KindPresentation => ResourceManager.GetString("KindPresentation", resourceCulture)!;
 
-        public static string WeatherDescription => ResourceManager.GetString("WeatherDescription", resourceCulture)!;
+        public static string KindNotebook => ResourceManager.GetString("KindNotebook", resourceCulture)!;
 
-        public static string WeatherColumnDate => ResourceManager.GetString("WeatherColumnDate", resourceCulture)!;
+        public static string HomeNew => ResourceManager.GetString("HomeNew", resourceCulture)!;
 
-        public static string WeatherColumnTempC => ResourceManager.GetString("WeatherColumnTempC", resourceCulture)!;
+        public static string HomeUpload => ResourceManager.GetString("HomeUpload", resourceCulture)!;
 
-        public static string WeatherColumnTempF => ResourceManager.GetString("WeatherColumnTempF", resourceCulture)!;
+        public static string HomeSearch => ResourceManager.GetString("HomeSearch", resourceCulture)!;
 
-        public static string WeatherColumnSummary => ResourceManager.GetString("WeatherColumnSummary", resourceCulture)!;
+        public static string HomeColumnName => ResourceManager.GetString("HomeColumnName", resourceCulture)!;
 
-        public static string WeatherSortBy => ResourceManager.GetString("WeatherSortBy", resourceCulture)!;
+        public static string HomeColumnModified => ResourceManager.GetString("HomeColumnModified", resourceCulture)!;
 
-        public static string KeyboardDemoHeading => ResourceManager.GetString("KeyboardDemoHeading", resourceCulture)!;
+        public static string HomeColumnSize => ResourceManager.GetString("HomeColumnSize", resourceCulture)!;
 
-        public static string KeyboardDemoDescription => ResourceManager.GetString("KeyboardDemoDescription", resourceCulture)!;
+        public static string HomeRename => ResourceManager.GetString("HomeRename", resourceCulture)!;
 
-        public static string KeyboardDemoFieldLabel => ResourceManager.GetString("KeyboardDemoFieldLabel", resourceCulture)!;
+        public static string HomeDelete => ResourceManager.GetString("HomeDelete", resourceCulture)!;
 
-        public static string NavSettings => ResourceManager.GetString("NavSettings", resourceCulture)!;
+        public static string HomeDeleteConfirm => ResourceManager.GetString("HomeDeleteConfirm", resourceCulture)!;
 
-        public static string PageTitleSettings => ResourceManager.GetString("PageTitleSettings", resourceCulture)!;
+        public static string HomeEmpty => ResourceManager.GetString("HomeEmpty", resourceCulture)!;
 
-        public static string SettingsHeading => ResourceManager.GetString("SettingsHeading", resourceCulture)!;
+        public static string HomeFolder => ResourceManager.GetString("HomeFolder", resourceCulture)!;
 
-        public static string SettingsKeyboardLabel => ResourceManager.GetString("SettingsKeyboardLabel", resourceCulture)!;
+        public static string HomeNamePrompt => ResourceManager.GetString("HomeNamePrompt", resourceCulture)!;
 
-        public static string SettingsKeyboardDescription => ResourceManager.GetString("SettingsKeyboardDescription", resourceCulture)!;
+        public static string HomeUnsupported => ResourceManager.GetString("HomeUnsupported", resourceCulture)!;
 
-        public static string NavCalendar => ResourceManager.GetString("NavCalendar", resourceCulture)!;
+        public static string HomeUploaded => ResourceManager.GetString("HomeUploaded", resourceCulture)!;
 
-        public static string PageTitleCalendar => ResourceManager.GetString("PageTitleCalendar", resourceCulture)!;
+        public static string EditorBack => ResourceManager.GetString("EditorBack", resourceCulture)!;
 
-        public static string CalendarHeading => ResourceManager.GetString("CalendarHeading", resourceCulture)!;
+        public static string EditorUnsaved => ResourceManager.GetString("EditorUnsaved", resourceCulture)!;
 
-        public static string CalendarDescription => ResourceManager.GetString("CalendarDescription", resourceCulture)!;
+        public static string EditorNotFound => ResourceManager.GetString("EditorNotFound", resourceCulture)!;
+
+        public static string EditorSaveAs => ResourceManager.GetString("EditorSaveAs", resourceCulture)!;
+
+        public static string EditorSaveCopy => ResourceManager.GetString("EditorSaveCopy", resourceCulture)!;
+
+        public static string EditorSaveAsPrompt => ResourceManager.GetString("EditorSaveAsPrompt", resourceCulture)!;
+
+        public static string EditorOverwrite => ResourceManager.GetString("EditorOverwrite", resourceCulture)!;
+
+        public static string EditorOverwriteConfirm => ResourceManager.GetString("EditorOverwriteConfirm", resourceCulture)!;
+
+        public static string EditorSaved => ResourceManager.GetString("EditorSaved", resourceCulture)!;
+
+        public static string EditorSaveFailed => ResourceManager.GetString("EditorSaveFailed", resourceCulture)!;
+
+        public static string EditorLeaveConfirm => ResourceManager.GetString("EditorLeaveConfirm", resourceCulture)!;
+
+        public static string EditorDiscard => ResourceManager.GetString("EditorDiscard", resourceCulture)!;
     }
 }

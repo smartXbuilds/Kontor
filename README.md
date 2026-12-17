@@ -1,6 +1,48 @@
 # Kontor
 
-Blazor Server Template (.NET 10, MudBlazor 9).
+Private Office-Suite auf Basis von Blazor Server (.NET 10), MudBlazor 9 und den
+Office-Editoren aus [MudBlazor.Extensions](https://github.com/fgilde/MudBlazor.Extensions) (MIT).
+
+| Editor | Komponente | Formate |
+|---|---|---|
+| Dokument | `MudExDocumentEditor` | docx, doc, rtf, odt, md |
+| Tabelle | `MudExSpreadsheetEditor` | xlsx, csv |
+| Präsentation | `MudExSlideEditor` | pptx |
+| Notizbuch | `MudExNotebookEditor` | mxnb |
+
+## Starten
+
+```bash
+dotnet run --launch-profile http   # http://localhost:5018
+```
+
+## Dokumentenordner
+
+Die Dateien liegen als normale Dateien in einem Ordner, damit sie auch ohne Kontor
+nutzbar bleiben (Backup, Sync, Öffnen mit LibreOffice usw.).
+
+- Konfiguration: `Kontor:DocumentsPath` in `appsettings.json`, oder per Umgebungsvariable
+  `Kontor__DocumentsPath` (`~` wird zum Home-Ordner aufgelöst)
+- Standard (leer): `<Dokumente>/Kontor` des Benutzers
+- Löschen verschiebt die Datei nach `.trash/` im Dokumentenordner
+- Gespeichert wird über eine temporäre Datei, die anschließend die alte Datei ersetzt.
+  Ein abgebrochenes Speichern hinterlässt also keine halb geschriebene Datei.
+
+## Aufbau
+
+- `Services/DocumentStore.cs`: Dateiablage (Liste, Lesen, Speichern, Neu, Hochladen, Umbenennen, Löschen)
+- `Services/DocumentKind.cs`: Zuordnung Dateiendung → Editor
+- `Components/Pages/Home.razor`: Dateiliste
+- `Components/Pages/Editor.razor`: `/edit?file=<name>`. Wählt den Editor und übernimmt jedes
+  Speichern über `SaveRequested` (lokale Downloads sind abgeschaltet). „Speichern unter“
+  und Export fragen nach einem Dateinamen.
+
+## Bekannte Grenzen / nächste Schritte
+
+- Keine Anmeldung: nur lokal bzw. im vertrauenswürdigen Netz betreiben
+- Keine Unterordner im Dokumentenordner
+- Die Editoren (Ribbon) sind englisch; MudBlazor.Extensions lokalisiert über einen eigenen Localizer
+- Kein gemeinsames Bearbeiten durch mehrere Personen
 
 ## OpenTelemetry (lokale Auswertung)
 

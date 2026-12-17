@@ -59,96 +59,117 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="AppTitle" xml:space="preserve">
-    <value>Anwendung</value>
+    <value>Kontor</value>
   </data>
   <data name="NavHome" xml:space="preserve">
-    <value>Startseite</value>
-  </data>
-  <data name="NavCounter" xml:space="preserve">
-    <value>Zähler</value>
-  </data>
-  <data name="NavWeather" xml:space="preserve">
-    <value>Wetter</value>
+    <value>Dateien</value>
   </data>
   <data name="PageTitleHome" xml:space="preserve">
-    <value>Startseite</value>
+    <value>Dateien – Kontor</value>
   </data>
-  <data name="PageTitleCounter" xml:space="preserve">
-    <value>Zähler</value>
+  <data name="PageTitleEditor" xml:space="preserve">
+    <value>Editor</value>
   </data>
-  <data name="PageTitleWeather" xml:space="preserve">
-    <value>Wetter</value>
+  <data name="ButtonCancel" xml:space="preserve">
+    <value>Abbrechen</value>
   </data>
-  <data name="HomeGreeting" xml:space="preserve">
-    <value>Hallo, Welt!</value>
+  <data name="ButtonCreate" xml:space="preserve">
+    <value>Erstellen</value>
   </data>
-  <data name="HomeWelcome" xml:space="preserve">
-    <value>Willkommen in deiner neuen App, powered by MudBlazor und dem .NET 10 Template!</value>
+  <data name="ButtonOk" xml:space="preserve">
+    <value>OK</value>
   </data>
-  <data name="CounterHeading" xml:space="preserve">
-    <value>Zähler</value>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>Speichern</value>
   </data>
-  <data name="CounterCurrentCount" xml:space="preserve">
-    <value>Aktueller Zählerstand: {0}</value>
+  <data name="KindDocument" xml:space="preserve">
+    <value>Dokument</value>
   </data>
-  <data name="CounterClickMe" xml:space="preserve">
-    <value>Klick mich</value>
+  <data name="KindSpreadsheet" xml:space="preserve">
+    <value>Tabelle</value>
   </data>
-  <data name="WeatherHeading" xml:space="preserve">
-    <value>Wettervorhersage</value>
+  <data name="KindPresentation" xml:space="preserve">
+    <value>Präsentation</value>
   </data>
-  <data name="WeatherDescription" xml:space="preserve">
-    <value>Diese Komponente zeigt, wie Daten vom Server abgerufen werden.</value>
+  <data name="KindNotebook" xml:space="preserve">
+    <value>Notizbuch</value>
   </data>
-  <data name="WeatherColumnDate" xml:space="preserve">
-    <value>Datum</value>
+  <data name="HomeNew" xml:space="preserve">
+    <value>Neu: {0}</value>
   </data>
-  <data name="WeatherColumnTempC" xml:space="preserve">
-    <value>Temp. (°C)</value>
+  <data name="HomeUpload" xml:space="preserve">
+    <value>Hochladen</value>
   </data>
-  <data name="WeatherColumnTempF" xml:space="preserve">
-    <value>Temp. (°F)</value>
+  <data name="HomeSearch" xml:space="preserve">
+    <value>Suchen</value>
   </data>
-  <data name="WeatherColumnSummary" xml:space="preserve">
-    <value>Zusammenfassung</value>
+  <data name="HomeColumnName" xml:space="preserve">
+    <value>Name</value>
   </data>
-  <data name="WeatherSortBy" xml:space="preserve">
-    <value>Sortieren nach</value>
+  <data name="HomeColumnModified" xml:space="preserve">
+    <value>Geändert</value>
   </data>
-  <data name="KeyboardDemoHeading" xml:space="preserve">
-    <value>Onscreen-Tastatur</value>
+  <data name="HomeColumnSize" xml:space="preserve">
+    <value>Größe</value>
   </data>
-  <data name="KeyboardDemoDescription" xml:space="preserve">
-    <value>Fokussiere das Feld unten, um die andockbare Onscreen-Tastatur (MudKeyboard) auszuprobieren. Sie wird automatisch an jedes editierbare Feld angehängt.</value>
+  <data name="HomeRename" xml:space="preserve">
+    <value>Umbenennen</value>
   </data>
-  <data name="KeyboardDemoFieldLabel" xml:space="preserve">
-    <value>Hier ausprobieren</value>
+  <data name="HomeDelete" xml:space="preserve">
+    <value>Löschen</value>
   </data>
-  <data name="NavSettings" xml:space="preserve">
-    <value>Einstellungen</value>
+  <data name="HomeDeleteConfirm" xml:space="preserve">
+    <value>"{0}" in den Papierkorb-Ordner verschieben?</value>
   </data>
-  <data name="PageTitleSettings" xml:space="preserve">
-    <value>Einstellungen</value>
+  <data name="HomeEmpty" xml:space="preserve">
+    <value>Noch keine Dokumente. Erstelle ein neues oder lade eine Datei hoch.</value>
   </data>
-  <data name="SettingsHeading" xml:space="preserve">
-    <value>Einstellungen</value>
+  <data name="HomeFolder" xml:space="preserve">
+    <value>Dokumentenordner</value>
   </data>
-  <data name="SettingsKeyboardLabel" xml:space="preserve">
-    <value>Onscreen-Tastatur</value>
+  <data name="HomeNamePrompt" xml:space="preserve">
+    <value>Dateiname (ohne Endung):</value>
   </data>
-  <data name="SettingsKeyboardDescription" xml:space="preserve">
-    <value>Zeigt eine andockbare Onscreen-Tastatur an, sobald ein Eingabefeld fokussiert wird.</value>
+  <data name="HomeUnsupported" xml:space="preserve">
+    <value>"{0}" ist kein unterstützter Dateityp.</value>
   </data>
-  <data name="NavCalendar" xml:space="preserve">
-    <value>Kalender</value>
+  <data name="HomeUploaded" xml:space="preserve">
+    <value>"{0}" hochgeladen.</value>
   </data>
-  <data name="PageTitleCalendar" xml:space="preserve">
-    <value>Kalender</value>
+  <data name="EditorBack" xml:space="preserve">
+    <value>Zurück zu den Dateien</value>
   </data>
-  <data name="CalendarHeading" xml:space="preserve">
-    <value>Kalender</value>
+  <data name="EditorUnsaved" xml:space="preserve">
+    <value>Ungespeicherte Änderungen</value>
   </data>
-  <data name="CalendarDescription" xml:space="preserve">
-    <value>Diese Komponente zeigt Heron.MudCalendar mit einigen Beispielterminen.</value>
+  <data name="EditorNotFound" xml:space="preserve">
+    <value>Die Datei "{0}" wurde nicht gefunden.</value>
+  </data>
+  <data name="EditorSaveAs" xml:space="preserve">
+    <value>Speichern unter</value>
+  </data>
+  <data name="EditorSaveCopy" xml:space="preserve">
+    <value>Kopie speichern</value>
+  </data>
+  <data name="EditorSaveAsPrompt" xml:space="preserve">
+    <value>Dateiname (die Endung {0} wird angehängt):</value>
+  </data>
+  <data name="EditorOverwrite" xml:space="preserve">
+    <value>Überschreiben</value>
+  </data>
+  <data name="EditorOverwriteConfirm" xml:space="preserve">
+    <value>"{0}" existiert bereits. Überschreiben?</value>
+  </data>
+  <data name="EditorSaved" xml:space="preserve">
+    <value>"{0}" gespeichert.</value>
+  </data>
+  <data name="EditorSaveFailed" xml:space="preserve">
+    <value>Speichern fehlgeschlagen: {0}</value>
+  </data>
+  <data name="EditorLeaveConfirm" xml:space="preserve">
+    <value>"{0}" hat ungespeicherte Änderungen. Verlassen und verwerfen?</value>
+  </data>
+  <data name="EditorDiscard" xml:space="preserve">
+    <value>Verwerfen</value>
   </data>
 </root>

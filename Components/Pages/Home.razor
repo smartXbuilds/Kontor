@@ -1,69 +1,191 @@
 ﻿@page "/"
+@inject DocumentStore Store
+@inject NavigationManager Navigation
+@inject IDialogService DialogService
+@inject ISnackbar Snackbar
 
 <PageTitle>@Locals.PageTitleHome</PageTitle>
 
-<MudText Typo="Typo.h3" GutterBottom="true">@Locals.HomeGreeting</MudText>
-<MudText Class="mb-8">@Locals.HomeWelcome</MudText>
+<MudStack Row="true" AlignItems="AlignItems.Center" Wrap="Wrap.Wrap" Spacing="2" Class="mb-4">
+    @foreach (var kind in NewKinds)
+    {
+        <MudButton Variant="Variant.Filled" Color="@DocumentKinds.Color(kind)"
+                   StartIcon="@DocumentKinds.Icon(kind)" OnClick="@(() => CreateAsync(kind))">
+            @NewLabel(kind)
+        </MudButton>
+    }
+    <MudSpacer />
+    <MudFileUpload T="IReadOnlyList<IBrowserFile>" FilesChanged="UploadAsync" Accept="@Accept" MaximumFileCount="20">
+        <CustomContent>
+            <MudButton Variant="Variant.Outlined" StartIcon="@Icons.Material.Filled.Upload"
+                       OnClick="@context.OpenFilePickerAsync">
+                @Locals.HomeUpload
+            </MudButton>
+        </CustomContent>
+        <SelectedTemplate />
+    </MudFileUpload>
+</MudStack>
 
-<MudAlert Severity="Severity.Normal" ContentAlignment="HorizontalAlignment.Start">
-    You can find documentation and examples on our website here:
-    <MudLink Href="https://mudblazor.com" Target="_blank" Typo="Typo.body2" Color="Color.Primary">
-        <b>www.mudblazor.com</b>
-    </MudLink>
-</MudAlert>
+<MudTable T="StoredDocument" Items="@Filtered" Hover="true" Dense="true" Elevation="1"
+          OnRowClick="@(e => Open(e.Item!))" RowStyle="cursor: pointer;">
+    <ToolBarContent>
+        <MudChipSet T="DocumentKind?" @bind-SelectedValue="_filter" SelectionMode="SelectionMode.ToggleSelection">
+            @foreach (var kind in NewKinds)
+            {
+                <MudChip T="DocumentKind?" Value="@kind" Icon="@DocumentKinds.Icon(kind)" Color="@DocumentKinds.Color(kind)"
+                         Variant="Variant.Outlined">@KindLabel(kind)</MudChip>
+            }
+        </MudChipSet>
+        <MudSpacer />
+        <MudTextField @bind-Value="_search" Placeholder="@Locals.HomeSearch" Adornment="Adornment.Start"
+                      AdornmentIcon="@Icons.Material.Filled.Search" Immediate="true" Clearable="true" Class="mt-0" />
+    </ToolBarContent>
+    <HeaderContent>
+        <MudTh Style="width: 48px;"></MudTh>
+        <MudTh><MudTableSortLabel T="StoredDocument" SortBy="d => d.Name">@Locals.HomeColumnName</MudTableSortLabel></MudTh>
+        <MudTh><MudTableSortLabel T="StoredDocument" SortBy="d => d.LastModified" InitialDirection="SortDirection.Descending">@Locals.HomeColumnModified</MudTableSortLabel></MudTh>
+        <MudTh Style="text-align: right;"><MudTableSortLabel T="StoredDocument" SortBy="d => d.Size">@Locals.HomeColumnSize</MudTableSortLabel></MudTh>
+        <MudTh Style="width: 96px;"></MudTh>
+    </HeaderContent>
+    <RowTemplate>
+        <MudTd><MudIcon Icon="@DocumentKinds.Icon(context.Kind)" Color="@DocumentKinds.Color(context.Kind)" /></MudTd>
+        <MudTd>@context.Name</MudTd>
+        <MudTd>@context.LastModified.ToString("g")</MudTd>
+        <MudTd Style="text-align: right;">@FormatSize(context.Size)</MudTd>
+        <MudTd @onclick:stopPropagation="true">
+            <MudIconButton Icon="@Icons.Material.Filled.DriveFileRenameOutline" Size="Size.Small"
+                           title="@Locals.HomeRename" OnClick="@(() => RenameAsync(context))" />
+            <MudIconButton Icon="@Icons.Material.Filled.Delete" Size="Size.Small" Color="Color.Error"
+                           title="@Locals.HomeDelete" OnClick="@(() => DeleteAsync(context))" />
+        </MudTd>
+    </RowTemplate>
+    <NoRecordsContent>
+        <MudText Class="pa-4">@Locals.HomeEmpty</MudText>
+    </NoRecordsContent>
+</MudTable>
 
-<br />
-<MudText Typo="Typo.h5" GutterBottom="true">@Locals.KeyboardDemoHeading</MudText>
-<MudText Typo="Typo.body2" Class="mb-4">@Locals.KeyboardDemoDescription</MudText>
-<MudTextField @bind-Value="_keyboardDemoText" Label="@Locals.KeyboardDemoFieldLabel"
-              Variant="Variant.Outlined" Immediate="true" Class="mb-8" />
-
-<br />
-<MudText Typo="Typo.h5" GutterBottom="true">Interactivity in this Template</MudText>
-<br />
-<MudText Typo="Typo.body2">
-    When you opt for the "Global" Interactivity Location, <br />
-    the render modes are defined in App.razor and consequently apply to all child components.<br />
-    In this case, providers are globally set in the MainLayout.<br />
-    <br />
-    On the other hand, if you choose the "Per page/component" Interactivity Location,<br />
-    it is necessary to include the <br />
-    <br />
-    &lt;MudPopoverProvider /&gt; <br />
-    &lt;MudDialogProvider /&gt; <br />
-    &lt;MudSnackbarProvider /&gt; <br />
-    <br />
-    components on every interactive page.<br />
-    <br />
-    If a render mode is not specified for a page, it defaults to Server-Side Rendering (SSR),<br />
-    similar to this page. While MudBlazor allows pages to be rendered in SSR,<br />
-    please note that interactive features, such as buttons and dropdown menus, will not be functional.
-</MudText>
-
-<br />
-<MudText Typo="Typo.h5" GutterBottom="true">What's New in Blazor with the Release of .NET 10</MudText>
-<br />
-
-<MudText Typo="Typo.h6" GutterBottom="true">Prerendering</MudText>
-<MudText Typo="Typo.body2" GutterBottom="true">
-    If you're exploring the features of .NET 10 Blazor,<br /> you might be pleasantly surprised to learn that each page is prerendered on the server,<br /> regardless of the selected render mode.<br /><br />
-    This means that you'll need to inject all necessary services on the server,<br /> even when opting for the wasm (WebAssembly) render mode.<br /><br />
-    This prerendering functionality is crucial to ensuring that WebAssembly mode feels fast and responsive,<br /> especially when it comes to initial page load times.<br /><br />
-    For more information on how to detect prerendering and leverage the RenderContext, you can refer to the following link:
-    <MudLink Href="https://github.com/dotnet/aspnetcore/issues/51468#issuecomment-1783568121" Target="_blank" Typo="Typo.body2" Color="Color.Primary">
-        More details
-    </MudLink>
-</MudText>
-
-<br />
-<MudText Typo="Typo.h6" GutterBottom="true">InteractiveAuto</MudText>
-<MudText Typo="Typo.body2">
-    A discussion on how to achieve this can be found here:
-    <MudLink Href="https://github.com/dotnet/aspnetcore/issues/51468#issue-1950424116" Target="_blank" Typo="Typo.body2" Color="Color.Primary">
-        More details
-    </MudLink>
+<MudText Typo="Typo.caption" Class="mud-text-secondary mt-2 d-block">
+    @Locals.HomeFolder: @Store.RootPath
 </MudText>
 
 @code {
-    private string _keyboardDemoText = string.Empty;
+    private static readonly DocumentKind[] NewKinds =
+        [DocumentKind.Document, DocumentKind.Spreadsheet, DocumentKind.Presentation, DocumentKind.Notebook];
+
+    private const long MaxUploadSize = 200 * 1024 * 1024;
+    private static readonly string Accept = string.Join(",", DocumentKinds.SupportedExtensions);
+
+    private IReadOnlyList<StoredDocument> _documents = [];
+    private DocumentKind? _filter;
+    private string? _search;
+
+    private IEnumerable<StoredDocument> Filtered => _documents
+        .Where(d => _filter is null || d.Kind == _filter)
+        .Where(d => string.IsNullOrWhiteSpace(_search) || d.Name.Contains(_search, StringComparison.CurrentCultureIgnoreCase));
+
+    protected override void OnInitialized() => Reload();
+
+    private void Reload() => _documents = Store.List();
+
+    private void Open(StoredDocument document) =>
+        Navigation.NavigateTo($"edit?file={Uri.EscapeDataString(document.Name)}");
+
+    private async Task CreateAsync(DocumentKind kind)
+    {
+        var extension = DocumentKinds.DefaultExtension(kind);
+        var name = await DialogService.PromptAsync(NewLabel(kind), Locals.HomeNamePrompt,
+            initialValue: KindLabel(kind),
+            buttonOkText: Locals.ButtonCreate, buttonCancelText: Locals.ButtonCancel,
+            canConfirm: n => DocumentStore.IsValidName(n + extension));
+        if (string.IsNullOrWhiteSpace(name))
+            return;
+
+        var fileName = await Store.CreateAsync(kind, name.Trim());
+        Navigation.NavigateTo($"edit?file={Uri.EscapeDataString(fileName)}");
+    }
+
+    private async Task UploadAsync(IReadOnlyList<IBrowserFile>? files)
+    {
+        if (files is null)
+            return;
+
+        foreach (var file in files)
+        {
+            if (DocumentKinds.FromFileName(file.Name) == DocumentKind.Unknown)
+            {
+                Snackbar.Add(string.Format(Locals.HomeUnsupported, file.Name), Severity.Warning);
+                continue;
+            }
+
+            try
+            {
+                await using var stream = file.OpenReadStream(MaxUploadSize);
+                var stored = await Store.ImportAsync(file.Name, stream);
+                Snackbar.Add(string.Format(Locals.HomeUploaded, stored), Severity.Success);
+            }
+            catch (Exception ex) when (ex is IOException or ArgumentException)
+            {
+                Snackbar.Add($"{file.Name}: {ex.Message}", Severity.Error);
+            }
+        }
+        Reload();
+    }
+
+    private async Task RenameAsync(StoredDocument document)
+    {
+        var extension = Path.GetExtension(document.Name);
+        var name = await DialogService.PromptAsync(Locals.HomeRename, Locals.HomeNamePrompt,
+            initialValue: Path.GetFileNameWithoutExtension(document.Name),
+            buttonOkText: Locals.ButtonOk, buttonCancelText: Locals.ButtonCancel,
+            canConfirm: n => DocumentStore.IsValidName(n + extension));
+        if (string.IsNullOrWhiteSpace(name))
+            return;
+
+        try
+        {
+            Store.Rename(document.Name, name.Trim() + extension);
+            Reload();
+        }
+        catch (Exception ex) when (ex is IOException or ArgumentException)
+        {
+            Snackbar.Add(ex.Message, Severity.Error);
+        }
+    }
+
+    private async Task DeleteAsync(StoredDocument document)
+    {
+        var confirmed = await DialogService.ShowMessageBoxAsync(Locals.HomeDelete,
+            string.Format(Locals.HomeDeleteConfirm, document.Name),
+            yesText: Locals.HomeDelete, cancelText: Locals.ButtonCancel);
+        if (confirmed != true)
+            return;
+
+        try
+        {
+            Store.Delete(document.Name);
+            Reload();
+        }
+        catch (IOException ex)
+        {
+            Snackbar.Add(ex.Message, Severity.Error);
+        }
+    }
+
+    private static string KindLabel(DocumentKind kind) => kind switch
+    {
+        DocumentKind.Document => Locals.KindDocument,
+        DocumentKind.Spreadsheet => Locals.KindSpreadsheet,
+        DocumentKind.Presentation => Locals.KindPresentation,
+        DocumentKind.Notebook => Locals.KindNotebook,
+        _ => kind.ToString(),
+    };
+
+    private static string NewLabel(DocumentKind kind) => string.Format(Locals.HomeNew, KindLabel(kind));
+
+    private static string FormatSize(long bytes) => bytes switch
+    {
+        < 1024 => $"{bytes} B",
+        < 1024 * 1024 => $"{bytes / 1024.0:0.#} KB",
+        _ => $"{bytes / (1024.0 * 1024):0.#} MB",
+    };
 }
