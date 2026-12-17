@@ -30,7 +30,7 @@
           OnRowClick="@(e => Open(e.Item!))" RowStyle="cursor: pointer;">
     <ToolBarContent>
         <MudChipSet T="DocumentKind?" @bind-SelectedValue="_filter" SelectionMode="SelectionMode.ToggleSelection">
-            @foreach (var kind in NewKinds)
+            @foreach (var kind in FilterKinds)
             {
                 <MudChip T="DocumentKind?" Value="@kind" Icon="@DocumentKinds.Icon(kind)" Color="@DocumentKinds.Color(kind)"
                          Variant="Variant.Outlined">@KindLabel(kind)</MudChip>
@@ -71,6 +71,8 @@
 @code {
     private static readonly DocumentKind[] NewKinds =
         [DocumentKind.Document, DocumentKind.Spreadsheet, DocumentKind.Presentation, DocumentKind.Notebook];
+
+    private static readonly DocumentKind[] FilterKinds = [.. NewKinds, DocumentKind.Pdf];
 
     private const long MaxUploadSize = 200 * 1024 * 1024;
     private static readonly string Accept = string.Join(",", DocumentKinds.SupportedExtensions);
@@ -177,6 +179,7 @@
         DocumentKind.Spreadsheet => Locals.KindSpreadsheet,
         DocumentKind.Presentation => Locals.KindPresentation,
         DocumentKind.Notebook => Locals.KindNotebook,
+        DocumentKind.Pdf => Locals.KindPdf,
         _ => kind.ToString(),
     };
 

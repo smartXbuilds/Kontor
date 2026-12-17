@@ -73,6 +73,8 @@ namespace Kontor.Resources
 
         public static string KindPresentation => ResourceManager.GetString("KindPresentation", resourceCulture)!;
 
+        public static string KindPdf => ResourceManager.GetString("KindPdf", resourceCulture)!;
+
         public static string KindNotebook => ResourceManager.GetString("KindNotebook", resourceCulture)!;
 
         public static string HomeNew => ResourceManager.GetString("HomeNew", resourceCulture)!;

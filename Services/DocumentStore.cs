@@ -38,6 +38,12 @@ public sealed class DocumentStore
 
     public bool Exists(string name) => File.Exists(PathOf(name));
 
+    /// <summary>URL of the read-only file endpoint (see Program.cs).</summary>
+    public static string UrlOf(string name) => "files/" + Uri.EscapeDataString(name);
+
+    public FileStream OpenRead(string name) =>
+        new(PathOf(name), FileMode.Open, FileAccess.Read, FileShare.ReadWrite, 81920, useAsync: true);
+
     public async Task<MemoryStream> ReadAsync(string name, CancellationToken ct = default)
     {
         var bytes = await File.ReadAllBytesAsync(PathOf(name), ct);

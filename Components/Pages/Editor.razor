@@ -44,6 +44,10 @@ else if (_infos != null)
                 <MudExNotebookEditor FileDisplayInfos="_infos" AllowLocalSave="false"
                                      SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
                 break;
+            case DocumentKind.Pdf:
+                @* Read-only viewer (Gotho.BlazorPdf, shipped with MudBlazor.Extensions) *@
+                <MudExFileDisplayPdf FileDisplayInfos="_infos" />
+                break;
         }
     </div>
 }
@@ -76,7 +80,9 @@ else if (_infos != null)
             return;
         }
 
-        _infos = new StoredFileInfos(File, await Store.ReadAsync(File));
+        _infos = _kind == DocumentKind.Pdf
+            ? StoredFileInfos.FromUrl(File)
+            : StoredFileInfos.FromContent(File, await Store.ReadAsync(File));
     }
 
     /// <summary>

@@ -106,6 +106,19 @@ app.MapRazorComponents<App>()
 
 // Sets the ASP.NET Core culture cookie and redirects back; UseRequestLocalization
 // picks it up on the next request. Called by CultureSelector.razor.
+// Read-only access to the documents folder, used by the PDF viewer (and later for downloads).
+// No authentication: like the rest of the app, only run it on a trusted network.
+app.MapGet("files/{name}", (string name, DocumentStore store) =>
+    DocumentStore.IsValidName(name) && store.Exists(name)
+        ? Results.File(store.OpenRead(name), DocumentKinds.ContentType(name), enableRangeProcessing: true)
+        : Results.NotFound());
+
+// Workaround: Gotho.BlazorPdf sets pdf.js' workerSrc to "./pdf.worker-<version>.min.mjs". Loaded via
+// MudBlazor.Extensions this resolves against the page, not _content/Gotho.BlazorPdf/, so pdf.js falls back
+// to slow main-thread parsing. Redirect it to the real file.
+app.MapGet("pdf.worker-{version}.min.mjs", (string version) =>
+    Results.Redirect($"/_content/Gotho.BlazorPdf/pdf.worker-{version}.min.mjs"));
+
 app.MapGet("Culture/Set", (HttpRequest request, string culture, string redirectUri) =>
 {
     request.HttpContext.Response.Cookies.Append(

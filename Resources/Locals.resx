@@ -91,6 +91,9 @@
   <data name="KindPresentation" xml:space="preserve">
     <value>Presentation</value>
   </data>
+  <data name="KindPdf" xml:space="preserve">
+    <value>PDF</value>
+  </data>
   <data name="KindNotebook" xml:space="preserve">
     <value>Notebook</value>
   </data>

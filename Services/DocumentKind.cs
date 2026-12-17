@@ -10,6 +10,9 @@ public enum DocumentKind
     Spreadsheet,
     Presentation,
     Notebook,
+
+    /// <summary>Read-only: shown in the PDF viewer, not edited.</summary>
+    Pdf,
 }
 
 public static class DocumentKinds
@@ -25,6 +28,7 @@ public static class DocumentKinds
         [".csv"] = DocumentKind.Spreadsheet,
         [".pptx"] = DocumentKind.Presentation,
         [".mxnb"] = DocumentKind.Notebook,
+        [".pdf"] = DocumentKind.Pdf,
     };
 
     private static readonly Dictionary<string, string> ContentTypes = new(StringComparer.OrdinalIgnoreCase)
@@ -38,6 +42,7 @@ public static class DocumentKinds
         [".csv"] = "text/csv",
         [".pptx"] = "application/vnd.openxmlformats-officedocument.presentationml.presentation",
         [".mxnb"] = "application/x-mudex-notebook",
+        [".pdf"] = "application/pdf",
     };
 
     /// <summary>All extensions the editors can open, e.g. for the upload filter.</summary>
@@ -65,6 +70,7 @@ public static class DocumentKinds
         DocumentKind.Spreadsheet => MudBlazor.Icons.Material.Filled.TableChart,
         DocumentKind.Presentation => MudBlazor.Icons.Material.Filled.Slideshow,
         DocumentKind.Notebook => MudBlazor.Icons.Material.Filled.Book,
+        DocumentKind.Pdf => MudBlazor.Icons.Material.Filled.PictureAsPdf,
         _ => MudBlazor.Icons.Material.Filled.InsertDriveFile,
     };
 
@@ -74,6 +80,7 @@ public static class DocumentKinds
         DocumentKind.Spreadsheet => MudBlazor.Color.Success,
         DocumentKind.Presentation => MudBlazor.Color.Warning,
         DocumentKind.Notebook => MudBlazor.Color.Secondary,
+        DocumentKind.Pdf => MudBlazor.Color.Error,
         _ => MudBlazor.Color.Default,
     };
 }

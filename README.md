@@ -9,6 +9,7 @@ Office-Editoren aus [MudBlazor.Extensions](https://github.com/fgilde/MudBlazor.E
 | Tabelle | `MudExSpreadsheetEditor` | xlsx, csv |
 | Präsentation | `MudExSlideEditor` | pptx |
 | Notizbuch | `MudExNotebookEditor` | mxnb |
+| PDF (nur Anzeige) | `MudExFileDisplayPdf` (Gotho.BlazorPdf) | pdf |
 
 ## Starten
 
@@ -43,6 +44,13 @@ nutzbar bleiben (Backup, Sync, Öffnen mit LibreOffice usw.).
 - Keine Unterordner im Dokumentenordner
 - Die Editoren (Ribbon) sind englisch; MudBlazor.Extensions lokalisiert über einen eigenen Localizer
 - Kein gemeinsames Bearbeiten durch mehrere Personen
+
+## Hinweise
+
+- `GET /files/{name}` liefert Dateien aus dem Dokumentenordner, nur lesend. Der PDF-Viewer braucht eine URL,
+  weil er bei Übergabe als Stream doppelt rendert und mit einem pdf.js-Fehler abbricht.
+- `pdf.worker-*.min.mjs` wird auf `_content/Gotho.BlazorPdf/` umgeleitet (Pfad-Fehler in Gotho.BlazorPdf
+  in Verbindung mit MudBlazor.Extensions).
 
 ## OpenTelemetry (lokale Auswertung)
 
