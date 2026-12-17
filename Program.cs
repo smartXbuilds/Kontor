@@ -23,7 +23,12 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddMudServices();
 
 // MudBlazor.Extensions: provides the office editors (document, spreadsheet, slides, notebook)
+// It also registers the MudBlazor.Markdown services (AddMudMarkdownServices) used by the markdown editor.
 builder.Services.AddMudExtensions();
+
+// CodeBeam.MudBlazor.Extensions: MudSplitter (side-by-side view), MudJsonTreeView (JSON preview).
+// Called by its full name: both libraries name their registration method AddMudExtensions.
+MudExtensions.Services.ExtensionServiceCollectionExtensions.AddMudExtensions(builder.Services);
 
 // File storage for the office documents (plain files in a folder, see Kontor:DocumentsPath)
 builder.Services.Configure<KontorOptions>(builder.Configuration.GetSection(KontorOptions.SectionName));

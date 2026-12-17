@@ -128,5 +128,31 @@ namespace Kontor.Resources
         public static string EditorLeaveConfirm => ResourceManager.GetString("EditorLeaveConfirm", resourceCulture)!;
 
         public static string EditorDiscard => ResourceManager.GetString("EditorDiscard", resourceCulture)!;
+
+        public static string KindMarkdown => ResourceManager.GetString("KindMarkdown", resourceCulture)!;
+
+        public static string KindJson => ResourceManager.GetString("KindJson", resourceCulture)!;
+
+        public static string EditorOpenSecond => ResourceManager.GetString("EditorOpenSecond", resourceCulture)!;
+
+        public static string EditorCloseSecond => ResourceManager.GetString("EditorCloseSecond", resourceCulture)!;
+
+        public static string EditorLayoutSide => ResourceManager.GetString("EditorLayoutSide", resourceCulture)!;
+
+        public static string EditorLayoutStacked => ResourceManager.GetString("EditorLayoutStacked", resourceCulture)!;
+
+        public static string EditorSaveFirst => ResourceManager.GetString("EditorSaveFirst", resourceCulture)!;
+
+        public static string EditorSelectDocument => ResourceManager.GetString("EditorSelectDocument", resourceCulture)!;
+
+        public static string EditorNoOtherDocuments => ResourceManager.GetString("EditorNoOtherDocuments", resourceCulture)!;
+
+        public static string TextViewCode => ResourceManager.GetString("TextViewCode", resourceCulture)!;
+
+        public static string TextViewSplit => ResourceManager.GetString("TextViewSplit", resourceCulture)!;
+
+        public static string TextViewPreview => ResourceManager.GetString("TextViewPreview", resourceCulture)!;
+
+        public static string JsonInvalid => ResourceManager.GetString("JsonInvalid", resourceCulture)!;
     }
 }

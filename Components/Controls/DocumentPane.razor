@@ -1,0 +1,221 @@
+@* One opened file: header (icon, name, unsaved marker) and the matching editor or viewer.
+   The Editor page shows one or two of these. *@
+@implements IAsyncDisposable
+@inject DocumentStore Store
+@inject IDialogService DialogService
+@inject ISnackbar Snackbar
+
+<div class="kontor-pane">
+    <MudStack Row="true" AlignItems="AlignItems.Center" Spacing="1" Class="kontor-pane-header">
+        <MudIcon Icon="@DocumentKinds.Icon(_kind)" Color="@DocumentKinds.Color(_kind)" Size="Size.Small" />
+        <MudText Typo="Typo.subtitle1">@_fileName</MudText>
+        @if (_isDirty)
+        {
+            <MudChip T="string" Size="Size.Small" Color="Color.Warning" Variant="Variant.Text">@Locals.EditorUnsaved</MudChip>
+        }
+        <MudSpacer />
+        @HeaderActions
+    </MudStack>
+
+    <div class="kontor-pane-body">
+        @if (_error != null)
+        {
+            <MudAlert Severity="Severity.Error">@_error</MudAlert>
+        }
+        else if (_text != null)
+        {
+            <TextFileEditor Text="@_text" SaveHandler="SaveTextAsync" IsDirtyChanged="OnDirtyChanged"
+                            Preview="@(_kind == DocumentKind.Markdown ? MarkdownPreview : JsonTreePreview)" />
+        }
+        else if (_infos != null)
+        {
+            @switch (_kind)
+            {
+                case DocumentKind.Document:
+                    <MudExDocumentEditor FileDisplayInfos="_infos" AllowLocalSave="false"
+                                         SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
+                    break;
+                case DocumentKind.Spreadsheet:
+                    <MudExSpreadsheetEditor FileDisplayInfos="_infos" AllowLocalSave="false"
+                                            SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
+                    break;
+                case DocumentKind.Presentation:
+                    <MudExSlideEditor FileDisplayInfos="_infos" AllowLocalSave="false"
+                                      SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
+                    break;
+                case DocumentKind.Notebook:
+                    <MudExNotebookEditor FileDisplayInfos="_infos" AllowLocalSave="false"
+                                         SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
+                    break;
+                case DocumentKind.Pdf:
+                    @* Read-only viewer (Gotho.BlazorPdf, shipped with MudBlazor.Extensions) *@
+                    <MudExFileDisplayPdf FileDisplayInfos="_infos" />
+                    break;
+            }
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public string? FileName { get; set; }
+
+    /// <summary>Buttons shown on the right of the header (e.g. close).</summary>
+    [Parameter] public RenderFragment? HeaderActions { get; set; }
+
+    [Parameter] public EventCallback<bool> IsDirtyChanged { get; set; }
+
+    /// <summary>Raised after "save as" stored the file under a new name.</summary>
+    [Parameter] public EventCallback<string> Renamed { get; set; }
+
+    private static readonly RenderFragment<string> MarkdownPreview = text => @<MudMarkdown Value="@text" OverrideTypo="SmallerHeadings" />;
+
+    // MudMarkdown maps "#" to Typo.h1 (poster size); document headings read better three steps smaller.
+    private static Typo SmallerHeadings(Typo typo) => typo switch
+    {
+        Typo.h1 => Typo.h4,
+        Typo.h2 => Typo.h5,
+        Typo.h3 => Typo.h6,
+        Typo.h4 or Typo.h5 or Typo.h6 => Typo.subtitle1,
+        _ => typo,
+    };
+    private static readonly RenderFragment<string> JsonTreePreview = text => @<JsonPreview Text="@text" />;
+
+    private string? _fileName;
+    private DocumentKind _kind;
+    private StoredFileInfos? _infos;
+    private string? _text;
+    private string? _error;
+    private bool _isDirty;
+    private string? _renamedTo;
+
+    public bool IsDirty => _isDirty;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        // After "save as" the host passes the new name back; the editor already shows that file.
+        if (FileName == _fileName)
+            return;
+
+        await DisposeContentAsync();
+        _error = null;
+        _text = null;
+        _fileName = FileName;
+        _kind = FileName is null ? DocumentKind.Unknown : DocumentKinds.FromFileName(FileName);
+
+        if (FileName is null || !DocumentStore.IsValidName(FileName) || !Store.Exists(FileName))
+        {
+            _error = string.Format(Locals.EditorNotFound, FileName);
+            return;
+        }
+
+        if (DocumentKinds.IsText(_kind))
+            _text = await Store.ReadTextAsync(FileName);
+        else
+            _infos = _kind == DocumentKind.Pdf
+                ? StoredFileInfos.FromUrl(FileName)
+                : StoredFileInfos.FromContent(FileName, await Store.ReadAsync(FileName));
+    }
+
+    private async Task<bool> SaveTextAsync(string text)
+    {
+        try
+        {
+            await Store.SaveTextAsync(_fileName!, text);
+            Snackbar.Add(string.Format(Locals.EditorSaved, _fileName), Severity.Success);
+            return true;
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            Snackbar.Add(string.Format(Locals.EditorSaveFailed, ex.Message), Severity.Error);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Takes over every save of the office editors: writes to the documents folder instead of a local download.
+    /// "Save as", export of a copy and saving in another format ask for a file name first.
+    /// </summary>
+    private async Task OnSaveRequestedAsync(MudExFileSaveRequest request)
+    {
+        var target = _fileName!;
+        if (request.SaveAs || request.IsCopy)
+        {
+            var extension = Path.GetExtension(request.Content.FileName);
+            var name = await DialogService.PromptAsync(
+                request.IsCopy ? Locals.EditorSaveCopy : Locals.EditorSaveAs,
+                string.Format(Locals.EditorSaveAsPrompt, extension),
+                initialValue: Path.GetFileNameWithoutExtension(request.Content.FileName),
+                buttonOkText: Locals.ButtonSave, buttonCancelText: Locals.ButtonCancel,
+                canConfirm: n => DocumentStore.IsValidName(n + extension));
+            if (string.IsNullOrWhiteSpace(name))
+            {
+                request.Cancel = true;
+                return;
+            }
+
+            target = name.Trim() + extension;
+            if (target != _fileName && Store.Exists(target))
+            {
+                var overwrite = await DialogService.ShowMessageBoxAsync(Locals.EditorSaveAs,
+                    string.Format(Locals.EditorOverwriteConfirm, target),
+                    yesText: Locals.EditorOverwrite, cancelText: Locals.ButtonCancel);
+                if (overwrite != true)
+                {
+                    request.Cancel = true;
+                    return;
+                }
+            }
+        }
+
+        try
+        {
+            if (request.Content.Stream.CanSeek)
+                request.Content.Stream.Position = 0;
+            await Store.SaveAsync(target, request.Content.Stream);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            Snackbar.Add(string.Format(Locals.EditorSaveFailed, ex.Message), Severity.Error);
+            request.Cancel = true;
+            return;
+        }
+
+        request.Handled = true;
+        if (request.IsCopy)
+        {
+            Snackbar.Add(string.Format(Locals.EditorSaved, target), Severity.Success);
+        }
+        else if (target != _fileName)
+        {
+            _fileName = target;
+            _kind = DocumentKinds.FromFileName(target);
+            _renamedTo = target;
+        }
+    }
+
+    private async Task OnSavedAsync(MudExFileSavedEventArgs args)
+    {
+        Snackbar.Add(string.Format(Locals.EditorSaved, _fileName), Severity.Success);
+        if (_renamedTo is { } name)
+        {
+            _renamedTo = null;
+            // The editor marked the document clean before Saved, so the host's NavigationLock does not ask.
+            await Renamed.InvokeAsync(name);
+        }
+    }
+
+    private async Task OnDirtyChanged(bool dirty)
+    {
+        _isDirty = dirty;
+        await IsDirtyChanged.InvokeAsync(dirty);
+    }
+
+    private async Task DisposeContentAsync()
+    {
+        if (_infos?.ContentStream is { } stream)
+            await stream.DisposeAsync();
+        _infos = null;
+    }
+
+    public async ValueTask DisposeAsync() => await DisposeContentAsync();
+}

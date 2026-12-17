@@ -1,0 +1,27 @@
+.kontor-vsplit {
+    display: grid;
+    grid-template-rows: calc(50% - 3px) 6px calc(50% - 3px);
+    height: 100%;
+    width: 100%;
+}
+
+.kontor-vsplit-pane {
+    min-height: 0;
+    overflow: hidden;
+}
+
+.kontor-vsplit-bar {
+    cursor: ns-resize;
+    background-color: var(--mud-palette-lines-default);
+    touch-action: none;
+}
+
+.kontor-vsplit-bar:hover {
+    background-color: var(--mud-palette-primary);
+}
+
+/* While dragging, editors (canvas, iframes) must not swallow the pointer. */
+.kontor-vsplit-dragging .kontor-vsplit-pane {
+    pointer-events: none;
+    user-select: none;
+}

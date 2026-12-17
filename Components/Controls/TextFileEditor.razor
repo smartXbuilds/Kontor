@@ -1,0 +1,173 @@
+@* Plain-text editor with live preview (markdown, JSON). The layout always renders one MudSplitter:
+   "text only" / "preview only" move the split to 100 / 0 instead of changing the structure, so the
+   textarea is never re-created and unsaved input survives switching the view. *@
+@implements IAsyncDisposable
+@inject IJSRuntime JS
+
+<div class="kontor-text" @ref="_container">
+    <MudToolBar Dense="true" Gutters="false" Class="kontor-text-toolbar">
+        <MudIconButton Icon="@Icons.Material.Filled.Save" Size="Size.Small" Disabled="@(!_dirty || _saving)"
+                       title="@Locals.ButtonSave" OnClick="SaveAsync" />
+        <MudSpacer />
+        <MudToggleGroup T="TextView" Value="_view" ValueChanged="SetView" Size="Size.Small" Outlined="true">
+            <MudToggleItem Value="TextView.Code" title="@Locals.TextViewCode">
+                <MudIcon Icon="@Icons.Material.Filled.Notes" Size="Size.Small" />
+            </MudToggleItem>
+            <MudToggleItem Value="TextView.Split" title="@Locals.TextViewSplit">
+                <MudIcon Icon="@Icons.Material.Filled.VerticalSplit" Size="Size.Small" />
+            </MudToggleItem>
+            <MudToggleItem Value="TextView.Preview" title="@Locals.TextViewPreview">
+                <MudIcon Icon="@Icons.Material.Filled.Visibility" Size="Size.Small" />
+            </MudToggleItem>
+        </MudToggleGroup>
+    </MudToolBar>
+
+    <div class="kontor-text-body">
+        <MudSplitter @bind-Dimension="_dimension" EnableSlide="@(_view == TextView.Split)" EnableMargin="false"
+                     Height="100%" Style="height: 100%;" BarStyle="@BarStyle">
+            <StartContent>
+                <textarea class="kontor-code" spellcheck="false" value="@_renderedText" @oninput="OnInput"></textarea>
+            </StartContent>
+            <EndContent>
+                @if (_view != TextView.Code && Preview != null)
+                {
+                    <div class="kontor-preview">@Preview(_previewText)</div>
+                }
+            </EndContent>
+        </MudSplitter>
+    </div>
+</div>
+
+@code {
+    private enum TextView { Code, Split, Preview }
+
+    /// <summary>Text when the file was loaded.</summary>
+    [Parameter, EditorRequired] public string Text { get; set; } = string.Empty;
+
+    /// <summary>Writes the text; returns false if saving failed (the host shows the error).</summary>
+    [Parameter, EditorRequired] public Func<string, Task<bool>>? SaveHandler { get; set; }
+
+    [Parameter] public RenderFragment<string>? Preview { get; set; }
+
+    [Parameter] public EventCallback<bool> IsDirtyChanged { get; set; }
+
+    private const int PreviewDelayMs = 300;
+
+    private string _text = string.Empty;
+    private string _renderedText = string.Empty;
+    private string _previewText = string.Empty;
+    private TextView _view = TextView.Split;
+    private double _dimension = 50;
+    private bool _dirty;
+    private bool _saving;
+    private bool _skipNextRender;
+    private CancellationTokenSource? _previewDelay;
+    private ElementReference _container;
+    private IJSObjectReference? _module;
+    private IJSObjectReference? _shortcut;
+    private DotNetObjectReference<TextFileEditor>? _self;
+
+    // The thumb is only shown while the split can be dragged.
+    private string BarStyle => _view == TextView.Split ? "width:4px !important;" : "display:none !important;";
+
+    protected override void OnInitialized()
+    {
+        _text = _renderedText = _previewText = Text;
+    }
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!firstRender)
+            return;
+        _self = DotNetObjectReference.Create(this);
+        _module = await JS.InvokeAsync<IJSObjectReference>("import", "./js/kontor.js");
+        _shortcut = await _module.InvokeAsync<IJSObjectReference>("registerSaveShortcut", _container, _self);
+    }
+
+    // Typing re-renders nothing unless the dirty marker changes; the preview follows after a short pause.
+    protected override bool ShouldRender()
+    {
+        if (!_skipNextRender)
+            return true;
+        _skipNextRender = false;
+        return false;
+    }
+
+    private async Task OnInput(ChangeEventArgs e)
+    {
+        _text = e.Value as string ?? string.Empty;
+        if (_dirty)
+            _skipNextRender = true;
+        else
+            await SetDirtyAsync(true);
+        SchedulePreview();
+    }
+
+    private void SchedulePreview()
+    {
+        if (_view == TextView.Code)
+            return;
+        _previewDelay?.Cancel();
+        _previewDelay = new CancellationTokenSource();
+        var token = _previewDelay.Token;
+        _ = Task.Delay(PreviewDelayMs, token).ContinueWith(async _ =>
+        {
+            _previewText = _text;
+            await InvokeAsync(StateHasChanged);
+        }, token, TaskContinuationOptions.OnlyOnRanToCompletion, TaskScheduler.Default);
+    }
+
+    private void SetView(TextView view)
+    {
+        _view = view;
+        _dimension = view switch { TextView.Code => 100, TextView.Preview => 0, _ => 50 };
+        _previewText = _text;
+    }
+
+    [JSInvokable]
+    public Task SaveFromShortcut() => InvokeAsync(SaveAsync);
+
+    private async Task SaveAsync()
+    {
+        if (_saving || !_dirty || SaveHandler is null)
+            return;
+        _saving = true;
+        try
+        {
+            var text = _text;
+            if (await SaveHandler(text) && text == _text)
+                await SetDirtyAsync(false);
+        }
+        finally
+        {
+            _saving = false;
+            StateHasChanged();
+        }
+    }
+
+    private async Task SetDirtyAsync(bool dirty)
+    {
+        _dirty = dirty;
+        await IsDirtyChanged.InvokeAsync(dirty);
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        _previewDelay?.Cancel();
+        try
+        {
+            if (_shortcut != null)
+            {
+                await _shortcut.InvokeVoidAsync("dispose");
+                await _shortcut.DisposeAsync();
+            }
+            if (_module != null)
+                await _module.DisposeAsync();
+        }
+        catch (JSDisconnectedException)
+        {
+            // Circuit is gone, nothing to clean up in the browser.
+        }
+        _self?.Dispose();
+    }
+}

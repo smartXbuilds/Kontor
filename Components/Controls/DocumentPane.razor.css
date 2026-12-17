@@ -1,0 +1,18 @@
+.kontor-pane {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    min-width: 0;
+}
+
+.kontor-pane-header {
+    padding: 2px 8px;
+    min-height: 36px;
+}
+
+.kontor-pane-body {
+    flex: 1;
+    min-height: 0;
+    position: relative;
+}

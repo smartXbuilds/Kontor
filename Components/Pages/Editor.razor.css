@@ -1,5 +1,5 @@
-/* Editors fill the remaining viewport below the app bar and the file header. */
+/* The panes fill the remaining viewport below the app bar and the toolbar row. */
 .kontor-editor {
-    height: calc(100vh - 150px);
+    height: calc(100vh - 140px);
     min-height: 480px;
 }

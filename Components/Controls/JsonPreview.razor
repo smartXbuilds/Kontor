@@ -1,0 +1,39 @@
+@using System.Text.Json
+@using System.Text.Json.Nodes
+@* JSON tree (CodeBeam MudJsonTreeView). The JSON is parsed here first: MudJsonTreeView's Json parameter
+   parses in its setter and would throw on every half-typed, invalid JSON. *@
+
+@if (_error != null)
+{
+    <MudAlert Severity="Severity.Warning" Dense="true" Class="ma-2">@string.Format(Locals.JsonInvalid, _error)</MudAlert>
+}
+@if (_root != null)
+{
+    <MudJsonTreeView Root="_root" Dense="true" Hover="true" />
+}
+
+@code {
+    [Parameter] public string? Text { get; set; }
+
+    private string? _parsedText;
+    private JsonNode? _root;
+    private string? _error;
+
+    protected override void OnParametersSet()
+    {
+        if (Text == _parsedText)
+            return;
+        _parsedText = Text;
+
+        try
+        {
+            // Keep showing the last valid tree while the text is invalid.
+            _root = string.IsNullOrWhiteSpace(Text) ? null : JsonNode.Parse(Text);
+            _error = null;
+        }
+        catch (JsonException ex)
+        {
+            _error = ex.Message;
+        }
+    }
+}

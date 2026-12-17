@@ -1,15 +1,24 @@
 # Kontor
 
 Private Office-Suite auf Basis von Blazor Server (.NET 10), MudBlazor 9 und den
-Office-Editoren aus [MudBlazor.Extensions](https://github.com/fgilde/MudBlazor.Extensions) (MIT).
+Office-Editoren aus [MudBlazor.Extensions](https://github.com/fgilde/MudBlazor.Extensions) (MIT),
+ergänzt um [CodeBeam.MudBlazor.Extensions](https://github.com/CodeBeamOrg/CodeBeam.MudBlazor.Extensions)
+und [MudBlazor.Markdown](https://github.com/MyNihongo/MudBlazor.Markdown).
 
 | Editor | Komponente | Formate |
 |---|---|---|
-| Dokument | `MudExDocumentEditor` | docx, doc, rtf, odt, md |
+| Dokument | `MudExDocumentEditor` | docx, doc, rtf, odt |
 | Tabelle | `MudExSpreadsheetEditor` | xlsx, csv |
 | Präsentation | `MudExSlideEditor` | pptx |
 | Notizbuch | `MudExNotebookEditor` | mxnb |
 | PDF (nur Anzeige) | `MudExFileDisplayPdf` (Gotho.BlazorPdf) | pdf |
+| Markdown | Texteditor + `MudMarkdown`-Vorschau | md |
+| JSON | Texteditor + `MudJsonTreeView` (CodeBeam) | json |
+
+**Zwei Dokumente gleichzeitig:** Im Editor „Zweites Dokument öffnen“. Nebeneinander mit `MudSplitter`
+(CodeBeam), übereinander mit `Components/Controls/VerticalSplit.razor` (MudSplitter kann nur nebeneinander).
+Der Teiler lässt sich ziehen, ein Doppelklick auf den Übereinander-Teiler setzt 50/50. Ansicht wechseln geht nur ohne
+ungespeicherte Änderungen, weil die Editoren dabei neu geladen werden.
 
 ## Starten
 
@@ -34,9 +43,11 @@ nutzbar bleiben (Backup, Sync, Öffnen mit LibreOffice usw.).
 - `Services/DocumentStore.cs`: Dateiablage (Liste, Lesen, Speichern, Neu, Hochladen, Umbenennen, Löschen)
 - `Services/DocumentKind.cs`: Zuordnung Dateiendung → Editor
 - `Components/Pages/Home.razor`: Dateiliste
-- `Components/Pages/Editor.razor`: `/edit?file=<name>`. Wählt den Editor und übernimmt jedes
+- `Components/Pages/Editor.razor`: `/edit?file=<name>[&file2=<name>&layout=side|stacked]`, eine oder zwei Ansichten
+- `Components/Controls/DocumentPane.razor`: eine geöffnete Datei. Wählt den Editor und übernimmt jedes
   Speichern über `SaveRequested` (lokale Downloads sind abgeschaltet). „Speichern unter“
   und Export fragen nach einem Dateinamen.
+- `Components/Controls/TextFileEditor.razor`: Text + Vorschau (Markdown, JSON), Strg+S über `wwwroot/js/kontor.js`
 
 ## Bekannte Grenzen / nächste Schritte
 

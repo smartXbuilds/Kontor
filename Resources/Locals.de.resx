@@ -175,4 +175,43 @@
   <data name="EditorDiscard" xml:space="preserve">
     <value>Verwerfen</value>
   </data>
+  <data name="KindMarkdown" xml:space="preserve">
+    <value>Markdown</value>
+  </data>
+  <data name="KindJson" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="EditorOpenSecond" xml:space="preserve">
+    <value>Zweites Dokument öffnen</value>
+  </data>
+  <data name="EditorCloseSecond" xml:space="preserve">
+    <value>Zweites Dokument schließen</value>
+  </data>
+  <data name="EditorLayoutSide" xml:space="preserve">
+    <value>Nebeneinander</value>
+  </data>
+  <data name="EditorLayoutStacked" xml:space="preserve">
+    <value>Übereinander</value>
+  </data>
+  <data name="EditorSaveFirst" xml:space="preserve">
+    <value>Erst die Änderungen speichern</value>
+  </data>
+  <data name="EditorSelectDocument" xml:space="preserve">
+    <value>Dokument auswählen</value>
+  </data>
+  <data name="EditorNoOtherDocuments" xml:space="preserve">
+    <value>Es gibt keine weiteren Dokumente.</value>
+  </data>
+  <data name="TextViewCode" xml:space="preserve">
+    <value>Nur Text</value>
+  </data>
+  <data name="TextViewSplit" xml:space="preserve">
+    <value>Text und Vorschau</value>
+  </data>
+  <data name="TextViewPreview" xml:space="preserve">
+    <value>Nur Vorschau</value>
+  </data>
+  <data name="JsonInvalid" xml:space="preserve">
+    <value>Ungültiges JSON: {0}</value>
+  </data>
 </root>

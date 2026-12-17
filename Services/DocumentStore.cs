@@ -94,12 +94,36 @@ public sealed class DocumentStore
             case DocumentKind.Notebook:
                 Notebook.Create().Save(stream);
                 break;
+            case DocumentKind.Markdown:
+                await WriteTextAsync(stream, $"# {baseName}\n\n");
+                break;
+            case DocumentKind.Json:
+                await WriteTextAsync(stream, "{\n}\n");
+                break;
             default:
                 throw new ArgumentOutOfRangeException(nameof(kind));
         }
         stream.Position = 0;
         await SaveAsync(name, stream, ct);
         return name;
+    }
+
+    public async Task<string> ReadTextAsync(string name, CancellationToken ct = default) =>
+        await File.ReadAllTextAsync(PathOf(name), ct);
+
+    /// <summary>Saves text as UTF-8 without BOM.</summary>
+    public async Task SaveTextAsync(string name, string text, CancellationToken ct = default)
+    {
+        using var stream = new MemoryStream();
+        await WriteTextAsync(stream, text);
+        stream.Position = 0;
+        await SaveAsync(name, stream, ct);
+    }
+
+    private static async Task WriteTextAsync(Stream stream, string text)
+    {
+        await using var writer = new StreamWriter(stream, new System.Text.UTF8Encoding(false), leaveOpen: true);
+        await writer.WriteAsync(text);
     }
 
     /// <summary>

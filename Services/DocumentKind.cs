@@ -11,6 +11,12 @@ public enum DocumentKind
     Presentation,
     Notebook,
 
+    /// <summary>Plain text: text editor with live markdown preview.</summary>
+    Markdown,
+
+    /// <summary>Plain text: text editor with JSON tree preview.</summary>
+    Json,
+
     /// <summary>Read-only: shown in the PDF viewer, not edited.</summary>
     Pdf,
 }
@@ -23,11 +29,12 @@ public static class DocumentKinds
         [".doc"] = DocumentKind.Document,
         [".rtf"] = DocumentKind.Document,
         [".odt"] = DocumentKind.Document,
-        [".md"] = DocumentKind.Document,
         [".xlsx"] = DocumentKind.Spreadsheet,
         [".csv"] = DocumentKind.Spreadsheet,
         [".pptx"] = DocumentKind.Presentation,
         [".mxnb"] = DocumentKind.Notebook,
+        [".md"] = DocumentKind.Markdown,
+        [".json"] = DocumentKind.Json,
         [".pdf"] = DocumentKind.Pdf,
     };
 
@@ -42,6 +49,7 @@ public static class DocumentKinds
         [".csv"] = "text/csv",
         [".pptx"] = "application/vnd.openxmlformats-officedocument.presentationml.presentation",
         [".mxnb"] = "application/x-mudex-notebook",
+        [".json"] = "application/json",
         [".pdf"] = "application/pdf",
     };
 
@@ -50,6 +58,9 @@ public static class DocumentKinds
 
     public static DocumentKind FromFileName(string fileName) =>
         ByExtension.GetValueOrDefault(Path.GetExtension(fileName), DocumentKind.Unknown);
+
+    /// <summary>Kinds edited as plain text (see TextFileEditor).</summary>
+    public static bool IsText(DocumentKind kind) => kind is DocumentKind.Markdown or DocumentKind.Json;
 
     public static string ContentType(string fileName) =>
         ContentTypes.GetValueOrDefault(Path.GetExtension(fileName), "application/octet-stream");
@@ -61,6 +72,8 @@ public static class DocumentKinds
         DocumentKind.Spreadsheet => ".xlsx",
         DocumentKind.Presentation => ".pptx",
         DocumentKind.Notebook => ".mxnb",
+        DocumentKind.Markdown => ".md",
+        DocumentKind.Json => ".json",
         _ => throw new ArgumentOutOfRangeException(nameof(kind)),
     };
 
@@ -71,6 +84,8 @@ public static class DocumentKinds
         DocumentKind.Presentation => MudBlazor.Icons.Material.Filled.Slideshow,
         DocumentKind.Notebook => MudBlazor.Icons.Material.Filled.Book,
         DocumentKind.Pdf => MudBlazor.Icons.Material.Filled.PictureAsPdf,
+        DocumentKind.Markdown => Bromix.MudBlazor.MaterialDesignIcons.MaterialDesignIcons.Normal.LanguageMarkdown,
+        DocumentKind.Json => MudBlazor.Icons.Material.Filled.DataObject,
         _ => MudBlazor.Icons.Material.Filled.InsertDriveFile,
     };
 
@@ -81,6 +96,8 @@ public static class DocumentKinds
         DocumentKind.Presentation => MudBlazor.Color.Warning,
         DocumentKind.Notebook => MudBlazor.Color.Secondary,
         DocumentKind.Pdf => MudBlazor.Color.Error,
+        DocumentKind.Markdown => MudBlazor.Color.Tertiary,
+        DocumentKind.Json => MudBlazor.Color.Dark,
         _ => MudBlazor.Color.Default,
     };
 }

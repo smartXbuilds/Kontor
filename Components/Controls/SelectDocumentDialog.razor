@@ -1,0 +1,45 @@
+@* Picks a stored document; returns its file name as dialog result data. *@
+@inject DocumentStore Store
+
+<MudDialog>
+    <DialogContent>
+        <MudTextField @bind-Value="_search" Placeholder="@Locals.HomeSearch" Adornment="Adornment.Start"
+                      AdornmentIcon="@Icons.Material.Filled.Search" Immediate="true" Clearable="true" Class="mb-2" />
+        @if (_documents.Count == 0)
+        {
+            <MudText Class="pa-2">@Locals.EditorNoOtherDocuments</MudText>
+        }
+        else
+        {
+            <MudList T="string" Dense="true" Style="max-height: 50vh; overflow: auto;">
+                @foreach (var document in Filtered)
+                {
+                    <MudListItem T="string" Value="@document.Name" Icon="@DocumentKinds.Icon(document.Kind)"
+                                 IconColor="@DocumentKinds.Color(document.Kind)"
+                                 OnClick="@(() => MudDialog.Close(DialogResult.Ok(document.Name)))">
+                        @document.Name
+                    </MudListItem>
+                }
+            </MudList>
+        }
+    </DialogContent>
+    <DialogActions>
+        <MudButton OnClick="@(() => MudDialog.Cancel())">@Locals.ButtonCancel</MudButton>
+    </DialogActions>
+</MudDialog>
+
+@code {
+    [CascadingParameter] public IMudDialogInstance MudDialog { get; set; } = default!;
+
+    /// <summary>Files not offered, e.g. the ones already open.</summary>
+    [Parameter] public IReadOnlyCollection<string> Exclude { get; set; } = [];
+
+    private IReadOnlyList<StoredDocument> _documents = [];
+    private string? _search;
+
+    private IEnumerable<StoredDocument> Filtered => _documents
+        .Where(d => string.IsNullOrWhiteSpace(_search) || d.Name.Contains(_search, StringComparison.CurrentCultureIgnoreCase));
+
+    protected override void OnInitialized() =>
+        _documents = Store.List().Where(d => !Exclude.Contains(d.Name)).ToList();
+}

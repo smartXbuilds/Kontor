@@ -1,4 +1,4 @@
-﻿@page "/"
+@page "/"
 @inject DocumentStore Store
 @inject NavigationManager Navigation
 @inject IDialogService DialogService
@@ -70,7 +70,8 @@
 
 @code {
     private static readonly DocumentKind[] NewKinds =
-        [DocumentKind.Document, DocumentKind.Spreadsheet, DocumentKind.Presentation, DocumentKind.Notebook];
+        [DocumentKind.Document, DocumentKind.Spreadsheet, DocumentKind.Presentation, DocumentKind.Notebook,
+         DocumentKind.Markdown, DocumentKind.Json];
 
     private static readonly DocumentKind[] FilterKinds = [.. NewKinds, DocumentKind.Pdf];
 
@@ -180,6 +181,8 @@
         DocumentKind.Presentation => Locals.KindPresentation,
         DocumentKind.Notebook => Locals.KindNotebook,
         DocumentKind.Pdf => Locals.KindPdf,
+        DocumentKind.Markdown => Locals.KindMarkdown,
+        DocumentKind.Json => Locals.KindJson,
         _ => kind.ToString(),
     };
 

@@ -1,184 +1,123 @@
 @page "/edit"
-@implements IAsyncDisposable
-@inject DocumentStore Store
 @inject NavigationManager Navigation
 @inject IDialogService DialogService
-@inject ISnackbar Snackbar
 
-<PageTitle>@(_isDirty ? "● " : "")@(_fileName ?? Locals.PageTitleEditor) – Kontor</PageTitle>
+<PageTitle>@(AnyDirty ? "● " : "")@(string.Join(" | ", OpenFiles)) – Kontor</PageTitle>
 
-<NavigationLock ConfirmExternalNavigation="@_isDirty" OnBeforeInternalNavigation="ConfirmLeaveAsync" />
+<NavigationLock ConfirmExternalNavigation="@AnyDirty" OnBeforeInternalNavigation="ConfirmLeaveAsync" />
 
-<MudStack Row="true" AlignItems="AlignItems.Center" Spacing="1" Class="mb-2">
+@* Switching between one and two documents or between the layouts re-creates the editors (they reload the
+   file), so these buttons are disabled while something is unsaved. *@
+<MudStack Row="true" AlignItems="AlignItems.Center" Spacing="1" Class="mb-1">
     <MudIconButton Icon="@Icons.Material.Filled.ArrowBack" Href="/" title="@Locals.EditorBack" />
-    <MudIcon Icon="@DocumentKinds.Icon(_kind)" Color="@DocumentKinds.Color(_kind)" />
-    <MudText Typo="Typo.h6">@_fileName</MudText>
-    @if (_isDirty)
+    <MudSpacer />
+    @if (File2 is null)
     {
-        <MudChip T="string" Size="Size.Small" Color="Color.Warning" Variant="Variant.Text">@Locals.EditorUnsaved</MudChip>
+        <MudButton Size="Size.Small" Variant="Variant.Text" StartIcon="@Icons.Material.Filled.VerticalSplit"
+                   Disabled="AnyDirty" title="@(AnyDirty ? Locals.EditorSaveFirst : null)" OnClick="OpenSecondAsync">
+            @Locals.EditorOpenSecond
+        </MudButton>
+    }
+    else
+    {
+        <MudToggleGroup T="string" Value="CurrentLayout" ValueChanged="SetLayout" Size="Size.Small" Outlined="true"
+                        Disabled="AnyDirty">
+            <MudToggleItem Value="@LayoutSide" title="@Locals.EditorLayoutSide">
+                <MudIcon Icon="@Icons.Material.Filled.VerticalSplit" Size="Size.Small" />
+            </MudToggleItem>
+            <MudToggleItem Value="@LayoutStacked" title="@Locals.EditorLayoutStacked">
+                <MudIcon Icon="@Icons.Material.Filled.HorizontalSplit" Size="Size.Small" />
+            </MudToggleItem>
+        </MudToggleGroup>
     }
 </MudStack>
 
-@if (_error != null)
-{
-    <MudAlert Severity="Severity.Error">@_error</MudAlert>
-}
-else if (_infos != null)
-{
-    <div class="kontor-editor">
-        @switch (_kind)
-        {
-            case DocumentKind.Document:
-                <MudExDocumentEditor FileDisplayInfos="_infos" AllowLocalSave="false"
-                                     SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
-                break;
-            case DocumentKind.Spreadsheet:
-                <MudExSpreadsheetEditor FileDisplayInfos="_infos" AllowLocalSave="false"
-                                        SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
-                break;
-            case DocumentKind.Presentation:
-                <MudExSlideEditor FileDisplayInfos="_infos" AllowLocalSave="false"
-                                  SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
-                break;
-            case DocumentKind.Notebook:
-                <MudExNotebookEditor FileDisplayInfos="_infos" AllowLocalSave="false"
-                                     SaveRequested="OnSaveRequestedAsync" Saved="OnSavedAsync" IsDirtyChanged="OnDirtyChanged" />
-                break;
-            case DocumentKind.Pdf:
-                @* Read-only viewer (Gotho.BlazorPdf, shipped with MudBlazor.Extensions) *@
-                <MudExFileDisplayPdf FileDisplayInfos="_infos" />
-                break;
-        }
-    </div>
-}
+<div class="kontor-editor">
+    @if (File2 is null)
+    {
+        @Pane1
+    }
+    else if (CurrentLayout == LayoutStacked)
+    {
+        <VerticalSplit Top="Pane1" Bottom="Pane2" />
+    }
+    else
+    {
+        <MudSplitter Height="100%" Style="height: 100%;" EnableMargin="false" BarStyle="width:6px !important;"
+                     StartContent="Pane1" EndContent="Pane2" />
+    }
+</div>
 
 @code {
+    private const string LayoutSide = "side";
+    private const string LayoutStacked = "stacked";
+
     [SupplyParameterFromQuery(Name = "file")]
     public string? File { get; set; }
 
-    private string? _fileName;
-    private DocumentKind _kind;
-    private StoredFileInfos? _infos;
-    private string? _error;
-    private bool _isDirty;
-    private string? _navigateAfterSave;
+    [SupplyParameterFromQuery(Name = "file2")]
+    public string? File2 { get; set; }
 
-    protected override async Task OnParametersSetAsync()
+    [SupplyParameterFromQuery(Name = "layout")]
+    public string? Layout { get; set; }
+
+    private bool _dirty1;
+    private bool _dirty2;
+
+    private bool AnyDirty => _dirty1 || (File2 != null && _dirty2);
+    private string CurrentLayout => Layout == LayoutStacked ? LayoutStacked : LayoutSide;
+    private IEnumerable<string> OpenFiles => new[] { File, File2 }.OfType<string>();
+
+    private RenderFragment Pane1 => @<DocumentPane FileName="@File" IsDirtyChanged="@(d => _dirty1 = d)"
+                                                   Renamed="@(n => GoTo(n, File2, Layout))" />;
+
+    private RenderFragment Pane2 => @<DocumentPane FileName="@File2" IsDirtyChanged="@(d => _dirty2 = d)"
+                                                   Renamed="@(n => GoTo(File, n, Layout))">
+        <HeaderActions>
+            <MudIconButton Icon="@Icons.Material.Filled.Close" Size="Size.Small" Disabled="AnyDirty"
+                           title="@(AnyDirty ? Locals.EditorSaveFirst : Locals.EditorCloseSecond)"
+                           OnClick="@(() => GoTo(File, null, Layout))" />
+        </HeaderActions>
+    </DocumentPane>;
+
+    private async Task OpenSecondAsync()
     {
-        // After "save as" the URL is updated to the new name; the editor already shows that file.
-        if (File == _fileName)
-            return;
-
-        await DisposeContentAsync();
-        _error = null;
-        _fileName = File;
-        _kind = File is null ? DocumentKind.Unknown : DocumentKinds.FromFileName(File);
-
-        if (File is null || !DocumentStore.IsValidName(File) || !Store.Exists(File))
+        var parameters = new DialogParameters<SelectDocumentDialog>
         {
-            _error = string.Format(Locals.EditorNotFound, File);
-            return;
-        }
-
-        _infos = _kind == DocumentKind.Pdf
-            ? StoredFileInfos.FromUrl(File)
-            : StoredFileInfos.FromContent(File, await Store.ReadAsync(File));
+            { d => d.Exclude, OpenFiles.ToList() },
+        };
+        var dialog = await DialogService.ShowAsync<SelectDocumentDialog>(Locals.EditorSelectDocument, parameters,
+            new DialogOptions { MaxWidth = MaxWidth.Small, FullWidth = true, CloseButton = true });
+        var result = await dialog.Result;
+        if (result is { Canceled: false, Data: string name })
+            GoTo(File, name, Layout);
     }
 
-    /// <summary>
-    /// Takes over every save of the editor: writes to the documents folder instead of a local download.
-    /// "Save as", export of a copy and saving in another format ask for a file name first.
-    /// </summary>
-    private async Task OnSaveRequestedAsync(MudExFileSaveRequest request)
+    private void SetLayout(string layout) => GoTo(File, File2, layout);
+
+    private void GoTo(string? file, string? file2, string? layout)
     {
-        var target = _fileName!;
-        if (request.SaveAs || request.IsCopy)
+        if (file2 is null)
+            _dirty2 = false;
+        var query = new Dictionary<string, object?>
         {
-            var extension = Path.GetExtension(request.Content.FileName);
-            var name = await DialogService.PromptAsync(
-                request.IsCopy ? Locals.EditorSaveCopy : Locals.EditorSaveAs,
-                string.Format(Locals.EditorSaveAsPrompt, extension),
-                initialValue: Path.GetFileNameWithoutExtension(request.Content.FileName),
-                buttonOkText: Locals.ButtonSave, buttonCancelText: Locals.ButtonCancel,
-                canConfirm: n => DocumentStore.IsValidName(n + extension));
-            if (string.IsNullOrWhiteSpace(name))
-            {
-                request.Cancel = true;
-                return;
-            }
-
-            target = name.Trim() + extension;
-            if (target != _fileName && Store.Exists(target))
-            {
-                var overwrite = await DialogService.ShowMessageBoxAsync(Locals.EditorSaveAs,
-                    string.Format(Locals.EditorOverwriteConfirm, target),
-                    yesText: Locals.EditorOverwrite, cancelText: Locals.ButtonCancel);
-                if (overwrite != true)
-                {
-                    request.Cancel = true;
-                    return;
-                }
-            }
-        }
-
-        try
-        {
-            if (request.Content.Stream.CanSeek)
-                request.Content.Stream.Position = 0;
-            await Store.SaveAsync(target, request.Content.Stream);
-        }
-        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
-        {
-            Snackbar.Add(string.Format(Locals.EditorSaveFailed, ex.Message), Severity.Error);
-            request.Cancel = true;
-            return;
-        }
-
-        request.Handled = true;
-        if (request.IsCopy)
-        {
-            Snackbar.Add(string.Format(Locals.EditorSaved, target), Severity.Success);
-        }
-        else if (target != _fileName)
-        {
-            _fileName = target;
-            _kind = DocumentKinds.FromFileName(target);
-            _navigateAfterSave = $"edit?file={Uri.EscapeDataString(target)}";
-        }
+            ["file"] = file,
+            ["file2"] = file2,
+            ["layout"] = file2 is null ? null : layout,
+        };
+        Navigation.NavigateTo(Navigation.GetUriWithQueryParameters("edit", query), replace: true);
     }
-
-    private Task OnSavedAsync(MudExFileSavedEventArgs args)
-    {
-        Snackbar.Add(string.Format(Locals.EditorSaved, _fileName), Severity.Success);
-        if (_navigateAfterSave is { } url)
-        {
-            _navigateAfterSave = null;
-            // The editor marked the document clean before Saved, so the NavigationLock does not ask.
-            Navigation.NavigateTo(url, replace: true);
-        }
-        return Task.CompletedTask;
-    }
-
-    private void OnDirtyChanged(bool dirty) => _isDirty = dirty;
 
     private async Task ConfirmLeaveAsync(LocationChangingContext context)
     {
-        if (!_isDirty)
+        if (!AnyDirty)
             return;
 
+        var dirtyFiles = string.Join(", ", new[] { _dirty1 ? File : null, _dirty2 ? File2 : null }.OfType<string>());
         var leave = await DialogService.ShowMessageBoxAsync(Locals.EditorUnsaved,
-            string.Format(Locals.EditorLeaveConfirm, _fileName),
+            string.Format(Locals.EditorLeaveConfirm, dirtyFiles),
             yesText: Locals.EditorDiscard, cancelText: Locals.ButtonCancel);
         if (leave != true)
             context.PreventNavigation();
     }
-
-    private async Task DisposeContentAsync()
-    {
-        if (_infos?.ContentStream is { } stream)
-            await stream.DisposeAsync();
-        _infos = null;
-    }
-
-    public async ValueTask DisposeAsync() => await DisposeContentAsync();
 }

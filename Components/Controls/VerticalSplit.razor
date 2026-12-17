@@ -1,0 +1,46 @@
+@* Two panes one above the other with a draggable bar (double-click resets to 50/50).
+   MudSplitter (CodeBeam) only splits side by side, so this covers the stacked layout. *@
+@implements IAsyncDisposable
+@inject IJSRuntime JS
+
+<div class="kontor-vsplit" @ref="_container">
+    <div class="kontor-vsplit-pane">@Top</div>
+    <div class="kontor-vsplit-bar" @ref="_bar"></div>
+    <div class="kontor-vsplit-pane">@Bottom</div>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public RenderFragment? Top { get; set; }
+    [Parameter, EditorRequired] public RenderFragment? Bottom { get; set; }
+
+    private ElementReference _container;
+    private ElementReference _bar;
+    private IJSObjectReference? _module;
+    private IJSObjectReference? _split;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!firstRender)
+            return;
+        _module = await JS.InvokeAsync<IJSObjectReference>("import", "./js/kontor.js");
+        _split = await _module.InvokeAsync<IJSObjectReference>("initVerticalSplit", _container, _bar);
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        try
+        {
+            if (_split != null)
+            {
+                await _split.InvokeVoidAsync("dispose");
+                await _split.DisposeAsync();
+            }
+            if (_module != null)
+                await _module.DisposeAsync();
+        }
+        catch (JSDisconnectedException)
+        {
+            // Circuit is gone, nothing to clean up in the browser.
+        }
+    }
+}
