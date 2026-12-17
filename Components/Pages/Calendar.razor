@@ -1,0 +1,34 @@
+@page "/calendar"
+
+<PageTitle>@Locals.PageTitleCalendar</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">@Locals.CalendarHeading</MudText>
+<MudText Typo="Typo.body1" Class="mb-8">@Locals.CalendarDescription</MudText>
+
+<MudCalendar T="CalendarItem" Items="_events" View="CalendarView.Month"
+             ShowTodayButton="true" ShowDropdownViewSelector="true" />
+
+@code {
+    private readonly List<CalendarItem> _events = new()
+    {
+        new CalendarItem
+        {
+            Start = DateTime.Today.AddHours(9),
+            End = DateTime.Today.AddHours(10),
+            Text = "Team Meeting"
+        },
+        new CalendarItem
+        {
+            Start = DateTime.Today.AddDays(2),
+            End = DateTime.Today.AddDays(2),
+            AllDay = true,
+            Text = "Project Deadline"
+        },
+        new CalendarItem
+        {
+            Start = DateTime.Today.AddDays(5).AddHours(14),
+            End = DateTime.Today.AddDays(5).AddHours(15).AddMinutes(30),
+            Text = "Customer Call"
+        },
+    };
+}

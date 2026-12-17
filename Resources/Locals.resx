@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Application</value>
+  </data>
+  <data name="NavHome" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="NavCounter" xml:space="preserve">
+    <value>Counter</value>
+  </data>
+  <data name="NavWeather" xml:space="preserve">
+    <value>Weather</value>
+  </data>
+  <data name="PageTitleHome" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="PageTitleCounter" xml:space="preserve">
+    <value>Counter</value>
+  </data>
+  <data name="PageTitleWeather" xml:space="preserve">
+    <value>Weather</value>
+  </data>
+  <data name="HomeGreeting" xml:space="preserve">
+    <value>Hello, world!</value>
+  </data>
+  <data name="HomeWelcome" xml:space="preserve">
+    <value>Welcome to your new app, powered by MudBlazor and the .NET 10 Template!</value>
+  </data>
+  <data name="CounterHeading" xml:space="preserve">
+    <value>Counter</value>
+  </data>
+  <data name="CounterCurrentCount" xml:space="preserve">
+    <value>Current count: {0}</value>
+  </data>
+  <data name="CounterClickMe" xml:space="preserve">
+    <value>Click me</value>
+  </data>
+  <data name="WeatherHeading" xml:space="preserve">
+    <value>Weather forecast</value>
+  </data>
+  <data name="WeatherDescription" xml:space="preserve">
+    <value>This component demonstrates fetching data from the server.</value>
+  </data>
+  <data name="WeatherColumnDate" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="WeatherColumnTempC" xml:space="preserve">
+    <value>Temp. (C)</value>
+  </data>
+  <data name="WeatherColumnTempF" xml:space="preserve">
+    <value>Temp. (F)</value>
+  </data>
+  <data name="WeatherColumnSummary" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="WeatherSortBy" xml:space="preserve">
+    <value>Sort By</value>
+  </data>
+  <data name="KeyboardDemoHeading" xml:space="preserve">
+    <value>On-Screen Keyboard</value>
+  </data>
+  <data name="KeyboardDemoDescription" xml:space="preserve">
+    <value>Focus the field below to try the docked on-screen keyboard (MudKeyboard). It attaches to every editable field automatically.</value>
+  </data>
+  <data name="KeyboardDemoFieldLabel" xml:space="preserve">
+    <value>Try it here</value>
+  </data>
+  <data name="NavSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="PageTitleSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SettingsHeading" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SettingsKeyboardLabel" xml:space="preserve">
+    <value>On-Screen Keyboard</value>
+  </data>
+  <data name="SettingsKeyboardDescription" xml:space="preserve">
+    <value>Show a docked on-screen keyboard when an input field is focused.</value>
+  </data>
+  <data name="NavCalendar" xml:space="preserve">
+    <value>Calendar</value>
+  </data>
+  <data name="PageTitleCalendar" xml:space="preserve">
+    <value>Calendar</value>
+  </data>
+  <data name="CalendarHeading" xml:space="preserve">
+    <value>Calendar</value>
+  </data>
+  <data name="CalendarDescription" xml:space="preserve">
+    <value>This component demonstrates Heron.MudCalendar with a few sample events.</value>
+  </data>
+</root>

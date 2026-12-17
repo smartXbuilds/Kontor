@@ -1,0 +1,115 @@
+using MudBlazor.Services;
+using Kontor.Components;
+using Microsoft.AspNetCore.Localization;
+using MudKeyboard.Extensions;
+using OpenTelemetry;
+using OpenTelemetry.Exporter;
+using OpenTelemetry.Logs;
+using OpenTelemetry.Metrics;
+using OpenTelemetry.Resources;
+using OpenTelemetry.Trace;
+using System.Globalization;
+
+var supportedCultures = new[]
+{
+    new CultureInfo("en-US"),
+    new CultureInfo("de-DE"),
+};
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add MudBlazor services
+builder.Services.AddMudServices();
+
+// On-screen keyboard (MudKeyboard): global docked keyboard, attaches to every
+// editable field by default (KeyboardAttachMode.AllInputs). See MainLayout.razor
+// for the <MudKeyboardHost /> placement.
+builder.Services.AddMudKeyboard();
+builder.Services.AddScoped<Kontor.Services.KeyboardPreferenceService>();
+
+// Localization: RESX-backed UI strings (see Resources/Locals.resx), switched via
+// the Culture/Set cookie endpoint below — no IStringLocalizer, no client-side i18n JS.
+builder.Services.AddLocalization();
+builder.Services.Configure<RequestLocalizationOptions>(options =>
+{
+    options.SupportedCultures = supportedCultures;
+    options.SupportedUICultures = supportedCultures;
+});
+
+// OpenTelemetry: traces + metrics + logs, exported via OTLP for local evaluation
+// (e.g. with the .NET Aspire Dashboard, see README.md). Endpoint is read from the
+// standard OTEL_EXPORTER_OTLP_ENDPOINT env var / OpenTelemetry:OtlpEndpoint config key,
+// defaulting to http://localhost:4317 (OTLP/gRPC) when unset.
+var otlpEndpoint = builder.Configuration["OpenTelemetry:OtlpEndpoint"];
+builder.Logging.AddOpenTelemetry(options =>
+{
+    options.IncludeFormattedMessage = true;
+    options.IncludeScopes = true;
+});
+var otelBuilder = builder.Services.AddOpenTelemetry()
+    .ConfigureResource(resource => resource.AddService(builder.Environment.ApplicationName))
+    .WithTracing(tracing => tracing
+        .AddAspNetCoreInstrumentation()
+        .AddHttpClientInstrumentation())
+    .WithMetrics(metrics => metrics
+        .AddAspNetCoreInstrumentation()
+        .AddHttpClientInstrumentation());
+
+if (Uri.TryCreate(otlpEndpoint, UriKind.Absolute, out var otlpUri))
+{
+    otelBuilder.UseOtlpExporter(OtlpExportProtocol.Grpc, otlpUri);
+}
+else
+{
+    otelBuilder.UseOtlpExporter();
+}
+
+// Add services to the container.
+builder.Services.AddRazorComponents()
+    .AddInteractiveServerComponents();
+
+var app = builder.Build();
+
+app.UseRequestLocalization(new RequestLocalizationOptions
+{
+    DefaultRequestCulture = new RequestCulture("en-US"),
+    SupportedCultures = supportedCultures,
+    SupportedUICultures = supportedCultures
+});
+
+// Configure the HTTP request pipeline.
+if (!app.Environment.IsDevelopment())
+{
+    app.UseExceptionHandler("/Error", createScopeForErrors: true);
+    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
+    app.UseHsts();
+}
+app.UseStatusCodePagesWithReExecute("/not-found", createScopeForStatusCodePages: true);
+
+app.UseHttpsRedirection();
+
+
+app.UseAntiforgery();
+
+app.MapStaticAssets();
+app.MapRazorComponents<App>()
+    .AddInteractiveServerRenderMode();
+
+// Sets the ASP.NET Core culture cookie and redirects back; UseRequestLocalization
+// picks it up on the next request. Called by CultureSelector.razor.
+app.MapGet("Culture/Set", (HttpRequest request, string culture, string redirectUri) =>
+{
+    request.HttpContext.Response.Cookies.Append(
+        CookieRequestCultureProvider.DefaultCookieName,
+        CookieRequestCultureProvider.MakeCookieValue(new RequestCulture(culture, culture)),
+        new CookieOptions
+        {
+            IsEssential = true,
+            Path = "/",
+            Expires = DateTimeOffset.UtcNow.AddYears(1)
+        });
+
+    return Results.LocalRedirect(redirectUri);
+});
+
+app.Run();
