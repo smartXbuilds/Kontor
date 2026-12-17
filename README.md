@@ -20,12 +20,20 @@ und [MudBlazor.Markdown](https://github.com/MyNihongo/MudBlazor.Markdown).
 Der Teiler lässt sich ziehen, ein Doppelklick auf den Übereinander-Teiler setzt 50/50. Ansicht wechseln geht nur ohne
 ungespeicherte Änderungen, weil die Editoren dabei neu geladen werden.
 
-**PDF-Export:** Der PDF-Knopf im Kopf einer Datei schreibt `<name>.pdf` neben die Datei und bietet an, sie zu öffnen.
+**PDF-Export:** Der PDF-Knopf im Kopf einer Datei öffnet einen Dialog für Seitenformat, Ausrichtung, Rand,
+Kopf- und Fußzeile (je links/Mitte/rechts, Platzhalter `{page}`, `{pages}`, `{datei}`, `{datum}`), „erste Seite ohne
+Kopf- und Fußzeile“ und Wasserzeichen. Die letzten Einstellungen liegen in `.kontor/pdf-settings.json` im
+Dokumentenordner. Die PDF wird als `<name>.pdf` neben die Datei geschrieben.
 Umgewandelt wird mit [OfficeIMO](https://github.com/EvotecIT/OfficeIMO) (MIT, eigene PDF-Engine, kein LibreOffice
-und kein Browser), siehe `Services/PdfExporter.cs`. Es wird die gespeicherte Fassung umgewandelt, deshalb ist der Knopf
-bei ungespeicherten Änderungen gesperrt. `.doc` und `.csv` liest MudBlazor.Extensions ein und gibt sie als docx bzw.
-xlsx an OfficeIMO weiter. JSON wird als Code-Block gedruckt. Notizbücher (`.mxnb`) haben keinen Export, dafür bleibt
-der Druck des Notebook-Editors.
+und kein Browser), siehe `Services/PdfConversion.cs`. Es wird die gespeicherte Fassung umgewandelt, deshalb ist der Knopf
+bei ungespeicherten Änderungen gesperrt.
+- `.doc` und `.csv` liest MudBlazor.Extensions ein und gibt sie als docx bzw. xlsx an OfficeIMO weiter.
+- JSON wird als Code-Block gedruckt.
+- „Wie im Dokument“ behält Format und Ränder der Quelle; Markdown, JSON und Tabellen ohne eigene Seiteneinrichtung
+  bekommen A4.
+- Folien behalten ihre Größe. Kopf-, Fußzeile und Wasserzeichen werden dort nachträglich auf die PDF gestempelt,
+  weil Folien keinen Rand haben.
+- Notizbücher (`.mxnb`) haben keinen Export, dafür bleibt der Druck des Notebook-Editors.
 
 ## Starten
 

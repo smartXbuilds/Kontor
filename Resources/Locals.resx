@@ -226,4 +226,64 @@
   <data name="EditorOpen" xml:space="preserve">
     <value>Open</value>
   </data>
+  <data name="PdfPageFormat" xml:space="preserve">
+    <value>Page size</value>
+  </data>
+  <data name="PdfOrientation" xml:space="preserve">
+    <value>Orientation</value>
+  </data>
+  <data name="PdfAsDocument" xml:space="preserve">
+    <value>As in the document</value>
+  </data>
+  <data name="PdfPortrait" xml:space="preserve">
+    <value>Portrait</value>
+  </data>
+  <data name="PdfLandscape" xml:space="preserve">
+    <value>Landscape</value>
+  </data>
+  <data name="PdfMargin" xml:space="preserve">
+    <value>Margin (mm)</value>
+  </data>
+  <data name="PdfMarginHelp" xml:space="preserve">
+    <value>Empty: as in the document</value>
+  </data>
+  <data name="PdfHeader" xml:space="preserve">
+    <value>Header</value>
+  </data>
+  <data name="PdfFooter" xml:space="preserve">
+    <value>Footer</value>
+  </data>
+  <data name="PdfLeft" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="PdfCenter" xml:space="preserve">
+    <value>Center</value>
+  </data>
+  <data name="PdfRight" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="PdfSkipFirstPage" xml:space="preserve">
+    <value>No header and footer on the first page</value>
+  </data>
+  <data name="PdfWatermark" xml:space="preserve">
+    <value>Watermark</value>
+  </data>
+  <data name="PdfWatermarkHelp" xml:space="preserve">
+    <value>e.g. DRAFT; empty for none</value>
+  </data>
+  <data name="PdfPlaceholders" xml:space="preserve">
+    <value>Placeholders: {page} page, {pages} page count, {datei} file name, {datum} date</value>
+  </data>
+  <data name="PdfSlidesNote" xml:space="preserve">
+    <value>Slides keep their size: page size, orientation and margin do not apply.</value>
+  </data>
+  <data name="PdfExport" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="PdfReset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="PdfFooterDefault" xml:space="preserve">
+    <value>Page {page} of {pages}</value>
+  </data>
 </root>

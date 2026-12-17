@@ -1,0 +1,73 @@
+@* Layout of a PDF export: page, header, footer, watermark. Returns the edited PdfExportSettings as result data. *@
+
+<MudDialog>
+    <DialogContent>
+        <MudStack Spacing="3">
+            @if (IsPresentation)
+            {
+                <MudAlert Severity="Severity.Info" Dense="true">@Locals.PdfSlidesNote</MudAlert>
+            }
+            <MudStack Row="true" Spacing="3">
+                <MudSelect T="PdfPageFormat" @bind-Value="_settings.PageFormat" Label="@Locals.PdfPageFormat"
+                           Disabled="IsPresentation" Dense="true">
+                    @foreach (var format in Enum.GetValues<PdfPageFormat>())
+                    {
+                        <MudSelectItem Value="format">@(format == PdfPageFormat.Document ? Locals.PdfAsDocument : format.ToString())</MudSelectItem>
+                    }
+                </MudSelect>
+                <MudSelect T="PdfPageOrientation" @bind-Value="_settings.Orientation" Label="@Locals.PdfOrientation"
+                           Disabled="IsPresentation" Dense="true">
+                    <MudSelectItem Value="PdfPageOrientation.Document">@Locals.PdfAsDocument</MudSelectItem>
+                    <MudSelectItem Value="PdfPageOrientation.Portrait">@Locals.PdfPortrait</MudSelectItem>
+                    <MudSelectItem Value="PdfPageOrientation.Landscape">@Locals.PdfLandscape</MudSelectItem>
+                </MudSelect>
+                <MudNumericField T="double?" @bind-Value="_settings.MarginMillimeters" Label="@Locals.PdfMargin"
+                                 HelperText="@Locals.PdfMarginHelp" Min="0" Max="60" Clearable="true"
+                                 Disabled="IsPresentation" />
+            </MudStack>
+
+            <MudText Typo="Typo.subtitle2">@Locals.PdfHeader</MudText>
+            <MudStack Row="true" Spacing="3">
+                <MudTextField @bind-Value="_settings.HeaderLeft" Label="@Locals.PdfLeft" Clearable="true" />
+                <MudTextField @bind-Value="_settings.HeaderCenter" Label="@Locals.PdfCenter" Clearable="true" />
+                <MudTextField @bind-Value="_settings.HeaderRight" Label="@Locals.PdfRight" Clearable="true" />
+            </MudStack>
+
+            <MudText Typo="Typo.subtitle2">@Locals.PdfFooter</MudText>
+            <MudStack Row="true" Spacing="3">
+                <MudTextField @bind-Value="_settings.FooterLeft" Label="@Locals.PdfLeft" Clearable="true" />
+                <MudTextField @bind-Value="_settings.FooterCenter" Label="@Locals.PdfCenter" Clearable="true" />
+                <MudTextField @bind-Value="_settings.FooterRight" Label="@Locals.PdfRight" Clearable="true" />
+            </MudStack>
+            <MudText Typo="Typo.caption">@Locals.PdfPlaceholders</MudText>
+
+            <MudSwitch T="bool" @bind-Value="_settings.SkipFirstPage" Label="@Locals.PdfSkipFirstPage" Color="Color.Primary" />
+            <MudTextField @bind-Value="_settings.Watermark" Label="@Locals.PdfWatermark"
+                          HelperText="@Locals.PdfWatermarkHelp" Clearable="true" />
+        </MudStack>
+    </DialogContent>
+    <DialogActions>
+        <MudButton OnClick="Reset">@Locals.PdfReset</MudButton>
+        <MudSpacer />
+        <MudButton OnClick="@(() => MudDialog.Cancel())">@Locals.ButtonCancel</MudButton>
+        <MudButton Color="Color.Primary" Variant="Variant.Filled" StartIcon="@Icons.Material.Filled.PictureAsPdf"
+                   OnClick="@(() => MudDialog.Close(DialogResult.Ok(_settings)))">@Locals.PdfExport</MudButton>
+    </DialogActions>
+</MudDialog>
+
+@code {
+    [CascadingParameter] public IMudDialogInstance MudDialog { get; set; } = default!;
+
+    /// <summary>Starting values; the dialog edits a copy.</summary>
+    [Parameter, EditorRequired] public PdfExportSettings Settings { get; set; } = default!;
+
+    [Parameter] public DocumentKind Kind { get; set; }
+
+    private PdfExportSettings _settings = new();
+
+    private bool IsPresentation => Kind == DocumentKind.Presentation;
+
+    protected override void OnInitialized() => _settings = Settings.Clone();
+
+    private void Reset() => _settings = PdfExportSettings.CreateDefault();
+}

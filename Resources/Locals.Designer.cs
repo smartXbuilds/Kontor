@@ -162,5 +162,45 @@ namespace Kontor.Resources
         public static string EditorExportPdfFailed => ResourceManager.GetString("EditorExportPdfFailed", resourceCulture)!;
 
         public static string EditorOpen => ResourceManager.GetString("EditorOpen", resourceCulture)!;
+
+        public static string PdfPageFormat => ResourceManager.GetString("PdfPageFormat", resourceCulture)!;
+
+        public static string PdfOrientation => ResourceManager.GetString("PdfOrientation", resourceCulture)!;
+
+        public static string PdfAsDocument => ResourceManager.GetString("PdfAsDocument", resourceCulture)!;
+
+        public static string PdfPortrait => ResourceManager.GetString("PdfPortrait", resourceCulture)!;
+
+        public static string PdfLandscape => ResourceManager.GetString("PdfLandscape", resourceCulture)!;
+
+        public static string PdfMargin => ResourceManager.GetString("PdfMargin", resourceCulture)!;
+
+        public static string PdfMarginHelp => ResourceManager.GetString("PdfMarginHelp", resourceCulture)!;
+
+        public static string PdfHeader => ResourceManager.GetString("PdfHeader", resourceCulture)!;
+
+        public static string PdfFooter => ResourceManager.GetString("PdfFooter", resourceCulture)!;
+
+        public static string PdfLeft => ResourceManager.GetString("PdfLeft", resourceCulture)!;
+
+        public static string PdfCenter => ResourceManager.GetString("PdfCenter", resourceCulture)!;
+
+        public static string PdfRight => ResourceManager.GetString("PdfRight", resourceCulture)!;
+
+        public static string PdfSkipFirstPage => ResourceManager.GetString("PdfSkipFirstPage", resourceCulture)!;
+
+        public static string PdfWatermark => ResourceManager.GetString("PdfWatermark", resourceCulture)!;
+
+        public static string PdfWatermarkHelp => ResourceManager.GetString("PdfWatermarkHelp", resourceCulture)!;
+
+        public static string PdfPlaceholders => ResourceManager.GetString("PdfPlaceholders", resourceCulture)!;
+
+        public static string PdfSlidesNote => ResourceManager.GetString("PdfSlidesNote", resourceCulture)!;
+
+        public static string PdfExport => ResourceManager.GetString("PdfExport", resourceCulture)!;
+
+        public static string PdfReset => ResourceManager.GetString("PdfReset", resourceCulture)!;
+
+        public static string PdfFooterDefault => ResourceManager.GetString("PdfFooterDefault", resourceCulture)!;
     }
 }

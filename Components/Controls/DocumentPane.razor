@@ -217,10 +217,20 @@
         }
     }
 
-    /// <summary>Writes "name.pdf" next to the file; asks before replacing an existing PDF.</summary>
+    /// <summary>Asks for the layout, then writes "name.pdf" next to the file; asks before replacing an existing PDF.</summary>
     private async Task ExportPdfAsync()
     {
         var source = _fileName!;
+        var parameters = new DialogParameters<PdfExportDialog>
+        {
+            { d => d.Settings, await PdfExporter.LoadSettingsAsync() },
+            { d => d.Kind, _kind },
+        };
+        var dialog = await DialogService.ShowAsync<PdfExportDialog>(Locals.EditorExportPdf, parameters,
+            new DialogOptions { MaxWidth = MaxWidth.Medium, FullWidth = true, CloseButton = true });
+        if (await dialog.Result is not { Canceled: false, Data: PdfExportSettings settings })
+            return;
+
         var target = PdfExporter.PdfNameFor(source);
         if (Store.Exists(target))
         {
@@ -234,7 +244,7 @@
         _exporting = true;
         try
         {
-            await PdfExporter.ExportAsync(source, target);
+            await PdfExporter.ExportAsync(source, target, settings);
             Snackbar.Add(string.Format(Locals.EditorExportPdfDone, target), Severity.Success, options =>
             {
                 options.Action = Locals.EditorOpen;

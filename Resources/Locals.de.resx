@@ -226,4 +226,64 @@
   <data name="EditorOpen" xml:space="preserve">
     <value>Öffnen</value>
   </data>
+  <data name="PdfPageFormat" xml:space="preserve">
+    <value>Seitenformat</value>
+  </data>
+  <data name="PdfOrientation" xml:space="preserve">
+    <value>Ausrichtung</value>
+  </data>
+  <data name="PdfAsDocument" xml:space="preserve">
+    <value>Wie im Dokument</value>
+  </data>
+  <data name="PdfPortrait" xml:space="preserve">
+    <value>Hochformat</value>
+  </data>
+  <data name="PdfLandscape" xml:space="preserve">
+    <value>Querformat</value>
+  </data>
+  <data name="PdfMargin" xml:space="preserve">
+    <value>Rand (mm)</value>
+  </data>
+  <data name="PdfMarginHelp" xml:space="preserve">
+    <value>Leer: wie im Dokument</value>
+  </data>
+  <data name="PdfHeader" xml:space="preserve">
+    <value>Kopfzeile</value>
+  </data>
+  <data name="PdfFooter" xml:space="preserve">
+    <value>Fußzeile</value>
+  </data>
+  <data name="PdfLeft" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="PdfCenter" xml:space="preserve">
+    <value>Mitte</value>
+  </data>
+  <data name="PdfRight" xml:space="preserve">
+    <value>Rechts</value>
+  </data>
+  <data name="PdfSkipFirstPage" xml:space="preserve">
+    <value>Erste Seite ohne Kopf- und Fußzeile</value>
+  </data>
+  <data name="PdfWatermark" xml:space="preserve">
+    <value>Wasserzeichen</value>
+  </data>
+  <data name="PdfWatermarkHelp" xml:space="preserve">
+    <value>z. B. ENTWURF; leer für keines</value>
+  </data>
+  <data name="PdfPlaceholders" xml:space="preserve">
+    <value>Platzhalter: {page} Seite, {pages} Seitenanzahl, {datei} Dateiname, {datum} Datum</value>
+  </data>
+  <data name="PdfSlidesNote" xml:space="preserve">
+    <value>Folien behalten ihre Größe: Seitenformat, Ausrichtung und Rand gelten hier nicht.</value>
+  </data>
+  <data name="PdfExport" xml:space="preserve">
+    <value>Exportieren</value>
+  </data>
+  <data name="PdfReset" xml:space="preserve">
+    <value>Zurücksetzen</value>
+  </data>
+  <data name="PdfFooterDefault" xml:space="preserve">
+    <value>Seite {page} von {pages}</value>
+  </data>
 </root>

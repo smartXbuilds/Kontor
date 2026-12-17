@@ -1,26 +1,23 @@
-using MudBlazor.Extensions.Office.Document;
-using MudBlazor.Extensions.Office.Spreadsheet;
-using OfficeIMO.Excel;
-using OfficeIMO.Excel.Pdf;
-using OfficeIMO.Markdown;
-using OfficeIMO.Markdown.Pdf;
-using OfficeIMO.OpenDocument;
-using OfficeIMO.OpenDocument.Odt.Pdf;
-using OfficeIMO.PowerPoint;
-using OfficeIMO.PowerPoint.Pdf;
-using OfficeIMO.Rtf;
-using OfficeIMO.Rtf.Pdf;
-using OfficeIMO.Word;
-using OfficeIMO.Word.Pdf;
+using System.Text.Json;
+using System.Text.Json.Serialization;
 
 namespace Kontor.Services;
 
 /// <summary>
-/// Converts a stored document to PDF with OfficeIMO (MIT, own PDF engine: no LibreOffice, no browser).
+/// Exports a stored document to PDF (see <see cref="PdfConversion"/>) and remembers the last layout
+/// in ".kontor/pdf-settings.json" in the documents folder.
 /// Converts the file as saved, so unsaved changes in an editor are not included.
 /// </summary>
 public sealed class PdfExporter(DocumentStore store, ILogger<PdfExporter> logger)
 {
+    private static readonly JsonSerializerOptions JsonOptions = new()
+    {
+        WriteIndented = true,
+        Converters = { new JsonStringEnumConverter() },
+    };
+
+    private string SettingsPath => Path.Combine(store.RootPath, ".kontor", "pdf-settings.json");
+
     /// <summary>Notebooks (.mxnb) have no converter; PDFs need none.</summary>
     public static bool CanExport(DocumentKind kind) => kind is
         DocumentKind.Document or DocumentKind.Spreadsheet or DocumentKind.Presentation
@@ -29,72 +26,49 @@ public sealed class PdfExporter(DocumentStore store, ILogger<PdfExporter> logger
     /// <summary>"Brief.docx" → "Brief.pdf".</summary>
     public static string PdfNameFor(string fileName) => Path.GetFileNameWithoutExtension(fileName) + ".pdf";
 
-    /// <summary>Writes the PDF of <paramref name="fileName"/> to <paramref name="pdfName"/>, replacing an existing file.</summary>
-    public async Task ExportAsync(string fileName, string pdfName, CancellationToken ct = default)
+    /// <summary>The layout of the last export, or the defaults.</summary>
+    public async Task<PdfExportSettings> LoadSettingsAsync(CancellationToken ct = default)
     {
+        if (!File.Exists(SettingsPath))
+            return PdfExportSettings.CreateDefault();
+        try
+        {
+            await using var file = File.OpenRead(SettingsPath);
+            return await JsonSerializer.DeserializeAsync<PdfExportSettings>(file, JsonOptions, ct) ?? PdfExportSettings.CreateDefault();
+        }
+        catch (Exception ex) when (ex is JsonException or IOException)
+        {
+            logger.LogWarning(ex, "Ignoring unreadable {Path}", SettingsPath);
+            return PdfExportSettings.CreateDefault();
+        }
+    }
+
+    /// <summary>Writes the PDF of <paramref name="fileName"/> to <paramref name="pdfName"/>, replacing an existing file.</summary>
+    public async Task ExportAsync(string fileName, string pdfName, PdfExportSettings settings, CancellationToken ct = default)
+    {
+        await SaveSettingsAsync(settings, ct);
+
+        var resolved = PdfConversion.Resolve(settings, fileName, DateTime.Now);
         using var input = await store.ReadAsync(fileName, ct);
         using var output = new MemoryStream();
         // The conversion is CPU-bound; keep it off the circuit's synchronization context.
-        await Task.Run(() => Convert(fileName, input, output, ct), ct);
+        await Task.Run(() => PdfConversion.Convert(fileName, input, output, resolved, ct), ct);
         output.Position = 0;
         await store.SaveAsync(pdfName, output, ct);
         logger.LogInformation("Exported {FileName} to {PdfName}", fileName, pdfName);
     }
 
-    private static void Convert(string fileName, MemoryStream input, Stream output, CancellationToken ct)
+    private async Task SaveSettingsAsync(PdfExportSettings settings, CancellationToken ct)
     {
-        switch (Path.GetExtension(fileName).ToLowerInvariant())
+        try
         {
-            case ".docx":
-                WordDocument.Load(input).SaveAsPdf(output, cancellationToken: ct);
-                break;
-            case ".doc":
-                // OfficeIMO's .doc import is not public: MudBlazor.Extensions reads it (as the editor does) into a docx.
-                using (var docx = new MemoryStream())
-                {
-                    TextDocument.Load(input, DocumentFileFormat.Doc).Save(docx);
-                    docx.Position = 0;
-                    WordDocument.Load(docx).SaveAsPdf(output, cancellationToken: ct);
-                }
-                break;
-            case ".rtf":
-                RtfDocument.Load(input.ToArray(), cancellationToken: ct).SaveAsPdf(output, cancellationToken: ct);
-                break;
-            case ".odt":
-                OdtDocument.Load(input).SaveAsPdf(output, cancellationToken: ct);
-                break;
-            case ".xlsx":
-                ExcelDocument.Load(input).SaveAsPdf(output, cancellationToken: ct);
-                break;
-            case ".csv":
-                // OfficeIMO reads no CSV: MudBlazor.Extensions parses it (as the spreadsheet editor does) into an xlsx.
-                using (var xlsx = new MemoryStream())
-                {
-                    XlsxWriter.Write(CsvFormat.Read(input, null), xlsx);
-                    xlsx.Position = 0;
-                    ExcelDocument.Load(xlsx).SaveAsPdf(output, cancellationToken: ct);
-                }
-                break;
-            case ".pptx":
-                PowerPointDocument.Load(input).SaveAsPdf(output, cancellationToken: ct);
-                break;
-            case ".md":
-                MarkdownDocument.Parse(ReadText(input)).SaveAsPdf(output, cancellationToken: ct);
-                break;
-            case ".json":
-                // Printed as a code block, so indentation and monospace stay.
-                var json = ReadText(input).TrimEnd();
-                var fence = json.Contains("```") ? "~~~~" : "```";
-                MarkdownDocument.Parse($"{fence}json\n{json}\n{fence}\n").SaveAsPdf(output, cancellationToken: ct);
-                break;
-            default:
-                throw new NotSupportedException($"No PDF export for \"{fileName}\".");
+            Directory.CreateDirectory(Path.GetDirectoryName(SettingsPath)!);
+            await File.WriteAllTextAsync(SettingsPath, JsonSerializer.Serialize(settings, JsonOptions), ct);
         }
-    }
-
-    private static string ReadText(Stream input)
-    {
-        using var reader = new StreamReader(input, leaveOpen: true);
-        return reader.ReadToEnd();
+        catch (IOException ex)
+        {
+            // Not worth failing the export over.
+            logger.LogWarning(ex, "Could not save {Path}", SettingsPath);
+        }
     }
 }
