@@ -4,6 +4,8 @@
 @inject DocumentStore Store
 @inject IDialogService DialogService
 @inject ISnackbar Snackbar
+@inject PdfExporter PdfExporter
+@inject NavigationManager Navigation
 
 <div class="kontor-pane">
     <MudStack Row="true" AlignItems="AlignItems.Center" Spacing="1" Class="kontor-pane-header">
@@ -14,6 +16,13 @@
             <MudChip T="string" Size="Size.Small" Color="Color.Warning" Variant="Variant.Text">@Locals.EditorUnsaved</MudChip>
         }
         <MudSpacer />
+        @if (_error == null && PdfExporter.CanExport(_kind))
+        {
+            @* Converts the saved file, so it waits for unsaved changes to be saved. *@
+            <MudIconButton Icon="@Icons.Material.Filled.PictureAsPdf" Size="Size.Small"
+                           Disabled="@(_isDirty || _exporting)" OnClick="ExportPdfAsync"
+                           title="@(_isDirty ? Locals.EditorSaveFirst : Locals.EditorExportPdf)" />
+        }
         @HeaderActions
     </MudStack>
 
@@ -90,6 +99,7 @@
     private string? _error;
     private bool _isDirty;
     private string? _renamedTo;
+    private bool _exporting;
 
     public bool IsDirty => _isDirty;
 
@@ -204,6 +214,45 @@
             _renamedTo = null;
             // The editor marked the document clean before Saved, so the host's NavigationLock does not ask.
             await Renamed.InvokeAsync(name);
+        }
+    }
+
+    /// <summary>Writes "name.pdf" next to the file; asks before replacing an existing PDF.</summary>
+    private async Task ExportPdfAsync()
+    {
+        var source = _fileName!;
+        var target = PdfExporter.PdfNameFor(source);
+        if (Store.Exists(target))
+        {
+            var overwrite = await DialogService.ShowMessageBoxAsync(Locals.EditorExportPdf,
+                string.Format(Locals.EditorOverwriteConfirm, target),
+                yesText: Locals.EditorOverwrite, cancelText: Locals.ButtonCancel);
+            if (overwrite != true)
+                return;
+        }
+
+        _exporting = true;
+        try
+        {
+            await PdfExporter.ExportAsync(source, target);
+            Snackbar.Add(string.Format(Locals.EditorExportPdfDone, target), Severity.Success, options =>
+            {
+                options.Action = Locals.EditorOpen;
+                options.OnClick = _ =>
+                {
+                    Navigation.NavigateTo($"edit?file={Uri.EscapeDataString(target)}");
+                    return Task.CompletedTask;
+                };
+            });
+        }
+        catch (Exception ex)
+        {
+            // OfficeIMO throws various exception types on files it cannot read; the editor stays usable.
+            Snackbar.Add(string.Format(Locals.EditorExportPdfFailed, ex.Message), Severity.Error);
+        }
+        finally
+        {
+            _exporting = false;
         }
     }
 

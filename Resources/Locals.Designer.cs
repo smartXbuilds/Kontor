@@ -154,5 +154,13 @@ namespace Kontor.Resources
         public static string TextViewPreview => ResourceManager.GetString("TextViewPreview", resourceCulture)!;
 
         public static string JsonInvalid => ResourceManager.GetString("JsonInvalid", resourceCulture)!;
+
+        public static string EditorExportPdf => ResourceManager.GetString("EditorExportPdf", resourceCulture)!;
+
+        public static string EditorExportPdfDone => ResourceManager.GetString("EditorExportPdfDone", resourceCulture)!;
+
+        public static string EditorExportPdfFailed => ResourceManager.GetString("EditorExportPdfFailed", resourceCulture)!;
+
+        public static string EditorOpen => ResourceManager.GetString("EditorOpen", resourceCulture)!;
     }
 }

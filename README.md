@@ -20,6 +20,13 @@ und [MudBlazor.Markdown](https://github.com/MyNihongo/MudBlazor.Markdown).
 Der Teiler lässt sich ziehen, ein Doppelklick auf den Übereinander-Teiler setzt 50/50. Ansicht wechseln geht nur ohne
 ungespeicherte Änderungen, weil die Editoren dabei neu geladen werden.
 
+**PDF-Export:** Der PDF-Knopf im Kopf einer Datei schreibt `<name>.pdf` neben die Datei und bietet an, sie zu öffnen.
+Umgewandelt wird mit [OfficeIMO](https://github.com/EvotecIT/OfficeIMO) (MIT, eigene PDF-Engine, kein LibreOffice
+und kein Browser), siehe `Services/PdfExporter.cs`. Es wird die gespeicherte Fassung umgewandelt, deshalb ist der Knopf
+bei ungespeicherten Änderungen gesperrt. `.doc` und `.csv` liest MudBlazor.Extensions ein und gibt sie als docx bzw.
+xlsx an OfficeIMO weiter. JSON wird als Code-Block gedruckt. Notizbücher (`.mxnb`) haben keinen Export, dafür bleibt
+der Druck des Notebook-Editors.
+
 ## Starten
 
 ```bash

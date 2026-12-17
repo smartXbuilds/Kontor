@@ -33,6 +33,7 @@ MudExtensions.Services.ExtensionServiceCollectionExtensions.AddMudExtensions(bui
 // File storage for the office documents (plain files in a folder, see Kontor:DocumentsPath)
 builder.Services.Configure<KontorOptions>(builder.Configuration.GetSection(KontorOptions.SectionName));
 builder.Services.AddSingleton<DocumentStore>();
+builder.Services.AddSingleton<PdfExporter>();
 
 // Localization: RESX-backed UI strings (see Resources/Locals.resx), switched via
 // the Culture/Set cookie endpoint below — no IStringLocalizer, no client-side i18n JS.

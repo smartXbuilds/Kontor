@@ -214,4 +214,16 @@
   <data name="JsonInvalid" xml:space="preserve">
     <value>Invalid JSON: {0}</value>
   </data>
+  <data name="EditorExportPdf" xml:space="preserve">
+    <value>Export as PDF</value>
+  </data>
+  <data name="EditorExportPdfDone" xml:space="preserve">
+    <value>{0} created</value>
+  </data>
+  <data name="EditorExportPdfFailed" xml:space="preserve">
+    <value>PDF export failed: {0}</value>
+  </data>
+  <data name="EditorOpen" xml:space="preserve">
+    <value>Open</value>
+  </data>
 </root>
