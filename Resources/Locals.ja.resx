@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Kontor</value>
+  </data>
+  <data name="NavHome" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="PageTitleHome" xml:space="preserve">
+    <value>ファイル – Kontor</value>
+  </data>
+  <data name="PageTitleEditor" xml:space="preserve">
+    <value>エディター</value>
+  </data>
+  <data name="ButtonCancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="ButtonCreate" xml:space="preserve">
+    <value>作成</value>
+  </data>
+  <data name="ButtonOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="KindDocument" xml:space="preserve">
+    <value>文書</value>
+  </data>
+  <data name="KindSpreadsheet" xml:space="preserve">
+    <value>スプレッドシート</value>
+  </data>
+  <data name="KindPresentation" xml:space="preserve">
+    <value>プレゼンテーション</value>
+  </data>
+  <data name="KindPdf" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="KindNotebook" xml:space="preserve">
+    <value>ノートブック</value>
+  </data>
+  <data name="HomeNew" xml:space="preserve">
+    <value>新規{0}</value>
+  </data>
+  <data name="HomeUpload" xml:space="preserve">
+    <value>アップロード</value>
+  </data>
+  <data name="HomeSearch" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="HomeColumnName" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="HomeColumnModified" xml:space="preserve">
+    <value>更新日時</value>
+  </data>
+  <data name="HomeColumnSize" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="HomeRename" xml:space="preserve">
+    <value>名前の変更</value>
+  </data>
+  <data name="HomeDelete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="HomeDeleteConfirm" xml:space="preserve">
+    <value>「{0}」をごみ箱に移動しますか？</value>
+  </data>
+  <data name="HomeEmpty" xml:space="preserve">
+    <value>まだ文書がありません。新しく作成するか、ファイルをアップロードしてください。</value>
+  </data>
+  <data name="HomeFolder" xml:space="preserve">
+    <value>文書フォルダー</value>
+  </data>
+  <data name="HomeNamePrompt" xml:space="preserve">
+    <value>ファイル名（拡張子なし）：</value>
+  </data>
+  <data name="HomeUnsupported" xml:space="preserve">
+    <value>「{0}」はサポートされていないファイル形式です。</value>
+  </data>
+  <data name="HomeUploaded" xml:space="preserve">
+    <value>「{0}」をアップロードしました。</value>
+  </data>
+  <data name="EditorBack" xml:space="preserve">
+    <value>ファイル一覧に戻る</value>
+  </data>
+  <data name="EditorUnsaved" xml:space="preserve">
+    <value>未保存の変更があります</value>
+  </data>
+  <data name="EditorNotFound" xml:space="preserve">
+    <value>ファイル「{0}」が見つかりません。</value>
+  </data>
+  <data name="EditorSaveAs" xml:space="preserve">
+    <value>名前を付けて保存</value>
+  </data>
+  <data name="EditorSaveCopy" xml:space="preserve">
+    <value>コピーを保存</value>
+  </data>
+  <data name="EditorSaveAsPrompt" xml:space="preserve">
+    <value>ファイル名（拡張子 {0} が付きます）：</value>
+  </data>
+  <data name="EditorOverwrite" xml:space="preserve">
+    <value>上書き</value>
+  </data>
+  <data name="EditorOverwriteConfirm" xml:space="preserve">
+    <value>「{0}」は既に存在します。上書きしますか？</value>
+  </data>
+  <data name="EditorSaved" xml:space="preserve">
+    <value>「{0}」を保存しました。</value>
+  </data>
+  <data name="EditorSaveFailed" xml:space="preserve">
+    <value>保存に失敗しました：{0}</value>
+  </data>
+  <data name="EditorLeaveConfirm" xml:space="preserve">
+    <value>「{0}」には未保存の変更があります。破棄して移動しますか？</value>
+  </data>
+  <data name="EditorDiscard" xml:space="preserve">
+    <value>破棄</value>
+  </data>
+  <data name="KindMarkdown" xml:space="preserve">
+    <value>Markdown</value>
+  </data>
+  <data name="KindJson" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="EditorOpenSecond" xml:space="preserve">
+    <value>2 つ目の文書を開く</value>
+  </data>
+  <data name="EditorCloseSecond" xml:space="preserve">
+    <value>2 つ目の文書を閉じる</value>
+  </data>
+  <data name="EditorLayoutSide" xml:space="preserve">
+    <value>左右に並べる</value>
+  </data>
+  <data name="EditorLayoutStacked" xml:space="preserve">
+    <value>上下に並べる</value>
+  </data>
+  <data name="EditorSaveFirst" xml:space="preserve">
+    <value>先に変更を保存してください</value>
+  </data>
+  <data name="EditorSelectDocument" xml:space="preserve">
+    <value>文書を選択</value>
+  </data>
+  <data name="EditorNoOtherDocuments" xml:space="preserve">
+    <value>ほかの文書はありません。</value>
+  </data>
+  <data name="TextViewCode" xml:space="preserve">
+    <value>テキストのみ</value>
+  </data>
+  <data name="TextViewSplit" xml:space="preserve">
+    <value>テキストとプレビュー</value>
+  </data>
+  <data name="TextViewPreview" xml:space="preserve">
+    <value>プレビューのみ</value>
+  </data>
+  <data name="JsonInvalid" xml:space="preserve">
+    <value>無効な JSON：{0}</value>
+  </data>
+  <data name="EditorExportPdf" xml:space="preserve">
+    <value>PDF としてエクスポート</value>
+  </data>
+  <data name="EditorExportPdfDone" xml:space="preserve">
+    <value>{0} を作成しました</value>
+  </data>
+  <data name="EditorExportPdfFailed" xml:space="preserve">
+    <value>PDF のエクスポートに失敗しました：{0}</value>
+  </data>
+  <data name="EditorOpen" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="PdfPageFormat" xml:space="preserve">
+    <value>用紙サイズ</value>
+  </data>
+  <data name="PdfOrientation" xml:space="preserve">
+    <value>向き</value>
+  </data>
+  <data name="PdfAsDocument" xml:space="preserve">
+    <value>文書のとおり</value>
+  </data>
+  <data name="PdfPortrait" xml:space="preserve">
+    <value>縦</value>
+  </data>
+  <data name="PdfLandscape" xml:space="preserve">
+    <value>横</value>
+  </data>
+  <data name="PdfMargin" xml:space="preserve">
+    <value>余白（mm）</value>
+  </data>
+  <data name="PdfMarginHelp" xml:space="preserve">
+    <value>空欄：文書のとおり</value>
+  </data>
+  <data name="PdfHeader" xml:space="preserve">
+    <value>ヘッダー</value>
+  </data>
+  <data name="PdfFooter" xml:space="preserve">
+    <value>フッター</value>
+  </data>
+  <data name="PdfLeft" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="PdfCenter" xml:space="preserve">
+    <value>中央</value>
+  </data>
+  <data name="PdfRight" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="PdfSkipFirstPage" xml:space="preserve">
+    <value>最初のページにヘッダーとフッターを付けない</value>
+  </data>
+  <data name="PdfWatermark" xml:space="preserve">
+    <value>透かし</value>
+  </data>
+  <data name="PdfWatermarkHelp" xml:space="preserve">
+    <value>例：下書き。空欄なら透かしなし</value>
+  </data>
+  <data name="PdfPlaceholders" xml:space="preserve">
+    <value>プレースホルダー：{page} ページ番号、{pages} 総ページ数、{datei} ファイル名、{datum} 日付</value>
+  </data>
+  <data name="PdfSlidesNote" xml:space="preserve">
+    <value>スライドは元のサイズのままです。用紙サイズ・向き・余白は適用されません。</value>
+  </data>
+  <data name="PdfExport" xml:space="preserve">
+    <value>エクスポート</value>
+  </data>
+  <data name="PdfReset" xml:space="preserve">
+    <value>リセット</value>
+  </data>
+  <data name="PdfFooterDefault" xml:space="preserve">
+    <value>{page} / {pages} ページ</value>
+  </data>
+  <data name="NavSettings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="NavManual" xml:space="preserve">
+    <value>マニュアル</value>
+  </data>
+  <data name="PageTitleSettings" xml:space="preserve">
+    <value>設定 – Kontor</value>
+  </data>
+  <data name="PageTitleManual" xml:space="preserve">
+    <value>マニュアル – Kontor</value>
+  </data>
+  <data name="SettingsStorage" xml:space="preserve">
+    <value>保存場所</value>
+  </data>
+  <data name="SettingsStorageText" xml:space="preserve">
+    <value>Kontor はデータベースを使いません。各文書は文書フォルダー内の普通のファイルなので、いつでもバックアップ・同期したり、ほかのプログラム（LibreOffice など）で開いたりできます。</value>
+  </data>
+  <data name="SettingsFolder" xml:space="preserve">
+    <value>文書フォルダー</value>
+  </data>
+  <data name="SettingsFolderDefault" xml:space="preserve">
+    <value>既定のフォルダー（Kontor:DocumentsPath は空）</value>
+  </data>
+  <data name="SettingsFolderConfigured" xml:space="preserve">
+    <value>Kontor:DocumentsPath = "{0}" で設定</value>
+  </data>
+  <data name="SettingsFolderHowTo" xml:space="preserve">
+    <value>変更するには、appsettings.json の Kontor:DocumentsPath か環境変数 Kontor__DocumentsPath を設定し、Kontor を再起動してください。「~」はホームフォルダーを表します。</value>
+  </data>
+  <data name="SettingsDocumentCount" xml:space="preserve">
+    <value>文書</value>
+  </data>
+  <data name="SettingsTrash" xml:space="preserve">
+    <value>ごみ箱（.trash）</value>
+  </data>
+  <data name="SettingsTrashText" xml:space="preserve">
+    <value>削除したファイルはここに移動され、手動で元に戻せます。</value>
+  </data>
+  <data name="SettingsPdfSettings" xml:space="preserve">
+    <value>前回の PDF エクスポート設定</value>
+  </data>
+  <data name="SettingsNotPresent" xml:space="preserve">
+    <value>まだありません</value>
+  </data>
+  <data name="SettingsAppearance" xml:space="preserve">
+    <value>言語と外観</value>
+  </data>
+  <data name="SettingsLanguage" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="SettingsDarkModeText" xml:space="preserve">
+    <value>ライトモードとダークモードは、上部バーの太陽/月ボタンで切り替えます。</value>
+  </data>
+  <data name="SettingsAbout" xml:space="preserve">
+    <value>情報</value>
+  </data>
+  <data name="SettingsVersion" xml:space="preserve">
+    <value>バージョン</value>
+  </data>
+  <data name="SettingsRuntime" xml:space="preserve">
+    <value>ランタイム</value>
+  </data>
+  <data name="SettingsLicenses" xml:space="preserve">
+    <value>使用しているパッケージのライセンス</value>
+  </data>
+  <data name="SettingsLicensesText" xml:space="preserve">
+    <value>Kontor は以下のオープンソースパッケージで構築されています。「ビルドのみ」のパッケージはビルド時にだけ使われ、アプリケーションには含まれません。</value>
+  </data>
+  <data name="SettingsLicensePackage" xml:space="preserve">
+    <value>パッケージ</value>
+  </data>
+  <data name="SettingsLicenseVersion" xml:space="preserve">
+    <value>バージョン</value>
+  </data>
+  <data name="SettingsLicenseLicense" xml:space="preserve">
+    <value>ライセンス</value>
+  </data>
+  <data name="SettingsLicenseAuthors" xml:space="preserve">
+    <value>作者</value>
+  </data>
+  <data name="SettingsLicenseUsage" xml:space="preserve">
+    <value>用途</value>
+  </data>
+  <data name="SettingsLicenseDirect" xml:space="preserve">
+    <value>直接</value>
+  </data>
+  <data name="SettingsLicenseTransitive" xml:space="preserve">
+    <value>間接</value>
+  </data>
+  <data name="SettingsLicenseBuildOnly" xml:space="preserve">
+    <value>ビルドのみ</value>
+  </data>
+  <data name="SettingsLicenseShowBuildOnly" xml:space="preserve">
+    <value>ビルドのみのパッケージを表示</value>
+  </data>
+  <data name="SettingsLicenseSummary" xml:space="preserve">
+    <value>{0} 個のパッケージ、{1} 種類のライセンス</value>
+  </data>
+  <data name="SettingsLicenseUnknown" xml:space="preserve">
+    <value>プロジェクトを参照</value>
+  </data>
+</root>

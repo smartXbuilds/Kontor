@@ -157,8 +157,8 @@ To change the folder, set `Kontor:DocumentsPath` in `appsettings.json` or the en
 
 ## Language and appearance
 
-- **Language:** selector at the top right or in the settings (German, English). The page reloads and the
-  browser remembers the choice.
+- **Language:** selector at the top right or in the settings (German, English, Spanish, French, Chinese,
+  Japanese). The page reloads and the browser remembers the choice.
 - **Light/dark:** sun/moon button at the top right.
 
 ## Good to know

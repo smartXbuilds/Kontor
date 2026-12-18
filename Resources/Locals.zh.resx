@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Kontor</value>
+  </data>
+  <data name="NavHome" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="PageTitleHome" xml:space="preserve">
+    <value>文件 – Kontor</value>
+  </data>
+  <data name="PageTitleEditor" xml:space="preserve">
+    <value>编辑器</value>
+  </data>
+  <data name="ButtonCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="ButtonCreate" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="ButtonOk" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="KindDocument" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="KindSpreadsheet" xml:space="preserve">
+    <value>表格</value>
+  </data>
+  <data name="KindPresentation" xml:space="preserve">
+    <value>演示文稿</value>
+  </data>
+  <data name="KindPdf" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="KindNotebook" xml:space="preserve">
+    <value>笔记本</value>
+  </data>
+  <data name="HomeNew" xml:space="preserve">
+    <value>新建{0}</value>
+  </data>
+  <data name="HomeUpload" xml:space="preserve">
+    <value>上传</value>
+  </data>
+  <data name="HomeSearch" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="HomeColumnName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="HomeColumnModified" xml:space="preserve">
+    <value>修改时间</value>
+  </data>
+  <data name="HomeColumnSize" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="HomeRename" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="HomeDelete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="HomeDeleteConfirm" xml:space="preserve">
+    <value>将“{0}”移到回收站？</value>
+  </data>
+  <data name="HomeEmpty" xml:space="preserve">
+    <value>还没有文档。请新建一个或上传文件。</value>
+  </data>
+  <data name="HomeFolder" xml:space="preserve">
+    <value>文档文件夹</value>
+  </data>
+  <data name="HomeNamePrompt" xml:space="preserve">
+    <value>文件名（不含扩展名）：</value>
+  </data>
+  <data name="HomeUnsupported" xml:space="preserve">
+    <value>“{0}”不是受支持的文件类型。</value>
+  </data>
+  <data name="HomeUploaded" xml:space="preserve">
+    <value>已上传“{0}”。</value>
+  </data>
+  <data name="EditorBack" xml:space="preserve">
+    <value>返回文件列表</value>
+  </data>
+  <data name="EditorUnsaved" xml:space="preserve">
+    <value>有未保存的更改</value>
+  </data>
+  <data name="EditorNotFound" xml:space="preserve">
+    <value>找不到文件“{0}”。</value>
+  </data>
+  <data name="EditorSaveAs" xml:space="preserve">
+    <value>另存为</value>
+  </data>
+  <data name="EditorSaveCopy" xml:space="preserve">
+    <value>保存副本</value>
+  </data>
+  <data name="EditorSaveAsPrompt" xml:space="preserve">
+    <value>文件名（将自动添加扩展名 {0}）：</value>
+  </data>
+  <data name="EditorOverwrite" xml:space="preserve">
+    <value>覆盖</value>
+  </data>
+  <data name="EditorOverwriteConfirm" xml:space="preserve">
+    <value>“{0}”已存在。要覆盖吗？</value>
+  </data>
+  <data name="EditorSaved" xml:space="preserve">
+    <value>已保存“{0}”。</value>
+  </data>
+  <data name="EditorSaveFailed" xml:space="preserve">
+    <value>保存失败：{0}</value>
+  </data>
+  <data name="EditorLeaveConfirm" xml:space="preserve">
+    <value>“{0}”有未保存的更改。要离开并放弃更改吗？</value>
+  </data>
+  <data name="EditorDiscard" xml:space="preserve">
+    <value>放弃</value>
+  </data>
+  <data name="KindMarkdown" xml:space="preserve">
+    <value>Markdown</value>
+  </data>
+  <data name="KindJson" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="EditorOpenSecond" xml:space="preserve">
+    <value>打开第二个文档</value>
+  </data>
+  <data name="EditorCloseSecond" xml:space="preserve">
+    <value>关闭第二个文档</value>
+  </data>
+  <data name="EditorLayoutSide" xml:space="preserve">
+    <value>左右并排</value>
+  </data>
+  <data name="EditorLayoutStacked" xml:space="preserve">
+    <value>上下排列</value>
+  </data>
+  <data name="EditorSaveFirst" xml:space="preserve">
+    <value>请先保存更改</value>
+  </data>
+  <data name="EditorSelectDocument" xml:space="preserve">
+    <value>选择文档</value>
+  </data>
+  <data name="EditorNoOtherDocuments" xml:space="preserve">
+    <value>没有其他文档。</value>
+  </data>
+  <data name="TextViewCode" xml:space="preserve">
+    <value>仅文本</value>
+  </data>
+  <data name="TextViewSplit" xml:space="preserve">
+    <value>文本和预览</value>
+  </data>
+  <data name="TextViewPreview" xml:space="preserve">
+    <value>仅预览</value>
+  </data>
+  <data name="JsonInvalid" xml:space="preserve">
+    <value>无效的 JSON：{0}</value>
+  </data>
+  <data name="EditorExportPdf" xml:space="preserve">
+    <value>导出为 PDF</value>
+  </data>
+  <data name="EditorExportPdfDone" xml:space="preserve">
+    <value>已创建 {0}</value>
+  </data>
+  <data name="EditorExportPdfFailed" xml:space="preserve">
+    <value>PDF 导出失败：{0}</value>
+  </data>
+  <data name="EditorOpen" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="PdfPageFormat" xml:space="preserve">
+    <value>页面大小</value>
+  </data>
+  <data name="PdfOrientation" xml:space="preserve">
+    <value>方向</value>
+  </data>
+  <data name="PdfAsDocument" xml:space="preserve">
+    <value>与文档相同</value>
+  </data>
+  <data name="PdfPortrait" xml:space="preserve">
+    <value>纵向</value>
+  </data>
+  <data name="PdfLandscape" xml:space="preserve">
+    <value>横向</value>
+  </data>
+  <data name="PdfMargin" xml:space="preserve">
+    <value>页边距（毫米）</value>
+  </data>
+  <data name="PdfMarginHelp" xml:space="preserve">
+    <value>留空：与文档相同</value>
+  </data>
+  <data name="PdfHeader" xml:space="preserve">
+    <value>页眉</value>
+  </data>
+  <data name="PdfFooter" xml:space="preserve">
+    <value>页脚</value>
+  </data>
+  <data name="PdfLeft" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="PdfCenter" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="PdfRight" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="PdfSkipFirstPage" xml:space="preserve">
+    <value>首页不显示页眉和页脚</value>
+  </data>
+  <data name="PdfWatermark" xml:space="preserve">
+    <value>水印</value>
+  </data>
+  <data name="PdfWatermarkHelp" xml:space="preserve">
+    <value>例如 草稿；留空则无水印</value>
+  </data>
+  <data name="PdfPlaceholders" xml:space="preserve">
+    <value>占位符：{page} 页码，{pages} 总页数，{datei} 文件名，{datum} 日期</value>
+  </data>
+  <data name="PdfSlidesNote" xml:space="preserve">
+    <value>幻灯片保持原有大小：页面大小、方向和页边距不适用。</value>
+  </data>
+  <data name="PdfExport" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="PdfReset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="PdfFooterDefault" xml:space="preserve">
+    <value>第 {page} 页，共 {pages} 页</value>
+  </data>
+  <data name="NavSettings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="NavManual" xml:space="preserve">
+    <value>手册</value>
+  </data>
+  <data name="PageTitleSettings" xml:space="preserve">
+    <value>设置 – Kontor</value>
+  </data>
+  <data name="PageTitleManual" xml:space="preserve">
+    <value>手册 – Kontor</value>
+  </data>
+  <data name="SettingsStorage" xml:space="preserve">
+    <value>存储位置</value>
+  </data>
+  <data name="SettingsStorageText" xml:space="preserve">
+    <value>Kontor 不使用数据库。每个文档都是文档文件夹中的普通文件，因此可以随时备份、同步或用其他程序（例如 LibreOffice）打开。</value>
+  </data>
+  <data name="SettingsFolder" xml:space="preserve">
+    <value>文档文件夹</value>
+  </data>
+  <data name="SettingsFolderDefault" xml:space="preserve">
+    <value>默认文件夹（Kontor:DocumentsPath 为空）</value>
+  </data>
+  <data name="SettingsFolderConfigured" xml:space="preserve">
+    <value>由 Kontor:DocumentsPath = "{0}" 设置</value>
+  </data>
+  <data name="SettingsFolderHowTo" xml:space="preserve">
+    <value>如需更改，请在 appsettings.json 中设置 Kontor:DocumentsPath 或设置环境变量 Kontor__DocumentsPath，然后重启 Kontor。“~”表示主文件夹。</value>
+  </data>
+  <data name="SettingsDocumentCount" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="SettingsTrash" xml:space="preserve">
+    <value>回收站（.trash）</value>
+  </data>
+  <data name="SettingsTrashText" xml:space="preserve">
+    <value>删除的文件会移到这里，可以手动恢复。</value>
+  </data>
+  <data name="SettingsPdfSettings" xml:space="preserve">
+    <value>上次的 PDF 导出设置</value>
+  </data>
+  <data name="SettingsNotPresent" xml:space="preserve">
+    <value>尚不存在</value>
+  </data>
+  <data name="SettingsAppearance" xml:space="preserve">
+    <value>语言和外观</value>
+  </data>
+  <data name="SettingsLanguage" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SettingsDarkModeText" xml:space="preserve">
+    <value>使用顶栏中的太阳/月亮按钮切换浅色和深色模式。</value>
+  </data>
+  <data name="SettingsAbout" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="SettingsVersion" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="SettingsRuntime" xml:space="preserve">
+    <value>运行时</value>
+  </data>
+  <data name="SettingsLicenses" xml:space="preserve">
+    <value>所用软件包的许可证</value>
+  </data>
+  <data name="SettingsLicensesText" xml:space="preserve">
+    <value>Kontor 基于以下开源软件包构建。“仅构建”软件包只在构建时使用，不随应用程序分发。</value>
+  </data>
+  <data name="SettingsLicensePackage" xml:space="preserve">
+    <value>软件包</value>
+  </data>
+  <data name="SettingsLicenseVersion" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="SettingsLicenseLicense" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="SettingsLicenseAuthors" xml:space="preserve">
+    <value>作者</value>
+  </data>
+  <data name="SettingsLicenseUsage" xml:space="preserve">
+    <value>用途</value>
+  </data>
+  <data name="SettingsLicenseDirect" xml:space="preserve">
+    <value>直接</value>
+  </data>
+  <data name="SettingsLicenseTransitive" xml:space="preserve">
+    <value>间接</value>
+  </data>
+  <data name="SettingsLicenseBuildOnly" xml:space="preserve">
+    <value>仅构建</value>
+  </data>
+  <data name="SettingsLicenseShowBuildOnly" xml:space="preserve">
+    <value>显示仅构建的软件包</value>
+  </data>
+  <data name="SettingsLicenseSummary" xml:space="preserve">
+    <value>{0} 个软件包，{1} 种不同的许可证</value>
+  </data>
+  <data name="SettingsLicenseUnknown" xml:space="preserve">
+    <value>见项目</value>
+  </data>
+</root>

@@ -1,23 +1,98 @@
 # Kontor
 
-Private Office-Suite auf Basis von Blazor Server (.NET 10), MudBlazor 9 und den
-Office-Editoren aus [MudBlazor.Extensions](https://github.com/fgilde/MudBlazor.Extensions) (MIT),
-ergänzt um [CodeBeam.MudBlazor.Extensions](https://github.com/CodeBeamOrg/CodeBeam.MudBlazor.Extensions)
+**Kontor ist eine kleine Office-Suite, die komplett auf dem eigenen Rechner läuft.** Man startet sie mit
+`dotnet run`, öffnet sie im Browser und bearbeitet dort Word-Dokumente, Excel-Tabellen, Präsentationen,
+Notizbücher, Markdown- und JSON-Dateien und sieht sich PDFs an. Alle Dokumente bleiben normale Dateien in
+einem Ordner, den man selbst festlegt.
+
+| Editor | Formate |
+|---|---|
+| Dokument (Textverarbeitung mit Ribbon) | docx, doc, rtf, odt |
+| Tabelle | xlsx, csv |
+| Präsentation | pptx |
+| Notizbuch (Text- und Code-Zellen) | mxnb |
+| Markdown, mit Live-Vorschau | md |
+| JSON, mit Baumansicht | json |
+| PDF (nur Anzeige) | pdf |
+
+Dazu kommen ein PDF-Export mit Kopf- und Fußzeile, Seitenformat und Wasserzeichen, eine Dateiliste mit Suche
+und Filtern sowie ein eingebautes Handbuch. Die Oberfläche gibt es auf Deutsch, Englisch, Spanisch,
+Französisch, Chinesisch und Japanisch.
+
+## Warum Kontor?
+
+- **Läuft lokal.** Kontor ist ein Programm auf dem eigenen Rechner. Kein Konto, keine Anmeldung, kein Abo.
+- **Keine Cloud, keine Verbindung nach außen.** Dokumente werden nirgends hochgeladen. Kontor ruft keine
+  externen Dienste auf, auch Schrift und Skripte werden lokal ausgeliefert (kein Google Fonts, kein CDN).
+  Die einzige ausgehende Verbindung ist der optionale Telemetrie-Export an `localhost` (siehe unten), und
+  der schlägt ohne laufenden Collector einfach still fehl.
+- **Deine Dateien bleiben deine Dateien.** Es gibt keine Datenbank und kein eigenes Format. Jedes Dokument
+  ist eine normale `.docx`, `.xlsx`, `.md` usw. im Dokumentenordner. Backup, Sync (z. B. Nextcloud oder
+  Syncthing) und das Öffnen mit LibreOffice oder Word funktionieren wie immer.
+- **PDF ohne Zusatzsoftware.** Der PDF-Export braucht weder LibreOffice noch einen Browser im Hintergrund.
+- **Offen.** MIT-Lizenz, ausschließlich Open-Source-Pakete.
+
+## Zwei Dokumente nebeneinander
+
+Der praktischste Teil im Alltag: Im Editor öffnet **„Zweites Dokument öffnen“** eine zweite Datei daneben
+oder darunter. Beide Dateien sind voll bearbeitbar und werden getrennt gespeichert.
+
+- **Word und Excel nebeneinander:** den Bericht schreiben und die Zahlen dazu in der Tabelle im Blick
+  behalten, ohne zwischen Fenstern zu wechseln.
+- **Markdown und Notizbuch nebeneinander:** links die Notizen oder das Code-Notizbuch, rechts die
+  Dokumentation, die daraus entsteht.
+- Ebenso: Angebot neben Preisliste, Präsentation neben Redetext, JSON-Konfiguration neben ihrer
+  Beschreibung, PDF-Vorlage neben dem eigenen Entwurf.
+
+Der Teiler lässt sich ziehen, ein Doppelklick auf den waagrechten Teiler setzt 50/50. Umschalten zwischen
+nebeneinander und übereinander geht mit einem Klick.
+
+## Starten
+
+Voraussetzung ist das [.NET 10 SDK](https://dotnet.microsoft.com/download).
+
+```bash
+dotnet run --launch-profile http   # dann http://localhost:5018 im Browser öffnen
+```
+
+Ein einfaches `dotnet run` nimmt das erste Profil aus `Properties/launchSettings.json` (ebenfalls http://localhost:5018).
+
+## Dokumentenordner
+
+Die Dateien liegen als normale Dateien in einem Ordner, damit sie auch ohne Kontor nutzbar bleiben.
+
+- **Standard:** `<Dokumente>/Kontor` des Benutzers (z. B. `~/Dokumente/Kontor`), wenn nichts eingestellt ist
+- **Eigener Ordner:** `Kontor:DocumentsPath` in `appsettings.json`
+  ```json
+  { "Kontor": { "DocumentsPath": "~/Nextcloud/Büro" } }
+  ```
+  oder per Umgebungsvariable `Kontor__DocumentsPath=~/Nextcloud/Büro dotnet run`. `~` wird zum
+  Home-Ordner aufgelöst. Nach einer Änderung Kontor neu starten.
+- Der aktuell verwendete Ordner steht unter der Dateiliste und auf der Einstellungsseite.
+- Löschen verschiebt die Datei nach `.trash/` im Dokumentenordner, von dort lässt sie sich zurückholen.
+- In `.kontor/` liegen interne Daten, z. B. die letzten PDF-Export-Einstellungen.
+- Gespeichert wird über eine temporäre Datei, die anschließend die alte Datei ersetzt.
+  Ein abgebrochenes Speichern hinterlässt also keine halb geschriebene Datei.
+
+## Technik
+
+Blazor Server (.NET 10), MudBlazor 9 und die Office-Editoren aus
+[MudBlazor.Extensions](https://github.com/fgilde/MudBlazor.Extensions) (MIT), ergänzt um
+[CodeBeam.MudBlazor.Extensions](https://github.com/CodeBeamOrg/CodeBeam.MudBlazor.Extensions)
 und [MudBlazor.Markdown](https://github.com/MyNihongo/MudBlazor.Markdown).
 
-| Editor | Komponente | Formate |
-|---|---|---|
-| Dokument | `MudExDocumentEditor` | docx, doc, rtf, odt |
-| Tabelle | `MudExSpreadsheetEditor` | xlsx, csv |
-| Präsentation | `MudExSlideEditor` | pptx |
-| Notizbuch | `MudExNotebookEditor` | mxnb |
-| PDF (nur Anzeige) | `MudExFileDisplayPdf` (Gotho.BlazorPdf) | pdf |
-| Markdown | Texteditor + `MudMarkdown`-Vorschau | md |
-| JSON | Texteditor + `MudJsonTreeView` (CodeBeam) | json |
+| Editor | Komponente |
+|---|---|
+| Dokument | `MudExDocumentEditor` |
+| Tabelle | `MudExSpreadsheetEditor` |
+| Präsentation | `MudExSlideEditor` |
+| Notizbuch | `MudExNotebookEditor` |
+| PDF (nur Anzeige) | `MudExFileDisplayPdf` (Gotho.BlazorPdf) |
+| Markdown | Texteditor + `MudMarkdown`-Vorschau |
+| JSON | Texteditor + `MudJsonTreeView` (CodeBeam) |
 
-**Zwei Dokumente gleichzeitig:** Im Editor „Zweites Dokument öffnen“. Nebeneinander mit `MudSplitter`
-(CodeBeam), übereinander mit `Components/Controls/VerticalSplit.razor` (MudSplitter kann nur nebeneinander).
-Der Teiler lässt sich ziehen, ein Doppelklick auf den Übereinander-Teiler setzt 50/50. Ansicht wechseln geht nur ohne
+**Zwei Dokumente:** nebeneinander mit `MudSplitter` (CodeBeam), übereinander mit
+`Components/Controls/VerticalSplit.razor` (MudSplitter kann nur nebeneinander). Ansicht wechseln geht nur ohne
 ungespeicherte Änderungen, weil die Editoren dabei neu geladen werden.
 
 **PDF-Export:** Der PDF-Knopf im Kopf einer Datei öffnet einen Dialog für Seitenformat, Ausrichtung, Rand,
@@ -35,23 +110,9 @@ bei ungespeicherten Änderungen gesperrt.
   weil Folien keinen Rand haben.
 - Notizbücher (`.mxnb`) haben keinen Export, dafür bleibt der Druck des Notebook-Editors.
 
-## Starten
-
-```bash
-dotnet run --launch-profile http   # http://localhost:5018
-```
-
-## Dokumentenordner
-
-Die Dateien liegen als normale Dateien in einem Ordner, damit sie auch ohne Kontor
-nutzbar bleiben (Backup, Sync, Öffnen mit LibreOffice usw.).
-
-- Konfiguration: `Kontor:DocumentsPath` in `appsettings.json`, oder per Umgebungsvariable
-  `Kontor__DocumentsPath` (`~` wird zum Home-Ordner aufgelöst)
-- Standard (leer): `<Dokumente>/Kontor` des Benutzers
-- Löschen verschiebt die Datei nach `.trash/` im Dokumentenordner
-- Gespeichert wird über eine temporäre Datei, die anschließend die alte Datei ersetzt.
-  Ein abgebrochenes Speichern hinterlässt also keine halb geschriebene Datei.
+**Sprachen:** UI-Texte in `Resources/Locals.<sprache>.resx` (de, en als Standard, es, fr, zh, ja), das Handbuch in
+`Resources/Manual/Manual.<sprache>.md`. Die Kulturen sind in `Program.cs` (`supportedCultures`) eingetragen.
+Für eine weitere Sprache: resx-Datei und Handbuch anlegen und die Kultur dort ergänzen.
 
 ## Aufbau
 
@@ -82,7 +143,8 @@ Pakete ohne Lizenzausdruck im nuspec stehen in `OVERRIDES` im Skript.
 
 - Keine Anmeldung: nur lokal bzw. im vertrauenswürdigen Netz betreiben
 - Keine Unterordner im Dokumentenordner
-- Die Editoren (Ribbon) sind englisch; MudBlazor.Extensions lokalisiert über einen eigenen Localizer
+- Die Editoren (Ribbon) sind in jeder Sprache englisch; MudBlazor.Extensions lokalisiert über einen eigenen Localizer
+- Die Schrift Inter hat keine chinesischen/japanischen Zeichen, dafür springt die Systemschrift ein
 - Kein gemeinsames Bearbeiten durch mehrere Personen
 
 ## Hinweise

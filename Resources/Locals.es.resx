@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Kontor</value>
+  </data>
+  <data name="NavHome" xml:space="preserve">
+    <value>Archivos</value>
+  </data>
+  <data name="PageTitleHome" xml:space="preserve">
+    <value>Archivos – Kontor</value>
+  </data>
+  <data name="PageTitleEditor" xml:space="preserve">
+    <value>Editor</value>
+  </data>
+  <data name="ButtonCancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="ButtonCreate" xml:space="preserve">
+    <value>Crear</value>
+  </data>
+  <data name="ButtonOk" xml:space="preserve">
+    <value>Aceptar</value>
+  </data>
+  <data name="ButtonSave" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="KindDocument" xml:space="preserve">
+    <value>Documento</value>
+  </data>
+  <data name="KindSpreadsheet" xml:space="preserve">
+    <value>Hoja de cálculo</value>
+  </data>
+  <data name="KindPresentation" xml:space="preserve">
+    <value>Presentación</value>
+  </data>
+  <data name="KindPdf" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="KindNotebook" xml:space="preserve">
+    <value>Cuaderno</value>
+  </data>
+  <data name="HomeNew" xml:space="preserve">
+    <value>Nuevo: {0}</value>
+  </data>
+  <data name="HomeUpload" xml:space="preserve">
+    <value>Subir</value>
+  </data>
+  <data name="HomeSearch" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="HomeColumnName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="HomeColumnModified" xml:space="preserve">
+    <value>Modificado</value>
+  </data>
+  <data name="HomeColumnSize" xml:space="preserve">
+    <value>Tamaño</value>
+  </data>
+  <data name="HomeRename" xml:space="preserve">
+    <value>Cambiar nombre</value>
+  </data>
+  <data name="HomeDelete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="HomeDeleteConfirm" xml:space="preserve">
+    <value>¿Mover «{0}» a la papelera?</value>
+  </data>
+  <data name="HomeEmpty" xml:space="preserve">
+    <value>Todavía no hay documentos. Crea uno nuevo o sube un archivo.</value>
+  </data>
+  <data name="HomeFolder" xml:space="preserve">
+    <value>Carpeta de documentos</value>
+  </data>
+  <data name="HomeNamePrompt" xml:space="preserve">
+    <value>Nombre del archivo (sin extensión):</value>
+  </data>
+  <data name="HomeUnsupported" xml:space="preserve">
+    <value>«{0}» no es un tipo de archivo compatible.</value>
+  </data>
+  <data name="HomeUploaded" xml:space="preserve">
+    <value>«{0}» subido.</value>
+  </data>
+  <data name="EditorBack" xml:space="preserve">
+    <value>Volver a los archivos</value>
+  </data>
+  <data name="EditorUnsaved" xml:space="preserve">
+    <value>Cambios sin guardar</value>
+  </data>
+  <data name="EditorNotFound" xml:space="preserve">
+    <value>No se encontró el archivo «{0}».</value>
+  </data>
+  <data name="EditorSaveAs" xml:space="preserve">
+    <value>Guardar como</value>
+  </data>
+  <data name="EditorSaveCopy" xml:space="preserve">
+    <value>Guardar una copia</value>
+  </data>
+  <data name="EditorSaveAsPrompt" xml:space="preserve">
+    <value>Nombre del archivo (se añade la extensión {0}):</value>
+  </data>
+  <data name="EditorOverwrite" xml:space="preserve">
+    <value>Sobrescribir</value>
+  </data>
+  <data name="EditorOverwriteConfirm" xml:space="preserve">
+    <value>«{0}» ya existe. ¿Sobrescribirlo?</value>
+  </data>
+  <data name="EditorSaved" xml:space="preserve">
+    <value>«{0}» guardado.</value>
+  </data>
+  <data name="EditorSaveFailed" xml:space="preserve">
+    <value>Error al guardar: {0}</value>
+  </data>
+  <data name="EditorLeaveConfirm" xml:space="preserve">
+    <value>«{0}» tiene cambios sin guardar. ¿Salir y descartarlos?</value>
+  </data>
+  <data name="EditorDiscard" xml:space="preserve">
+    <value>Descartar</value>
+  </data>
+  <data name="KindMarkdown" xml:space="preserve">
+    <value>Markdown</value>
+  </data>
+  <data name="KindJson" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="EditorOpenSecond" xml:space="preserve">
+    <value>Abrir un segundo documento</value>
+  </data>
+  <data name="EditorCloseSecond" xml:space="preserve">
+    <value>Cerrar el segundo documento</value>
+  </data>
+  <data name="EditorLayoutSide" xml:space="preserve">
+    <value>Uno al lado del otro</value>
+  </data>
+  <data name="EditorLayoutStacked" xml:space="preserve">
+    <value>Uno encima del otro</value>
+  </data>
+  <data name="EditorSaveFirst" xml:space="preserve">
+    <value>Guarda primero los cambios</value>
+  </data>
+  <data name="EditorSelectDocument" xml:space="preserve">
+    <value>Selecciona un documento</value>
+  </data>
+  <data name="EditorNoOtherDocuments" xml:space="preserve">
+    <value>No hay otros documentos.</value>
+  </data>
+  <data name="TextViewCode" xml:space="preserve">
+    <value>Solo texto</value>
+  </data>
+  <data name="TextViewSplit" xml:space="preserve">
+    <value>Texto y vista previa</value>
+  </data>
+  <data name="TextViewPreview" xml:space="preserve">
+    <value>Solo vista previa</value>
+  </data>
+  <data name="JsonInvalid" xml:space="preserve">
+    <value>JSON no válido: {0}</value>
+  </data>
+  <data name="EditorExportPdf" xml:space="preserve">
+    <value>Exportar como PDF</value>
+  </data>
+  <data name="EditorExportPdfDone" xml:space="preserve">
+    <value>{0} creado</value>
+  </data>
+  <data name="EditorExportPdfFailed" xml:space="preserve">
+    <value>Error al exportar el PDF: {0}</value>
+  </data>
+  <data name="EditorOpen" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="PdfPageFormat" xml:space="preserve">
+    <value>Tamaño de página</value>
+  </data>
+  <data name="PdfOrientation" xml:space="preserve">
+    <value>Orientación</value>
+  </data>
+  <data name="PdfAsDocument" xml:space="preserve">
+    <value>Como en el documento</value>
+  </data>
+  <data name="PdfPortrait" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="PdfLandscape" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="PdfMargin" xml:space="preserve">
+    <value>Margen (mm)</value>
+  </data>
+  <data name="PdfMarginHelp" xml:space="preserve">
+    <value>Vacío: como en el documento</value>
+  </data>
+  <data name="PdfHeader" xml:space="preserve">
+    <value>Encabezado</value>
+  </data>
+  <data name="PdfFooter" xml:space="preserve">
+    <value>Pie de página</value>
+  </data>
+  <data name="PdfLeft" xml:space="preserve">
+    <value>Izquierda</value>
+  </data>
+  <data name="PdfCenter" xml:space="preserve">
+    <value>Centro</value>
+  </data>
+  <data name="PdfRight" xml:space="preserve">
+    <value>Derecha</value>
+  </data>
+  <data name="PdfSkipFirstPage" xml:space="preserve">
+    <value>Sin encabezado ni pie en la primera página</value>
+  </data>
+  <data name="PdfWatermark" xml:space="preserve">
+    <value>Marca de agua</value>
+  </data>
+  <data name="PdfWatermarkHelp" xml:space="preserve">
+    <value>p. ej. BORRADOR; vacío para ninguna</value>
+  </data>
+  <data name="PdfPlaceholders" xml:space="preserve">
+    <value>Marcadores: {page} página, {pages} número de páginas, {datei} nombre del archivo, {datum} fecha</value>
+  </data>
+  <data name="PdfSlidesNote" xml:space="preserve">
+    <value>Las diapositivas conservan su tamaño: no se aplican tamaño de página, orientación ni margen.</value>
+  </data>
+  <data name="PdfExport" xml:space="preserve">
+    <value>Exportar</value>
+  </data>
+  <data name="PdfReset" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+  <data name="PdfFooterDefault" xml:space="preserve">
+    <value>Página {page} de {pages}</value>
+  </data>
+  <data name="NavSettings" xml:space="preserve">
+    <value>Ajustes</value>
+  </data>
+  <data name="NavManual" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="PageTitleSettings" xml:space="preserve">
+    <value>Ajustes – Kontor</value>
+  </data>
+  <data name="PageTitleManual" xml:space="preserve">
+    <value>Manual – Kontor</value>
+  </data>
+  <data name="SettingsStorage" xml:space="preserve">
+    <value>Ubicación de almacenamiento</value>
+  </data>
+  <data name="SettingsStorageText" xml:space="preserve">
+    <value>Kontor no usa ninguna base de datos. Cada documento es un archivo normal en la carpeta de documentos, por lo que se puede copiar, sincronizar o abrir con otros programas (p. ej. LibreOffice) en cualquier momento.</value>
+  </data>
+  <data name="SettingsFolder" xml:space="preserve">
+    <value>Carpeta de documentos</value>
+  </data>
+  <data name="SettingsFolderDefault" xml:space="preserve">
+    <value>Carpeta predeterminada (Kontor:DocumentsPath está vacío)</value>
+  </data>
+  <data name="SettingsFolderConfigured" xml:space="preserve">
+    <value>Definida por Kontor:DocumentsPath = "{0}"</value>
+  </data>
+  <data name="SettingsFolderHowTo" xml:space="preserve">
+    <value>Para cambiarla, define Kontor:DocumentsPath en appsettings.json o la variable de entorno Kontor__DocumentsPath y reinicia Kontor. «~» representa la carpeta personal.</value>
+  </data>
+  <data name="SettingsDocumentCount" xml:space="preserve">
+    <value>Documentos</value>
+  </data>
+  <data name="SettingsTrash" xml:space="preserve">
+    <value>Papelera (.trash)</value>
+  </data>
+  <data name="SettingsTrashText" xml:space="preserve">
+    <value>Los archivos eliminados se mueven aquí y se pueden restaurar a mano.</value>
+  </data>
+  <data name="SettingsPdfSettings" xml:space="preserve">
+    <value>Últimos ajustes de exportación a PDF</value>
+  </data>
+  <data name="SettingsNotPresent" xml:space="preserve">
+    <value>todavía no existe</value>
+  </data>
+  <data name="SettingsAppearance" xml:space="preserve">
+    <value>Idioma y apariencia</value>
+  </data>
+  <data name="SettingsLanguage" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="SettingsDarkModeText" xml:space="preserve">
+    <value>El modo claro y oscuro se cambia con el botón de sol/luna de la barra superior.</value>
+  </data>
+  <data name="SettingsAbout" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="SettingsVersion" xml:space="preserve">
+    <value>Versión</value>
+  </data>
+  <data name="SettingsRuntime" xml:space="preserve">
+    <value>Entorno de ejecución</value>
+  </data>
+  <data name="SettingsLicenses" xml:space="preserve">
+    <value>Licencias de los paquetes utilizados</value>
+  </data>
+  <data name="SettingsLicensesText" xml:space="preserve">
+    <value>Kontor se basa en los siguientes paquetes de código abierto. Los paquetes «solo compilación» se usan para compilar y no se distribuyen con la aplicación.</value>
+  </data>
+  <data name="SettingsLicensePackage" xml:space="preserve">
+    <value>Paquete</value>
+  </data>
+  <data name="SettingsLicenseVersion" xml:space="preserve">
+    <value>Versión</value>
+  </data>
+  <data name="SettingsLicenseLicense" xml:space="preserve">
+    <value>Licencia</value>
+  </data>
+  <data name="SettingsLicenseAuthors" xml:space="preserve">
+    <value>Autores</value>
+  </data>
+  <data name="SettingsLicenseUsage" xml:space="preserve">
+    <value>Uso</value>
+  </data>
+  <data name="SettingsLicenseDirect" xml:space="preserve">
+    <value>directo</value>
+  </data>
+  <data name="SettingsLicenseTransitive" xml:space="preserve">
+    <value>indirecto</value>
+  </data>
+  <data name="SettingsLicenseBuildOnly" xml:space="preserve">
+    <value>solo compilación</value>
+  </data>
+  <data name="SettingsLicenseShowBuildOnly" xml:space="preserve">
+    <value>Mostrar paquetes de solo compilación</value>
+  </data>
+  <data name="SettingsLicenseSummary" xml:space="preserve">
+    <value>{0} paquetes, {1} licencias distintas</value>
+  </data>
+  <data name="SettingsLicenseUnknown" xml:space="preserve">
+    <value>ver proyecto</value>
+  </data>
+</root>

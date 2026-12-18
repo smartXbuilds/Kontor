@@ -15,6 +15,10 @@ var supportedCultures = new[]
 {
     new CultureInfo("en-US"),
     new CultureInfo("de-DE"),
+    new CultureInfo("es-ES"),
+    new CultureInfo("fr-FR"),
+    new CultureInfo("zh-CN"),
+    new CultureInfo("ja-JP"),
 };
 
 var builder = WebApplication.CreateBuilder(args);

@@ -164,8 +164,8 @@ Umgebungsvariable `Kontor__DocumentsPath`, danach Kontor neu starten. `~` steht 
 
 ## Sprache und Darstellung
 
-- **Sprache:** Auswahlfeld oben rechts oder in den Einstellungen (Deutsch, Englisch). Die Seite lädt
-  danach neu, Kontor merkt sich die Wahl im Browser.
+- **Sprache:** Auswahlfeld oben rechts oder in den Einstellungen (Deutsch, Englisch, Spanisch, Französisch,
+  Chinesisch, Japanisch). Die Seite lädt danach neu, Kontor merkt sich die Wahl im Browser.
 - **Hell/Dunkel:** Sonne/Mond-Knopf oben rechts.
 
 ## Gut zu wissen
