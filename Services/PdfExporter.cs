@@ -16,7 +16,8 @@ public sealed class PdfExporter(DocumentStore store, ILogger<PdfExporter> logger
         Converters = { new JsonStringEnumConverter() },
     };
 
-    private string SettingsPath => Path.Combine(store.RootPath, ".kontor", "pdf-settings.json");
+    /// <summary>Where the last export settings are kept.</summary>
+    public string SettingsPath => Path.Combine(store.RootPath, ".kontor", "pdf-settings.json");
 
     /// <summary>Notebooks (.mxnb) have no converter; PDFs need none.</summary>
     public static bool CanExport(DocumentKind kind) => kind is

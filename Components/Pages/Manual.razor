@@ -1,0 +1,27 @@
+@page "/manual"
+@using System.Globalization
+
+<PageTitle>@Locals.PageTitleManual</PageTitle>
+
+@* The text lives in Resources/Manual/Manual.<language>.md (embedded, see Kontor.csproj). *@
+<MudPaper Class="pa-6 mb-8" Elevation="1" Style="max-width: 960px;">
+    <MudMarkdown Value="@_text" Props="MarkdownProps" />
+</MudPaper>
+
+@code {
+    // Same heading sizes as the markdown preview in the editor (see DocumentPane).
+    private static readonly MudMarkdownProps MarkdownProps = new() { Heading = { OverrideTypo = SmallerHeadings } };
+
+    private static Typo SmallerHeadings(Typo typo) => typo switch
+    {
+        Typo.h1 => Typo.h4,
+        Typo.h2 => Typo.h5,
+        Typo.h3 => Typo.h6,
+        Typo.h4 or Typo.h5 or Typo.h6 => Typo.subtitle1,
+        _ => typo,
+    };
+
+    private string _text = string.Empty;
+
+    protected override void OnInitialized() => _text = EmbeddedContent.Manual(CultureInfo.CurrentUICulture);
+}

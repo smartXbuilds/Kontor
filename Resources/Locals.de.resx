@@ -286,4 +286,106 @@
   <data name="PdfFooterDefault" xml:space="preserve">
     <value>Seite {page} von {pages}</value>
   </data>
+  <data name="NavSettings" xml:space="preserve">
+    <value>Einstellungen</value>
+  </data>
+  <data name="NavManual" xml:space="preserve">
+    <value>Handbuch</value>
+  </data>
+  <data name="PageTitleSettings" xml:space="preserve">
+    <value>Einstellungen – Kontor</value>
+  </data>
+  <data name="PageTitleManual" xml:space="preserve">
+    <value>Handbuch – Kontor</value>
+  </data>
+  <data name="SettingsStorage" xml:space="preserve">
+    <value>Speicherort</value>
+  </data>
+  <data name="SettingsStorageText" xml:space="preserve">
+    <value>Kontor verwendet keine Datenbank. Jedes Dokument ist eine normale Datei im Dokumentenordner und lässt sich jederzeit sichern, synchronisieren oder mit anderen Programmen (z. B. LibreOffice) öffnen.</value>
+  </data>
+  <data name="SettingsFolder" xml:space="preserve">
+    <value>Dokumentenordner</value>
+  </data>
+  <data name="SettingsFolderDefault" xml:space="preserve">
+    <value>Standardordner (Kontor:DocumentsPath ist leer)</value>
+  </data>
+  <data name="SettingsFolderConfigured" xml:space="preserve">
+    <value>Festgelegt über Kontor:DocumentsPath = "{0}"</value>
+  </data>
+  <data name="SettingsFolderHowTo" xml:space="preserve">
+    <value>Zum Ändern Kontor:DocumentsPath in appsettings.json oder die Umgebungsvariable Kontor__DocumentsPath setzen und Kontor neu starten. "~" steht für den Home-Ordner.</value>
+  </data>
+  <data name="SettingsDocumentCount" xml:space="preserve">
+    <value>Dokumente</value>
+  </data>
+  <data name="SettingsTrash" xml:space="preserve">
+    <value>Papierkorb (.trash)</value>
+  </data>
+  <data name="SettingsTrashText" xml:space="preserve">
+    <value>Gelöschte Dateien landen hier und lassen sich von Hand zurückholen.</value>
+  </data>
+  <data name="SettingsPdfSettings" xml:space="preserve">
+    <value>Letzte PDF-Export-Einstellungen</value>
+  </data>
+  <data name="SettingsNotPresent" xml:space="preserve">
+    <value>noch nicht vorhanden</value>
+  </data>
+  <data name="SettingsAppearance" xml:space="preserve">
+    <value>Sprache und Darstellung</value>
+  </data>
+  <data name="SettingsLanguage" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
+  <data name="SettingsDarkModeText" xml:space="preserve">
+    <value>Hell- und Dunkelmodus schaltet der Sonne/Mond-Knopf oben in der Leiste um.</value>
+  </data>
+  <data name="SettingsAbout" xml:space="preserve">
+    <value>Über</value>
+  </data>
+  <data name="SettingsVersion" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="SettingsRuntime" xml:space="preserve">
+    <value>Laufzeit</value>
+  </data>
+  <data name="SettingsLicenses" xml:space="preserve">
+    <value>Lizenzen der verwendeten Pakete</value>
+  </data>
+  <data name="SettingsLicensesText" xml:space="preserve">
+    <value>Kontor baut auf den folgenden Open-Source-Paketen auf. Pakete mit „nur Build“ werden nur beim Bauen verwendet und nicht mit der Anwendung ausgeliefert.</value>
+  </data>
+  <data name="SettingsLicensePackage" xml:space="preserve">
+    <value>Paket</value>
+  </data>
+  <data name="SettingsLicenseVersion" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="SettingsLicenseLicense" xml:space="preserve">
+    <value>Lizenz</value>
+  </data>
+  <data name="SettingsLicenseAuthors" xml:space="preserve">
+    <value>Autoren</value>
+  </data>
+  <data name="SettingsLicenseUsage" xml:space="preserve">
+    <value>Verwendung</value>
+  </data>
+  <data name="SettingsLicenseDirect" xml:space="preserve">
+    <value>direkt</value>
+  </data>
+  <data name="SettingsLicenseTransitive" xml:space="preserve">
+    <value>indirekt</value>
+  </data>
+  <data name="SettingsLicenseBuildOnly" xml:space="preserve">
+    <value>nur Build</value>
+  </data>
+  <data name="SettingsLicenseShowBuildOnly" xml:space="preserve">
+    <value>Nur-Build-Pakete anzeigen</value>
+  </data>
+  <data name="SettingsLicenseSummary" xml:space="preserve">
+    <value>{0} Pakete, {1} verschiedene Lizenzen</value>
+  </data>
+  <data name="SettingsLicenseUnknown" xml:space="preserve">
+    <value>siehe Projekt</value>
+  </data>
 </root>

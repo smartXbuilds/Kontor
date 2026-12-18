@@ -40,8 +40,27 @@
         {
             PaletteLight = _lightPalette,
             PaletteDark = _darkPalette,
-            LayoutProperties = new LayoutProperties()
+            LayoutProperties = new LayoutProperties(),
+            Typography = InterTypography(),
         };
+    }
+
+    // Inter is served from wwwroot/fonts/inter (SIL OFL 1.1), so no request goes to Google Fonts.
+    // MudBlazor keeps a font family per text style, so every style gets it.
+    private static readonly string[] FontFamily = ["Inter", "system-ui", "-apple-system", "Segoe UI", "Helvetica", "Arial", "sans-serif"];
+
+    private static Typography InterTypography()
+    {
+        var typography = new Typography();
+        BaseTypography[] styles =
+        [
+            typography.Default, typography.H1, typography.H2, typography.H3, typography.H4, typography.H5, typography.H6,
+            typography.Subtitle1, typography.Subtitle2, typography.Body1, typography.Body2,
+            typography.Button, typography.Caption, typography.Overline,
+        ];
+        foreach (var style in styles)
+            style.FontFamily = FontFamily;
+        return typography;
     }
 
     private void DrawerToggle()

@@ -1,0 +1,750 @@
+[
+  {
+    "name": "Inter (font, wwwroot/fonts/inter)",
+    "version": "5.3.2",
+    "license": "OFL-1.1",
+    "licenseUrl": "https://openfontlicense.org/open-font-license-official-text/",
+    "projectUrl": "https://github.com/rsms/inter",
+    "authors": "The Inter Project Authors",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "Microsoft.NETCore.App (.NET runtime)",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/dotnet/runtime",
+    "authors": "Microsoft",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "Microsoft.AspNetCore.App (ASP.NET Core)",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/dotnet/aspnetcore",
+    "authors": "Microsoft",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "AuralizeBlazor",
+    "version": "3.0.8",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/fgilde/AuralizeBlazor",
+    "authors": "Florian Gilde",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "BlazorJS",
+    "version": "2.3.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://fgilde.github.io/BlazorJS/",
+    "authors": "fgilde",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "BlazorParameterCastingMagic",
+    "version": "1.2.26091510",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/fgilde/BlazorParameterCastingMagic",
+    "authors": "Florian Gilde",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Bromix.MudBlazor.MaterialDesignIcons",
+    "version": "7.4.47.56",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/bromix/Bromix.MudBlazor.MaterialDesignIcons",
+    "authors": "bromix",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "CodeBeam.MudBlazor.Extensions",
+    "version": "9.14.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://mudextensions.codebeam.org/",
+    "authors": "CodeBeam",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "DocumentFormat.OpenXml",
+    "version": "3.5.1",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/dotnet/Open-XML-SDK",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "DocumentFormat.OpenXml.Framework",
+    "version": "3.5.1",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/dotnet/Open-XML-SDK",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "ExcelDataReader",
+    "version": "3.9.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/ExcelDataReader/ExcelDataReader",
+    "authors": "ExcelDataReader developers",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "FluentValidation",
+    "version": "12.2.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://fluentvalidation.net/",
+    "authors": "Jeremy Skinner",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Gotho.BlazorPdf",
+    "version": "2.2.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://github.com/tgothorp/Gotho.BlazorPdf",
+    "authors": "tgothorp",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Gotho.BlazorPdf.MudBlazor",
+    "version": "2.2.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://github.com/tgothorp/Gotho.BlazorPdf",
+    "authors": "tgothorp",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Markdig",
+    "version": "1.6.0",
+    "license": "BSD-2-Clause",
+    "licenseUrl": "https://licenses.nuget.org/BSD-2-Clause",
+    "projectUrl": "https://xoofx.github.io/markdig",
+    "authors": "Alexandre Mutel",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "MetadataExtractor",
+    "version": "2.10.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://github.com/drewnoakes/metadata-extractor-dotnet",
+    "authors": "Drew Noakes",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Microsoft.AspNetCore.App.Internal.Assets",
+    "version": "10.0.16",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://asp.net/",
+    "authors": "Microsoft",
+    "direct": true,
+    "buildOnly": true
+  },
+  {
+    "name": "Microsoft.Data.Sqlite",
+    "version": "10.0.16",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://docs.microsoft.com/dotnet/standard/data/sqlite/",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Microsoft.Data.Sqlite.Core",
+    "version": "10.0.16",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://docs.microsoft.com/dotnet/standard/data/sqlite/",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Microsoft.Extensions.FileProviders.Embedded",
+    "version": "10.0.16",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://asp.net/",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Microsoft.IO.RecyclableMemoryStream",
+    "version": "4.0.1",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/Microsoft/Microsoft.IO.RecyclableMemoryStream",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Microsoft.Maui.Graphics",
+    "version": "10.0.120",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/dotnet/maui",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "MsgReader",
+    "version": "6.2.1",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/Sicos1977/MSGReader",
+    "authors": "Kees van Spelde",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "MudBlazor",
+    "version": "9.15.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://mudblazor.com/",
+    "authors": "Garderoben, Henon and Contributors",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "MudBlazor.Extensions",
+    "version": "9.15.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://www.mudex.org/",
+    "authors": "Florian Gilde",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "MudBlazor.Markdown",
+    "version": "9.15.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://mudblazor.com/",
+    "authors": "MyNihongo",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "Newtonsoft.Json",
+    "version": "13.0.4",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://www.newtonsoft.com/json",
+    "authors": "James Newton-King",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Nextended.Blazor",
+    "version": "10.1.75",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://fgilde.github.io/Nextended/",
+    "authors": "fgilde",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "Nextended.Core",
+    "version": "10.1.75",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://fgilde.github.io/Nextended/",
+    "authors": "fgilde",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Core",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Excel",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Excel.Pdf",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Markdown",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Markdown.Pdf",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.OpenDocument",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.OpenDocument.Odt.Pdf",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Pdf",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Pdf.Word",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.PowerPoint",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.PowerPoint.Pdf",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Rtf",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Rtf.Pdf",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Toml",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Word",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Word.OpenDocument",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Word.Pdf",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OfficeIMO.Yaml",
+    "version": "3.6.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/EvotecIT/OfficeIMO",
+    "authors": "Przemyslaw Klys",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OneOf",
+    "version": "3.0.271",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/mcintyre321/OneOf/blob/master/licence.md",
+    "projectUrl": "https://github.com/mcintyre321/OneOf/",
+    "authors": "Harry McIntyre",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OpenMcdf",
+    "version": "3.4.0",
+    "license": "MPL-2.0",
+    "licenseUrl": "https://licenses.nuget.org/MPL-2.0",
+    "projectUrl": "https://openmcdf.github.io/openmcdf/",
+    "authors": "ironfede,jeremy-visionaid",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OpenTelemetry",
+    "version": "1.17.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://opentelemetry.io/",
+    "authors": "OpenTelemetry Authors",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OpenTelemetry.Api",
+    "version": "1.17.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://opentelemetry.io/",
+    "authors": "OpenTelemetry Authors",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OpenTelemetry.Api.ProviderBuilderExtensions",
+    "version": "1.17.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://opentelemetry.io/",
+    "authors": "OpenTelemetry Authors",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
+    "version": "1.17.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://opentelemetry.io/",
+    "authors": "OpenTelemetry Authors",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OpenTelemetry.Extensions.Hosting",
+    "version": "1.17.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://opentelemetry.io/",
+    "authors": "OpenTelemetry Authors",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OpenTelemetry.Instrumentation.AspNetCore",
+    "version": "1.17.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://opentelemetry.io/",
+    "authors": "OpenTelemetry Authors",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "OpenTelemetry.Instrumentation.Http",
+    "version": "1.17.0",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://opentelemetry.io/",
+    "authors": "OpenTelemetry Authors",
+    "direct": true,
+    "buildOnly": false
+  },
+  {
+    "name": "RtfPipe",
+    "version": "2.0.7677.4303",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/erdomke/RtfPipe",
+    "authors": "Eric Domke",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "SharpCompress",
+    "version": "0.50.12",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/adamhathcock/sharpcompress",
+    "authors": "Adam Hathcock",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "SQLitePCLRaw.bundle_e_sqlite3",
+    "version": "2.1.14",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://www.nuget.org/packages/SQLitePCLRaw.bundle_e_sqlite3/2.1.14",
+    "authors": "Eric Sink",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "SQLitePCLRaw.core",
+    "version": "2.1.14",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://www.nuget.org/packages/SQLitePCLRaw.core/2.1.14",
+    "authors": "Eric Sink",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "SQLitePCLRaw.lib.e_sqlite3",
+    "version": "2.1.14",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://www.nuget.org/packages/SQLitePCLRaw.lib.e_sqlite3/2.1.14",
+    "authors": "Eric Sink",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "SQLitePCLRaw.provider.e_sqlite3",
+    "version": "2.1.14",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://www.nuget.org/packages/SQLitePCLRaw.provider.e_sqlite3/2.1.14",
+    "authors": "Eric Sink",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "StbImageSharp",
+    "version": "2.30.16",
+    "license": "Unlicense OR MIT",
+    "licenseUrl": "https://licenses.nuget.org/Unlicense%20OR%20MIT",
+    "projectUrl": "https://github.com/StbSharp/StbImageSharp",
+    "authors": "StbImageSharpTeam",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "StringToExpression",
+    "version": "2.2.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/codecutout/StringToExpression",
+    "authors": "Alex Davies",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "System.CodeDom",
+    "version": "10.0.12",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://dot.net/",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "System.ComponentModel.Annotations",
+    "version": "5.0.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/dotnet/runtime",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "System.Data.DataSetExtensions",
+    "version": "4.5.0",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dotnet/corefx/blob/master/LICENSE.TXT",
+    "projectUrl": "https://dot.net/",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "System.IO.Packaging",
+    "version": "10.0.2",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://dot.net/",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "System.Linq.Dynamic.Core",
+    "version": "1.7.4",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://licenses.nuget.org/Apache-2.0",
+    "projectUrl": "https://dynamic-linq.net/",
+    "authors": "ZZZ Projects,Stef Heyenrath,Microsoft,Scott Guthrie,King Wilder,Nathan Arnott",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "System.Management",
+    "version": "10.0.12",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://dot.net/",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "System.Security.Cryptography.Pkcs",
+    "version": "10.0.16",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://dot.net/",
+    "authors": "Microsoft",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "TagLibSharp",
+    "version": "2.3.0",
+    "license": "LGPL-2.1-only",
+    "licenseUrl": "https://licenses.nuget.org/LGPL-2.1-only",
+    "projectUrl": "https://github.com/mono/taglib-sharp",
+    "authors": "Brian Nickel, Gabriel Burt, Stephen Shaw, etc",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "UTF.Unknown",
+    "version": "2.8.0",
+    "license": "MPL-1.1",
+    "licenseUrl": "https://licenses.nuget.org/MPL-1.1",
+    "projectUrl": "https://github.com/CharsetDetector/UTF-unknown",
+    "authors": "Julian Verdurmen, Rustam Sayfutdinov, Rudi Pettazzi, Shy Shalom",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "XmpCore",
+    "version": "6.1.10.1",
+    "license": "BSD-3-Clause",
+    "licenseUrl": "https://www.adobe.com/devnet/xmp/library/eula-xmp-library-java.html",
+    "projectUrl": "https://github.com/drewnoakes/xmp-core-dotnet/",
+    "authors": "Drew Noakes",
+    "direct": false,
+    "buildOnly": false
+  },
+  {
+    "name": "YamlDotNet",
+    "version": "18.1.0",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "projectUrl": "https://github.com/aaubry/YamlDotNet/wiki",
+    "authors": "Antoine Aubry",
+    "direct": false,
+    "buildOnly": false
+  }
+]

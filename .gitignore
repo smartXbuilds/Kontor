@@ -23,11 +23,6 @@ x86/
 **/packages/*
 !**/packages/build/
 
-## EF Core / SQLite local dev database
-*.db
-*.db-shm
-*.db-wal
-
 ## User secrets / local overrides (never commit real secrets)
 appsettings.*.local.json
 secrets.json
@@ -35,3 +30,6 @@ secrets.json
 ## OS junk
 .DS_Store
 Thumbs.db
+
+## Playwright MCP screenshots / logs
+.playwright-mcp/

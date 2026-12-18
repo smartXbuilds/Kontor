@@ -202,5 +202,73 @@ namespace Kontor.Resources
         public static string PdfReset => ResourceManager.GetString("PdfReset", resourceCulture)!;
 
         public static string PdfFooterDefault => ResourceManager.GetString("PdfFooterDefault", resourceCulture)!;
+
+        public static string NavSettings => ResourceManager.GetString("NavSettings", resourceCulture)!;
+
+        public static string NavManual => ResourceManager.GetString("NavManual", resourceCulture)!;
+
+        public static string PageTitleSettings => ResourceManager.GetString("PageTitleSettings", resourceCulture)!;
+
+        public static string PageTitleManual => ResourceManager.GetString("PageTitleManual", resourceCulture)!;
+
+        public static string SettingsStorage => ResourceManager.GetString("SettingsStorage", resourceCulture)!;
+
+        public static string SettingsStorageText => ResourceManager.GetString("SettingsStorageText", resourceCulture)!;
+
+        public static string SettingsFolder => ResourceManager.GetString("SettingsFolder", resourceCulture)!;
+
+        public static string SettingsFolderDefault => ResourceManager.GetString("SettingsFolderDefault", resourceCulture)!;
+
+        public static string SettingsFolderConfigured => ResourceManager.GetString("SettingsFolderConfigured", resourceCulture)!;
+
+        public static string SettingsFolderHowTo => ResourceManager.GetString("SettingsFolderHowTo", resourceCulture)!;
+
+        public static string SettingsDocumentCount => ResourceManager.GetString("SettingsDocumentCount", resourceCulture)!;
+
+        public static string SettingsTrash => ResourceManager.GetString("SettingsTrash", resourceCulture)!;
+
+        public static string SettingsTrashText => ResourceManager.GetString("SettingsTrashText", resourceCulture)!;
+
+        public static string SettingsPdfSettings => ResourceManager.GetString("SettingsPdfSettings", resourceCulture)!;
+
+        public static string SettingsNotPresent => ResourceManager.GetString("SettingsNotPresent", resourceCulture)!;
+
+        public static string SettingsAppearance => ResourceManager.GetString("SettingsAppearance", resourceCulture)!;
+
+        public static string SettingsLanguage => ResourceManager.GetString("SettingsLanguage", resourceCulture)!;
+
+        public static string SettingsDarkModeText => ResourceManager.GetString("SettingsDarkModeText", resourceCulture)!;
+
+        public static string SettingsAbout => ResourceManager.GetString("SettingsAbout", resourceCulture)!;
+
+        public static string SettingsVersion => ResourceManager.GetString("SettingsVersion", resourceCulture)!;
+
+        public static string SettingsRuntime => ResourceManager.GetString("SettingsRuntime", resourceCulture)!;
+
+        public static string SettingsLicenses => ResourceManager.GetString("SettingsLicenses", resourceCulture)!;
+
+        public static string SettingsLicensesText => ResourceManager.GetString("SettingsLicensesText", resourceCulture)!;
+
+        public static string SettingsLicensePackage => ResourceManager.GetString("SettingsLicensePackage", resourceCulture)!;
+
+        public static string SettingsLicenseVersion => ResourceManager.GetString("SettingsLicenseVersion", resourceCulture)!;
+
+        public static string SettingsLicenseLicense => ResourceManager.GetString("SettingsLicenseLicense", resourceCulture)!;
+
+        public static string SettingsLicenseAuthors => ResourceManager.GetString("SettingsLicenseAuthors", resourceCulture)!;
+
+        public static string SettingsLicenseUsage => ResourceManager.GetString("SettingsLicenseUsage", resourceCulture)!;
+
+        public static string SettingsLicenseDirect => ResourceManager.GetString("SettingsLicenseDirect", resourceCulture)!;
+
+        public static string SettingsLicenseTransitive => ResourceManager.GetString("SettingsLicenseTransitive", resourceCulture)!;
+
+        public static string SettingsLicenseBuildOnly => ResourceManager.GetString("SettingsLicenseBuildOnly", resourceCulture)!;
+
+        public static string SettingsLicenseShowBuildOnly => ResourceManager.GetString("SettingsLicenseShowBuildOnly", resourceCulture)!;
+
+        public static string SettingsLicenseSummary => ResourceManager.GetString("SettingsLicenseSummary", resourceCulture)!;
+
+        public static string SettingsLicenseUnknown => ResourceManager.GetString("SettingsLicenseUnknown", resourceCulture)!;
     }
 }

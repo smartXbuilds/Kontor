@@ -62,7 +62,21 @@ nutzbar bleiben (Backup, Sync, Öffnen mit LibreOffice usw.).
 - `Components/Controls/DocumentPane.razor`: eine geöffnete Datei. Wählt den Editor und übernimmt jedes
   Speichern über `SaveRequested` (lokale Downloads sind abgeschaltet). „Speichern unter“
   und Export fragen nach einem Dateinamen.
+- `Components/Pages/Settings.razor`: Speicherort, Sprache, Version und Lizenzliste der Pakete
+- `Components/Pages/Manual.razor`: Handbuch aus `Resources/Manual/Manual.<sprache>.md` (eingebettete Ressource)
 - `Components/Controls/TextFileEditor.razor`: Text + Vorschau (Markdown, JSON), Strg+S über `wwwroot/js/kontor.js`
+
+## Lizenzliste aktualisieren
+
+Die Einstellungsseite zeigt `Resources/ThirdPartyLicenses.json` (eingebettet). Nach Änderungen an den
+Paketreferenzen neu erzeugen:
+
+```bash
+dotnet restore && python3 tools/update-licenses.py
+```
+
+Das Skript liest `obj/project.assets.json` und die `.nuspec`-Dateien im NuGet-Cache, auch indirekte Pakete.
+Pakete ohne Lizenzausdruck im nuspec stehen in `OVERRIDES` im Skript.
 
 ## Bekannte Grenzen / nächste Schritte
 
@@ -72,6 +86,9 @@ nutzbar bleiben (Backup, Sync, Öffnen mit LibreOffice usw.).
 - Kein gemeinsames Bearbeiten durch mehrere Personen
 
 ## Hinweise
+
+- Schrift: [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1) liegt in `wwwroot/fonts/inter/` und wird
+  lokal ausgeliefert, nicht von Google Fonts. Gesetzt wird sie im Theme (`MainLayout.razor`, `InterTypography`).
 
 - `GET /files/{name}` liefert Dateien aus dem Dokumentenordner, nur lesend. Der PDF-Viewer braucht eine URL,
   weil er bei Übergabe als Stream doppelt rendert und mit einem pdf.js-Fehler abbricht.
@@ -114,3 +131,11 @@ Danach die App starten (`dotnet run`) und im Dashboard unter *Traces*,
 
 Zum Stoppen: `docker stop aspire-dashboard` (Container wird durch `--rm`
 automatisch entfernt).
+
+## Lizenz
+
+Kontor steht unter der [MIT-Lizenz](LICENSE). Die verwendeten Pakete haben eigene Lizenzen
+(MIT, Apache-2.0, BSD, MPL, LGPL-2.1); die Liste zeigt die Einstellungsseite, Quelle ist
+`Resources/ThirdPartyLicenses.json`. Die Schrift Inter steht unter der SIL Open Font License 1.1
+(`wwwroot/fonts/inter/OFL.txt`).
+

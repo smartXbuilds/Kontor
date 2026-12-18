@@ -110,8 +110,6 @@ app.MapStaticAssets();
 app.MapRazorComponents<App>()
     .AddInteractiveServerRenderMode();
 
-// Sets the ASP.NET Core culture cookie and redirects back; UseRequestLocalization
-// picks it up on the next request. Called by CultureSelector.razor.
 // Read-only access to the documents folder, used by the PDF viewer (and later for downloads).
 // No authentication: like the rest of the app, only run it on a trusted network.
 app.MapGet("files/{name}", (string name, DocumentStore store) =>
@@ -125,6 +123,8 @@ app.MapGet("files/{name}", (string name, DocumentStore store) =>
 app.MapGet("pdf.worker-{version}.min.mjs", (string version) =>
     Results.Redirect($"/_content/Gotho.BlazorPdf/pdf.worker-{version}.min.mjs"));
 
+// Sets the ASP.NET Core culture cookie and redirects back; UseRequestLocalization
+// picks it up on the next request. Called by CultureSelector.razor.
 app.MapGet("Culture/Set", (HttpRequest request, string culture, string redirectUri) =>
 {
     request.HttpContext.Response.Cookies.Append(
