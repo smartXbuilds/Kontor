@@ -32,5 +32,7 @@
   <ItemGroup>
     <EmbeddedResource Include="Resources\ThirdPartyLicenses.json" LogicalName="Kontor.ThirdPartyLicenses.json" />
     <EmbeddedResource Include="Resources\Manual\Manual.*.md" LogicalName="Kontor.%(Filename)%(Extension)" WithCulture="false" />
+    <!-- Translations of the office editor texts (see Services/EditorLocalizer.cs). -->
+    <EmbeddedResource Include="Resources\EditorTexts\EditorTexts.*.json" LogicalName="Kontor.%(Filename)%(Extension)" WithCulture="false" />
   </ItemGroup>
 </Project>

@@ -1,6 +1,7 @@
 using MudBlazor.Services;
 using Kontor.Components;
 using Microsoft.AspNetCore.Localization;
+using Microsoft.Extensions.Localization;
 using MudBlazor.Extensions;
 using Kontor.Services;
 using OpenTelemetry;
@@ -40,8 +41,11 @@ builder.Services.AddSingleton<DocumentStore>();
 builder.Services.AddSingleton<PdfExporter>();
 
 // Localization: RESX-backed UI strings (see Resources/Locals.resx), switched via
-// the Culture/Set cookie endpoint below — no IStringLocalizer, no client-side i18n JS.
+// the Culture/Set cookie endpoint below — no client-side i18n JS.
 builder.Services.AddLocalization();
+// The office editors of MudBlazor.Extensions look up their (English) texts through IStringLocalizer<T>;
+// this replaces the RESX-based default with the translation tables in Resources/EditorTexts.
+builder.Services.AddSingleton(typeof(IStringLocalizer<>), typeof(EditorStringLocalizer<>));
 builder.Services.Configure<RequestLocalizationOptions>(options =>
 {
     options.SupportedCultures = supportedCultures;
