@@ -17,7 +17,8 @@ einem Ordner, den man selbst festlegt.
 
 Dazu kommen ein PDF-Export mit Kopf- und Fußzeile, Seitenformat und Wasserzeichen, eine Dateiliste mit Suche
 und Filtern sowie ein eingebautes Handbuch. Die Oberfläche gibt es auf Deutsch, Englisch, Spanisch,
-Französisch, Chinesisch und Japanisch.
+Französisch, Chinesisch und Japanisch, einschließlich der Office-Editoren. Umgeschaltet wird über das
+Sprachmenü in der oberen Leiste oder auf der Einstellungsseite.
 
 ## Warum Kontor?
 
@@ -112,12 +113,19 @@ bei ungespeicherten Änderungen gesperrt.
 
 **Sprachen:** UI-Texte in `Resources/Locals.<sprache>.resx` (de, en als Standard, es, fr, zh, ja), das Handbuch in
 `Resources/Manual/Manual.<sprache>.md`. Die Kulturen sind in `Program.cs` (`supportedCultures`) eingetragen.
-Für eine weitere Sprache: resx-Datei und Handbuch anlegen und die Kultur dort ergänzen.
+Die Texte der Office-Editoren stehen in `Resources/EditorTexts.<sprache>.resx`: MudBlazor.Extensions bringt
+keine Übersetzungen mit und fragt jeden englischen Text über `IStringLocalizer<T>` ab, den
+`Services/EditorLocalizer.cs` aus diesen Dateien beantwortet. Die Schlüssel sind die englischen Texte aus dem
+Quellcode der Bibliothek. Kommen nach einem Update neue dazu, bleiben sie englisch und erscheinen im Debug-Log
+als `No <sprache> translation for editor text "…"`. Weil resx-Namen Groß-/Kleinschreibung nicht unterscheiden,
+steht die zweite Schreibweise eines Paars wie „Duplicate“/„duplicate“ unter `_duplicate`.
+Für eine weitere Sprache: `Locals`- und `EditorTexts`-resx sowie Handbuch anlegen und die Kultur dort ergänzen.
 
 ## Aufbau
 
 - `Services/DocumentStore.cs`: Dateiablage (Liste, Lesen, Speichern, Neu, Hochladen, Umbenennen, Löschen)
 - `Services/DocumentKind.cs`: Zuordnung Dateiendung → Editor
+- `Services/EditorLocalizer.cs`: Übersetzung der Office-Editoren aus `Resources/EditorTexts.<sprache>.resx`
 - `Components/Pages/Home.razor`: Dateiliste
 - `Components/Pages/Editor.razor`: `/edit?file=<name>[&file2=<name>&layout=side|stacked]`, eine oder zwei Ansichten
 - `Components/Controls/DocumentPane.razor`: eine geöffnete Datei. Wählt den Editor und übernimmt jedes
@@ -143,7 +151,6 @@ Pakete ohne Lizenzausdruck im nuspec stehen in `OVERRIDES` im Skript.
 
 - Keine Anmeldung: nur lokal bzw. im vertrauenswürdigen Netz betreiben
 - Keine Unterordner im Dokumentenordner
-- Die Editoren (Ribbon) sind in jeder Sprache englisch; MudBlazor.Extensions lokalisiert über einen eigenen Localizer
 - Die Schrift Inter hat keine chinesischen/japanischen Zeichen, dafür springt die Systemschrift ein
 - Kein gemeinsames Bearbeiten durch mehrere Personen
 
