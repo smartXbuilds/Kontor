@@ -1,5 +1,11 @@
 # Kontor
 
+> **English:** A small office suite that runs entirely on your own computer. Start it with `dotnet run`, open it in
+> the browser and edit Word documents, Excel spreadsheets, presentations, notebooks, Markdown and JSON files, or view
+> PDFs. Your documents stay ordinary files in a folder of your choice: no account, no cloud, no external services.
+> PDF export with header, footer and watermark. UI in English, German, Spanish, French, Chinese and Japanese.
+> .NET 10, Blazor Server, MudBlazor 9. The documentation is in German; issues in English or German are welcome.
+
 **Kontor ist eine kleine Office-Suite, die komplett auf dem eigenen Rechner läuft.** Man startet sie mit
 `dotnet run`, öffnet sie im Browser und bearbeitet dort Word-Dokumente, Excel-Tabellen, Präsentationen,
 Notizbücher, Markdown- und JSON-Dateien und sieht sich PDFs an. Alle Dokumente bleiben normale Dateien in
@@ -16,9 +22,20 @@ einem Ordner, den man selbst festlegt.
 | PDF (nur Anzeige) | pdf |
 
 Dazu kommen ein PDF-Export mit Kopf- und Fußzeile, Seitenformat und Wasserzeichen, eine Dateiliste mit Suche
-und Filtern sowie ein eingebautes Handbuch. Die Oberfläche gibt es auf Deutsch, Englisch, Spanisch,
-Französisch, Chinesisch und Japanisch, einschließlich der Office-Editoren. Umgeschaltet wird über das
-Sprachmenü in der oberen Leiste oder auf der Einstellungsseite.
+und Filtern sowie ein eingebautes Handbuch.
+
+## Sprachen
+
+| | Sprache | Oberfläche | Office-Editoren | Handbuch |
+|---|---|:-:|:-:|:-:|
+| 🇺🇸 | English (Standard) | ✓ | ✓ | ✓ |
+| 🇩🇪 | Deutsch | ✓ | ✓ | ✓ |
+| 🇪🇸 | Español | ✓ | ✓ | ✓ |
+| 🇫🇷 | Français | ✓ | ✓ | ✓ |
+| 🇨🇳 | 中文 | ✓ | ✓ | ✓ |
+| 🇯🇵 | 日本語 | ✓ | ✓ | ✓ |
+
+Umgeschaltet wird über das Dropdown in der oberen Leiste oder auf der Einstellungsseite.
 
 ## Warum Kontor?
 
@@ -111,15 +128,10 @@ bei ungespeicherten Änderungen gesperrt.
   weil Folien keinen Rand haben.
 - Notizbücher (`.mxnb`) haben keinen Export, dafür bleibt der Druck des Notebook-Editors.
 
-**Sprachen:** UI-Texte in `Resources/Locals.<sprache>.resx` (de, en als Standard, es, fr, zh, ja), das Handbuch in
-`Resources/Manual/Manual.<sprache>.md`. Die Kulturen sind in `Program.cs` (`supportedCultures`) eingetragen.
-Die Texte der Office-Editoren stehen in `Resources/EditorTexts.<sprache>.resx`: MudBlazor.Extensions bringt
-keine Übersetzungen mit und fragt jeden englischen Text über `IStringLocalizer<T>` ab, den
-`Services/EditorLocalizer.cs` aus diesen Dateien beantwortet. Die Schlüssel sind die englischen Texte aus dem
-Quellcode der Bibliothek. Kommen nach einem Update neue dazu, bleiben sie englisch und erscheinen im Debug-Log
-als `No <sprache> translation for editor text "…"`. Weil resx-Namen Groß-/Kleinschreibung nicht unterscheiden,
-steht die zweite Schreibweise eines Paars wie „Duplicate“/„duplicate“ unter `_duplicate`.
-Für eine weitere Sprache: `Locals`- und `EditorTexts`-resx sowie Handbuch anlegen und die Kultur dort ergänzen.
+**Sprachen:** Oberfläche in `Resources/Locals.<sprache>.resx`, Office-Editoren in
+`Resources/EditorTexts.<sprache>.resx` (siehe `Services/EditorLocalizer.cs`), Handbuch in
+`Resources/Manual/Manual.<sprache>.md`, Kulturen in `Program.cs` (`supportedCultures`). Neue Editor-Texte nach einem
+Update von MudBlazor.Extensions bleiben englisch und erscheinen im Debug-Log.
 
 ## Aufbau
 
