@@ -97,7 +97,7 @@ public static class DocumentKinds
         DocumentKind.Notebook => MudBlazor.Color.Secondary,
         DocumentKind.Pdf => MudBlazor.Color.Error,
         DocumentKind.Markdown => MudBlazor.Color.Tertiary,
-        DocumentKind.Json => MudBlazor.Color.Dark,
+        DocumentKind.Json => MudBlazor.Color.Primary,
         _ => MudBlazor.Color.Default,
     };
 }
