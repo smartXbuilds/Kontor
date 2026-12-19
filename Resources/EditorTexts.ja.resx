@@ -1,0 +1,3160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="% of the selected range" xml:space="preserve">
+    <value>% (選択範囲内)</value>
+  </data>
+  <data name="'{0}' is not a reference to cells of a sheet, for example {1}!B2:B5." xml:space="preserve">
+    <value>'{0}' はシートのセル参照ではありません (例: {1}!B2:B5)。</value>
+  </data>
+  <data name="(Blanks)" xml:space="preserve">
+    <value>(空白セル)</value>
+  </data>
+  <data name="(Select All)" xml:space="preserve">
+    <value>(すべて選択)</value>
+  </data>
+  <data name="1.5 lines" xml:space="preserve">
+    <value>1.5 行</value>
+  </data>
+  <data name="100%" xml:space="preserve">
+    <value>100%</value>
+  </data>
+  <data name="3 Arrows" xml:space="preserve">
+    <value>3 つの矢印</value>
+  </data>
+  <data name="3 Arrows (Gray)" xml:space="preserve">
+    <value>3 つの矢印 (灰色)</value>
+  </data>
+  <data name="3 Flags" xml:space="preserve">
+    <value>3 つのフラグ</value>
+  </data>
+  <data name="3 Stars" xml:space="preserve">
+    <value>3 つの星</value>
+  </data>
+  <data name="3 Symbols" xml:space="preserve">
+    <value>3 つの記号</value>
+  </data>
+  <data name="3 Traffic Lights" xml:space="preserve">
+    <value>3 つの信号</value>
+  </data>
+  <data name="3 Triangles" xml:space="preserve">
+    <value>3 つの三角形</value>
+  </data>
+  <data name="3-Color Scale" xml:space="preserve">
+    <value>3 色スケール</value>
+  </data>
+  <data name="4 Arrows" xml:space="preserve">
+    <value>4 つの矢印</value>
+  </data>
+  <data name="4 Ratings" xml:space="preserve">
+    <value>4 つの評価</value>
+  </data>
+  <data name="4 Traffic Lights" xml:space="preserve">
+    <value>4 つの信号</value>
+  </data>
+  <data name="5 Arrows" xml:space="preserve">
+    <value>5 つの矢印</value>
+  </data>
+  <data name="5 Quarters" xml:space="preserve">
+    <value>5 つの四分円</value>
+  </data>
+  <data name="A date occurring" xml:space="preserve">
+    <value>日付</value>
+  </data>
+  <data name="A Date Occurring..." xml:space="preserve">
+    <value>日付...</value>
+  </data>
+  <data name="A to Z" xml:space="preserve">
+    <value>昇順</value>
+  </data>
+  <data name="above" xml:space="preserve">
+    <value>より上</value>
+  </data>
+  <data name="Above Average" xml:space="preserve">
+    <value>平均より上</value>
+  </data>
+  <data name="Above Average..." xml:space="preserve">
+    <value>平均より上...</value>
+  </data>
+  <data name="Accessibility" xml:space="preserve">
+    <value>アクセシビリティ</value>
+  </data>
+  <data name="Accounting" xml:space="preserve">
+    <value>会計</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Add animation" xml:space="preserve">
+    <value>アニメーションの追加</value>
+  </data>
+  <data name="Add Level" xml:space="preserve">
+    <value>レベルの追加</value>
+  </data>
+  <data name="Add Page" xml:space="preserve">
+    <value>ページの追加</value>
+  </data>
+  <data name="Add Section" xml:space="preserve">
+    <value>セクションの追加</value>
+  </data>
+  <data name="Add series" xml:space="preserve">
+    <value>系列の追加</value>
+  </data>
+  <data name="Add Space After Paragraph" xml:space="preserve">
+    <value>段落後に間隔を追加</value>
+  </data>
+  <data name="Add Space Before Paragraph" xml:space="preserve">
+    <value>段落前に間隔を追加</value>
+  </data>
+  <data name="Add to Quick Access Toolbar" xml:space="preserve">
+    <value>クイック アクセス ツール バーに追加</value>
+  </data>
+  <data name="Address:" xml:space="preserve">
+    <value>アドレス:</value>
+  </data>
+  <data name="Advanced Animation" xml:space="preserve">
+    <value>アニメーションの詳細設定</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>後</value>
+  </data>
+  <data name="After Previous" xml:space="preserve">
+    <value>直前の動作の後</value>
+  </data>
+  <data name="Align" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="Align Bottom" xml:space="preserve">
+    <value>下揃え</value>
+  </data>
+  <data name="Align Center" xml:space="preserve">
+    <value>左右中央揃え</value>
+  </data>
+  <data name="Align Left" xml:space="preserve">
+    <value>左揃え</value>
+  </data>
+  <data name="Align Middle" xml:space="preserve">
+    <value>上下中央揃え</value>
+  </data>
+  <data name="Align Right" xml:space="preserve">
+    <value>右揃え</value>
+  </data>
+  <data name="Align Selected Objects" xml:space="preserve">
+    <value>選択したオブジェクトを揃える</value>
+  </data>
+  <data name="Align to Slide" xml:space="preserve">
+    <value>スライドに合わせて配置</value>
+  </data>
+  <data name="Align Top" xml:space="preserve">
+    <value>上揃え</value>
+  </data>
+  <data name="Alignment" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="All Borders" xml:space="preserve">
+    <value>格子</value>
+  </data>
+  <data name="All caps" xml:space="preserve">
+    <value>すべて大文字</value>
+  </data>
+  <data name="All done. We made {0} replacements." xml:space="preserve">
+    <value>完了しました。{0} 件を置換しました。</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>入力値の種類</value>
+  </data>
+  <data name="Alt Text" xml:space="preserve">
+    <value>代替テキスト</value>
+  </data>
+  <data name="Alt Text..." xml:space="preserve">
+    <value>代替テキスト...</value>
+  </data>
+  <data name="And" xml:space="preserve">
+    <value>AND</value>
+  </data>
+  <data name="_and" xml:space="preserve">
+    <value>と</value>
+  </data>
+  <data name="Animation" xml:space="preserve">
+    <value>アニメーション</value>
+  </data>
+  <data name="Animation Pane" xml:space="preserve">
+    <value>アニメーション ウィンドウ</value>
+  </data>
+  <data name="Animation Styles" xml:space="preserve">
+    <value>アニメーション スタイル</value>
+  </data>
+  <data name="Animations" xml:space="preserve">
+    <value>アニメーション</value>
+  </data>
+  <data name="Any value" xml:space="preserve">
+    <value>すべての値</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="Applies to" xml:space="preserve">
+    <value>適用先</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="Apply To All" xml:space="preserve">
+    <value>すべてに適用</value>
+  </data>
+  <data name="_Apply to All" xml:space="preserve">
+    <value>すべてに適用</value>
+  </data>
+  <data name="Area" xml:space="preserve">
+    <value>面</value>
+  </data>
+  <data name="Arrange" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="Arrow" xml:space="preserve">
+    <value>矢印</value>
+  </data>
+  <data name="Arrows" xml:space="preserve">
+    <value>矢印</value>
+  </data>
+  <data name="At" xml:space="preserve">
+    <value>間隔</value>
+  </data>
+  <data name="At least" xml:space="preserve">
+    <value>最小値</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>作成者</value>
+  </data>
+  <data name="AutoFit Column Width" xml:space="preserve">
+    <value>列の幅の自動調整</value>
+  </data>
+  <data name="AutoFit Row Height" xml:space="preserve">
+    <value>行の高さの自動調整</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>自動</value>
+  </data>
+  <data name="AutoSum" xml:space="preserve">
+    <value>オート SUM</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>平均</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Background" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Background Color" xml:space="preserve">
+    <value>背景色</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>悪い</value>
+  </data>
+  <data name="Banded Columns" xml:space="preserve">
+    <value>縞模様 (列)</value>
+  </data>
+  <data name="Banded Rows" xml:space="preserve">
+    <value>縞模様 (行)</value>
+  </data>
+  <data name="Bar" xml:space="preserve">
+    <value>横棒</value>
+  </data>
+  <data name="Bar Color" xml:space="preserve">
+    <value>バーの色</value>
+  </data>
+  <data name="Basic shapes" xml:space="preserve">
+    <value>基本図形</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>前</value>
+  </data>
+  <data name="Begins With" xml:space="preserve">
+    <value>指定の値で始まる</value>
+  </data>
+  <data name="Behavior" xml:space="preserve">
+    <value>動作</value>
+  </data>
+  <data name="below" xml:space="preserve">
+    <value>より下</value>
+  </data>
+  <data name="Below Average" xml:space="preserve">
+    <value>平均より下</value>
+  </data>
+  <data name="Below Average..." xml:space="preserve">
+    <value>平均より下...</value>
+  </data>
+  <data name="Between" xml:space="preserve">
+    <value>次の値の間</value>
+  </data>
+  <data name="Between..." xml:space="preserve">
+    <value>指定の範囲内...</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>黒</value>
+  </data>
+  <data name="Black Pen" xml:space="preserve">
+    <value>黒のペン</value>
+  </data>
+  <data name="Blocks" xml:space="preserve">
+    <value>ブロック</value>
+  </data>
+  <data name="Blue" xml:space="preserve">
+    <value>青</value>
+  </data>
+  <data name="Blue - White - Red" xml:space="preserve">
+    <value>青 - 白 - 赤</value>
+  </data>
+  <data name="Blue Pen" xml:space="preserve">
+    <value>青のペン</value>
+  </data>
+  <data name="Bold" xml:space="preserve">
+    <value>太字</value>
+  </data>
+  <data name="Border" xml:space="preserve">
+    <value>罫線</value>
+  </data>
+  <data name="Borders" xml:space="preserve">
+    <value>罫線</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>下</value>
+  </data>
+  <data name="Bottom 10 Items..." xml:space="preserve">
+    <value>下位 10 項目...</value>
+  </data>
+  <data name="Bottom 10%..." xml:space="preserve">
+    <value>下位 10%...</value>
+  </data>
+  <data name="Bottom Align" xml:space="preserve">
+    <value>下揃え</value>
+  </data>
+  <data name="Bottom Border" xml:space="preserve">
+    <value>下罫線</value>
+  </data>
+  <data name="Boxes" xml:space="preserve">
+    <value>ボックス</value>
+  </data>
+  <data name="Bring Forward" xml:space="preserve">
+    <value>前面へ移動</value>
+  </data>
+  <data name="Bring to Front" xml:space="preserve">
+    <value>最前面へ移動</value>
+  </data>
+  <data name="Bullets" xml:space="preserve">
+    <value>箇条書き</value>
+  </data>
+  <data name="By" xml:space="preserve">
+    <value>幅</value>
+  </data>
+  <data name="Calculate Now" xml:space="preserve">
+    <value>再計算実行</value>
+  </data>
+  <data name="Calculation" xml:space="preserve">
+    <value>計算方法</value>
+  </data>
+  <data name="Callouts" xml:space="preserve">
+    <value>吹き出し</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Cannot find &quot;{0}&quot;." xml:space="preserve">
+    <value>"{0}" が見つかりません。</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>カテゴリ</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>分類</value>
+  </data>
+  <data name="Cell" xml:space="preserve">
+    <value>セル</value>
+  </data>
+  <data name="Cell editor" xml:space="preserve">
+    <value>セル エディター</value>
+  </data>
+  <data name="Cell reference:" xml:space="preserve">
+    <value>セル参照:</value>
+  </data>
+  <data name="Cell shading" xml:space="preserve">
+    <value>セルの網かけ</value>
+  </data>
+  <data name="Cell style" xml:space="preserve">
+    <value>セルのスタイル</value>
+  </data>
+  <data name="Cell Styles" xml:space="preserve">
+    <value>セルのスタイル</value>
+  </data>
+  <data name="Cell Value" xml:space="preserve">
+    <value>セルの値</value>
+  </data>
+  <data name="Cell Value {0} {1}" xml:space="preserve">
+    <value>セルの値 {0} {1}</value>
+  </data>
+  <data name="Cells" xml:space="preserve">
+    <value>セル</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>中央揃え</value>
+  </data>
+  <data name="Centered" xml:space="preserve">
+    <value>中央揃え</value>
+  </data>
+  <data name="Change animation" xml:space="preserve">
+    <value>アニメーションの変更</value>
+  </data>
+  <data name="Change Shape" xml:space="preserve">
+    <value>図形の変更</value>
+  </data>
+  <data name="_Change shape" xml:space="preserve">
+    <value>図形の変更</value>
+  </data>
+  <data name="character formatting" xml:space="preserve">
+    <value>文字書式</value>
+  </data>
+  <data name="Chart" xml:space="preserve">
+    <value>グラフ</value>
+  </data>
+  <data name="Chart not supported" xml:space="preserve">
+    <value>このグラフはサポートされていません</value>
+  </data>
+  <data name="Chart title:" xml:space="preserve">
+    <value>グラフ タイトル:</value>
+  </data>
+  <data name="Chart type:" xml:space="preserve">
+    <value>グラフの種類:</value>
+  </data>
+  <data name="Charts" xml:space="preserve">
+    <value>グラフ</value>
+  </data>
+  <data name="Chevron" xml:space="preserve">
+    <value>山形</value>
+  </data>
+  <data name="Choose a value" xml:space="preserve">
+    <value>値を選択してください</value>
+  </data>
+  <data name="Classic ribbon" xml:space="preserve">
+    <value>クラシック リボン</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="Clear All" xml:space="preserve">
+    <value>すべてクリア</value>
+  </data>
+  <data name="Clear All Formatting" xml:space="preserve">
+    <value>すべての書式をクリア</value>
+  </data>
+  <data name="Clear cells" xml:space="preserve">
+    <value>セルのクリア</value>
+  </data>
+  <data name="Clear Contents" xml:space="preserve">
+    <value>数式と値のクリア</value>
+  </data>
+  <data name="_Clear contents" xml:space="preserve">
+    <value>数式と値のクリア</value>
+  </data>
+  <data name="Clear filter" xml:space="preserve">
+    <value>フィルターのクリア</value>
+  </data>
+  <data name="Clear Filter From &quot;{0}&quot;" xml:space="preserve">
+    <value>"{0}" からフィルターをクリア</value>
+  </data>
+  <data name="Clear Formats" xml:space="preserve">
+    <value>書式のクリア</value>
+  </data>
+  <data name="Clear Formatting" xml:space="preserve">
+    <value>書式のクリア</value>
+  </data>
+  <data name="_Clear formatting" xml:space="preserve">
+    <value>書式のクリア</value>
+  </data>
+  <data name="Clear Rules" xml:space="preserve">
+    <value>ルールのクリア</value>
+  </data>
+  <data name="_Clear rules" xml:space="preserve">
+    <value>ルールのクリア</value>
+  </data>
+  <data name="Clear Rules from Entire Sheet" xml:space="preserve">
+    <value>シート全体からルールをクリア</value>
+  </data>
+  <data name="Clear Rules from Selected Cells" xml:space="preserve">
+    <value>選択したセルからルールをクリア</value>
+  </data>
+  <data name="Click to add notes" xml:space="preserve">
+    <value>クリックしてノートを入力</value>
+  </data>
+  <data name="Click to add subtitle" xml:space="preserve">
+    <value>クリックしてサブタイトルを入力</value>
+  </data>
+  <data name="Click to add text" xml:space="preserve">
+    <value>クリックしてテキストを入力</value>
+  </data>
+  <data name="Click to add title" xml:space="preserve">
+    <value>クリックしてタイトルを入力</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>クリップボード</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Cloud" xml:space="preserve">
+    <value>雲</value>
+  </data>
+  <data name="Collapse All" xml:space="preserve">
+    <value>すべて折りたたむ</value>
+  </data>
+  <data name="Collapse the ribbon" xml:space="preserve">
+    <value>リボンを折りたたむ</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>色</value>
+  </data>
+  <data name="Color Scales" xml:space="preserve">
+    <value>カラー スケール</value>
+  </data>
+  <data name="Colors" xml:space="preserve">
+    <value>色</value>
+  </data>
+  <data name="Column" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Column Width" xml:space="preserve">
+    <value>列の幅</value>
+  </data>
+  <data name="_Column width" xml:space="preserve">
+    <value>列の幅</value>
+  </data>
+  <data name="Column Width..." xml:space="preserve">
+    <value>列の幅...</value>
+  </data>
+  <data name="Column width:" xml:space="preserve">
+    <value>列の幅:</value>
+  </data>
+  <data name="Column widths" xml:space="preserve">
+    <value>列の幅</value>
+  </data>
+  <data name="Column {0}" xml:space="preserve">
+    <value>列 {0}</value>
+  </data>
+  <data name="Columns" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Comma Style" xml:space="preserve">
+    <value>桁区切りスタイル</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="_comments" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="Conditional" xml:space="preserve">
+    <value>条件付き</value>
+  </data>
+  <data name="Conditional Formatting" xml:space="preserve">
+    <value>条件付き書式</value>
+  </data>
+  <data name="Contains" xml:space="preserve">
+    <value>指定の値を含む</value>
+  </data>
+  <data name="Content" xml:space="preserve">
+    <value>コンテンツ</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>続行</value>
+  </data>
+  <data name="Continue?" xml:space="preserve">
+    <value>続行しますか?</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Count" xml:space="preserve">
+    <value>データの個数</value>
+  </data>
+  <data name="Count Numbers" xml:space="preserve">
+    <value>数値の個数</value>
+  </data>
+  <data name="Create Table" xml:space="preserve">
+    <value>テーブルの作成</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>作成日時</value>
+  </data>
+  <data name="Creator" xml:space="preserve">
+    <value>作成者</value>
+  </data>
+  <data name="Cross" xml:space="preserve">
+    <value>十字形</value>
+  </data>
+  <data name="CSS Color Variables" xml:space="preserve">
+    <value>CSS カラー変数</value>
+  </data>
+  <data name="CSV (Comma delimited)" xml:space="preserve">
+    <value>CSV (コンマ区切り)</value>
+  </data>
+  <data name="Ctrl+click to follow the link." xml:space="preserve">
+    <value>Ctrl キーを押しながらクリックしてリンク先を表示します。</value>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>通貨</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>現在</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>ユーザー設定</value>
+  </data>
+  <data name="Custom Format" xml:space="preserve">
+    <value>ユーザー設定の書式</value>
+  </data>
+  <data name="Custom Margins..." xml:space="preserve">
+    <value>ユーザー設定の余白...</value>
+  </data>
+  <data name="Customize" xml:space="preserve">
+    <value>カスタマイズ</value>
+  </data>
+  <data name="Cut" xml:space="preserve">
+    <value>切り取り</value>
+  </data>
+  <data name="Cyan" xml:space="preserve">
+    <value>シアン</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>濃色</value>
+  </data>
+  <data name="Dark Blue" xml:space="preserve">
+    <value>濃い青</value>
+  </data>
+  <data name="Dark Green" xml:space="preserve">
+    <value>濃い緑</value>
+  </data>
+  <data name="Dash" xml:space="preserve">
+    <value>破線</value>
+  </data>
+  <data name="Dash Dot" xml:space="preserve">
+    <value>一点鎖線</value>
+  </data>
+  <data name="Dashed" xml:space="preserve">
+    <value>破線</value>
+  </data>
+  <data name="Dashes" xml:space="preserve">
+    <value>実線/点線</value>
+  </data>
+  <data name="Data" xml:space="preserve">
+    <value>データ</value>
+  </data>
+  <data name="Data Bar" xml:space="preserve">
+    <value>データ バー</value>
+  </data>
+  <data name="Data Bars" xml:space="preserve">
+    <value>データ バー</value>
+  </data>
+  <data name="Data Tools" xml:space="preserve">
+    <value>データ ツール</value>
+  </data>
+  <data name="Data Validation" xml:space="preserve">
+    <value>データの入力規則</value>
+  </data>
+  <data name="Data Validation..." xml:space="preserve">
+    <value>データの入力規則...</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>日付</value>
+  </data>
+  <data name="Date &amp; Time" xml:space="preserve">
+    <value>日付/時刻</value>
+  </data>
+  <data name="Date and time" xml:space="preserve">
+    <value>日付と時刻</value>
+  </data>
+  <data name="Date occurring: {0}" xml:space="preserve">
+    <value>日付: {0}</value>
+  </data>
+  <data name="Decimal" xml:space="preserve">
+    <value>小数点数</value>
+  </data>
+  <data name="Decimal places" xml:space="preserve">
+    <value>小数点以下の桁数</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>減らす</value>
+  </data>
+  <data name="Decrease Decimal" xml:space="preserve">
+    <value>小数点以下の表示桁数を減らす</value>
+  </data>
+  <data name="Decrease Font Size" xml:space="preserve">
+    <value>フォント サイズの縮小</value>
+  </data>
+  <data name="Decrease Indent" xml:space="preserve">
+    <value>インデントを減らす</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>既定</value>
+  </data>
+  <data name="Default Section" xml:space="preserve">
+    <value>既定のセクション</value>
+  </data>
+  <data name="Define Name" xml:space="preserve">
+    <value>名前の定義</value>
+  </data>
+  <data name="_Define name" xml:space="preserve">
+    <value>名前の定義</value>
+  </data>
+  <data name="Defined" xml:space="preserve">
+    <value>定義済み</value>
+  </data>
+  <data name="Defined Names" xml:space="preserve">
+    <value>定義された名前</value>
+  </data>
+  <data name="Delay" xml:space="preserve">
+    <value>遅延</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Delete Column" xml:space="preserve">
+    <value>列の削除</value>
+  </data>
+  <data name="Delete Columns" xml:space="preserve">
+    <value>列の削除</value>
+  </data>
+  <data name="Delete Level" xml:space="preserve">
+    <value>レベルの削除</value>
+  </data>
+  <data name="Delete name" xml:space="preserve">
+    <value>名前の削除</value>
+  </data>
+  <data name="Delete Note" xml:space="preserve">
+    <value>メモの削除</value>
+  </data>
+  <data name="Delete Row" xml:space="preserve">
+    <value>行の削除</value>
+  </data>
+  <data name="Delete Rows" xml:space="preserve">
+    <value>行の削除</value>
+  </data>
+  <data name="Delete Rule" xml:space="preserve">
+    <value>ルールの削除</value>
+  </data>
+  <data name="Delete Sheet" xml:space="preserve">
+    <value>シートの削除</value>
+  </data>
+  <data name="Delete Sheet Columns" xml:space="preserve">
+    <value>シートの列を削除</value>
+  </data>
+  <data name="Delete Sheet Rows" xml:space="preserve">
+    <value>シートの行を削除</value>
+  </data>
+  <data name="Delete Slide" xml:space="preserve">
+    <value>スライドの削除</value>
+  </data>
+  <data name="_Delete slide" xml:space="preserve">
+    <value>スライドの削除</value>
+  </data>
+  <data name="Delete Table" xml:space="preserve">
+    <value>表の削除</value>
+  </data>
+  <data name="Describe the picture for people who cannot see it:" xml:space="preserve">
+    <value>画像を見ることができない人のために画像を説明してください:</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="Design" xml:space="preserve">
+    <value>デザイン</value>
+  </data>
+  <data name="Diamond" xml:space="preserve">
+    <value>ひし形</value>
+  </data>
+  <data name="Direction" xml:space="preserve">
+    <value>方向</value>
+  </data>
+  <data name="Disappear" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="Distribute Horizontally" xml:space="preserve">
+    <value>左右に整列</value>
+  </data>
+  <data name="Distribute Vertically" xml:space="preserve">
+    <value>上下に整列</value>
+  </data>
+  <data name="Document" xml:space="preserve">
+    <value>文書</value>
+  </data>
+  <data name="Document editor" xml:space="preserve">
+    <value>文書エディター</value>
+  </data>
+  <data name="Document Viewer" xml:space="preserve">
+    <value>文書ビューアー</value>
+  </data>
+  <data name="Document Views" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="Does Not Contain" xml:space="preserve">
+    <value>指定の値を含まない</value>
+  </data>
+  <data name="Does Not Equal" xml:space="preserve">
+    <value>指定の値に等しくない</value>
+  </data>
+  <data name="Don't show on title slide" xml:space="preserve">
+    <value>タイトル スライドに表示しない</value>
+  </data>
+  <data name="Donut" xml:space="preserve">
+    <value>ドーナツ</value>
+  </data>
+  <data name="Dotted" xml:space="preserve">
+    <value>点線</value>
+  </data>
+  <data name="Double" xml:space="preserve">
+    <value>二重線</value>
+  </data>
+  <data name="Double strikethrough" xml:space="preserve">
+    <value>二重取り消し線</value>
+  </data>
+  <data name="Down" xml:space="preserve">
+    <value>下</value>
+  </data>
+  <data name="Down Arrow" xml:space="preserve">
+    <value>下矢印</value>
+  </data>
+  <data name="Draw" xml:space="preserve">
+    <value>描画</value>
+  </data>
+  <data name="Drawing" xml:space="preserve">
+    <value>描画</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="_duplicate" xml:space="preserve">
+    <value>重複</value>
+  </data>
+  <data name="Duplicate Slide" xml:space="preserve">
+    <value>スライドの複製</value>
+  </data>
+  <data name="_Duplicate slide" xml:space="preserve">
+    <value>スライドの複製</value>
+  </data>
+  <data name="Duplicate Values" xml:space="preserve">
+    <value>重複する値</value>
+  </data>
+  <data name="Duplicate Values..." xml:space="preserve">
+    <value>重複する値...</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>継続時間</value>
+  </data>
+  <data name="Dynamic Array" xml:space="preserve">
+    <value>動的配列</value>
+  </data>
+  <data name="Edit Footer" xml:space="preserve">
+    <value>フッターの編集</value>
+  </data>
+  <data name="Edit Header" xml:space="preserve">
+    <value>ヘッダーの編集</value>
+  </data>
+  <data name="Edit Hyperlink..." xml:space="preserve">
+    <value>リンクの編集...</value>
+  </data>
+  <data name="Edit Note" xml:space="preserve">
+    <value>メモの編集</value>
+  </data>
+  <data name="Edit notes" xml:space="preserve">
+    <value>ノートの編集</value>
+  </data>
+  <data name="Edit Rule..." xml:space="preserve">
+    <value>ルールの編集...</value>
+  </data>
+  <data name="Edit table" xml:space="preserve">
+    <value>表の編集</value>
+  </data>
+  <data name="Editing" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="Effect" xml:space="preserve">
+    <value>効果</value>
+  </data>
+  <data name="Effect Options" xml:space="preserve">
+    <value>効果のオプション</value>
+  </data>
+  <data name="Effects" xml:space="preserve">
+    <value>文字飾り</value>
+  </data>
+  <data name="Ellipse" xml:space="preserve">
+    <value>楕円</value>
+  </data>
+  <data name="End" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="End of slide show" xml:space="preserve">
+    <value>スライド ショーの最後です</value>
+  </data>
+  <data name="End of slide show, click to exit." xml:space="preserve">
+    <value>スライド ショーの最後です。クリックすると終了します。</value>
+  </data>
+  <data name="End Slide Show" xml:space="preserve">
+    <value>スライド ショーの終了</value>
+  </data>
+  <data name="Ends With" xml:space="preserve">
+    <value>指定の値で終わる</value>
+  </data>
+  <data name="Enter" xml:space="preserve">
+    <value>入力</value>
+  </data>
+  <data name="Enter a number, a date or a time, or a formula that starts with =" xml:space="preserve">
+    <value>数値、日付、時刻、または = で始まる数式を入力してください</value>
+  </data>
+  <data name="Equal To..." xml:space="preserve">
+    <value>指定の値に等しい...</value>
+  </data>
+  <data name="Equals" xml:space="preserve">
+    <value>指定の値に等しい</value>
+  </data>
+  <data name="Eraser" xml:space="preserve">
+    <value>消しゴム</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>エラー</value>
+  </data>
+  <data name="Error Alert" xml:space="preserve">
+    <value>エラー メッセージ</value>
+  </data>
+  <data name="Error message" xml:space="preserve">
+    <value>エラー メッセージ</value>
+  </data>
+  <data name="Exactly" xml:space="preserve">
+    <value>固定値</value>
+  </data>
+  <data name="Excel 97-2003 Workbook" xml:space="preserve">
+    <value>Excel 97-2003 ブック</value>
+  </data>
+  <data name="Excel Macro-Enabled Workbook" xml:space="preserve">
+    <value>Excel マクロ有効ブック</value>
+  </data>
+  <data name="Excel Template" xml:space="preserve">
+    <value>Excel テンプレート</value>
+  </data>
+  <data name="Excel Workbook" xml:space="preserve">
+    <value>Excel ブック</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>展開</value>
+  </data>
+  <data name="Expand All" xml:space="preserve">
+    <value>すべて展開</value>
+  </data>
+  <data name="Expand the ribbon" xml:space="preserve">
+    <value>リボンを展開</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>エクスポート</value>
+  </data>
+  <data name="fields" xml:space="preserve">
+    <value>フィールド</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="File name" xml:space="preserve">
+    <value>ファイル名</value>
+  </data>
+  <data name="Fill" xml:space="preserve">
+    <value>塗りつぶし</value>
+  </data>
+  <data name="Fill Color" xml:space="preserve">
+    <value>塗りつぶしの色</value>
+  </data>
+  <data name="_Fill color" xml:space="preserve">
+    <value>塗りつぶしの色</value>
+  </data>
+  <data name="Fill down" xml:space="preserve">
+    <value>下方向へコピー</value>
+  </data>
+  <data name="Fill right" xml:space="preserve">
+    <value>右方向へコピー</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>フィルター</value>
+  </data>
+  <data name="Filter by Selected Cell's Value" xml:space="preserve">
+    <value>選択したセルの値でフィルター</value>
+  </data>
+  <data name="Filter {0}" xml:space="preserve">
+    <value>{0} のフィルター</value>
+  </data>
+  <data name="Filter..." xml:space="preserve">
+    <value>フィルター...</value>
+  </data>
+  <data name="Filtering" xml:space="preserve">
+    <value>フィルター処理</value>
+  </data>
+  <data name="Financial" xml:space="preserve">
+    <value>財務</value>
+  </data>
+  <data name="Find" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="Find &amp; Select" xml:space="preserve">
+    <value>検索と選択</value>
+  </data>
+  <data name="Find and Replace" xml:space="preserve">
+    <value>検索と置換</value>
+  </data>
+  <data name="Find Next" xml:space="preserve">
+    <value>次を検索</value>
+  </data>
+  <data name="Find what:" xml:space="preserve">
+    <value>検索する文字列:</value>
+  </data>
+  <data name="Find whole words only" xml:space="preserve">
+    <value>完全に一致する単語だけを検索する</value>
+  </data>
+  <data name="Find..." xml:space="preserve">
+    <value>検索...</value>
+  </data>
+  <data name="First" xml:space="preserve">
+    <value>最初</value>
+  </data>
+  <data name="First Column" xml:space="preserve">
+    <value>最初の列</value>
+  </data>
+  <data name="First line" xml:space="preserve">
+    <value>1 行目のインデント</value>
+  </data>
+  <data name="First Line Indent" xml:space="preserve">
+    <value>1 行目のインデント</value>
+  </data>
+  <data name="Fit" xml:space="preserve">
+    <value>合わせる</value>
+  </data>
+  <data name="Fit to Window" xml:space="preserve">
+    <value>ウィンドウに合わせる</value>
+  </data>
+  <data name="Fixed" xml:space="preserve">
+    <value>固定</value>
+  </data>
+  <data name="Fixed date" xml:space="preserve">
+    <value>固定の日付</value>
+  </data>
+  <data name="Flags" xml:space="preserve">
+    <value>フラグ</value>
+  </data>
+  <data name="Flip Horizontal" xml:space="preserve">
+    <value>左右反転</value>
+  </data>
+  <data name="Flip Vertical" xml:space="preserve">
+    <value>上下反転</value>
+  </data>
+  <data name="Fly In" xml:space="preserve">
+    <value>スライドイン</value>
+  </data>
+  <data name="Fly Out" xml:space="preserve">
+    <value>スライドアウト</value>
+  </data>
+  <data name="Font" xml:space="preserve">
+    <value>フォント</value>
+  </data>
+  <data name="Font Color" xml:space="preserve">
+    <value>フォントの色</value>
+  </data>
+  <data name="_Font color" xml:space="preserve">
+    <value>フォントの色</value>
+  </data>
+  <data name="Font Size" xml:space="preserve">
+    <value>フォント サイズ</value>
+  </data>
+  <data name="_Font size" xml:space="preserve">
+    <value>フォント サイズ</value>
+  </data>
+  <data name="Font..." xml:space="preserve">
+    <value>フォント...</value>
+  </data>
+  <data name="Fonts" xml:space="preserve">
+    <value>フォント</value>
+  </data>
+  <data name="Footer" xml:space="preserve">
+    <value>フッター</value>
+  </data>
+  <data name="Footer text" xml:space="preserve">
+    <value>フッターのテキスト</value>
+  </data>
+  <data name="Forest" xml:space="preserve">
+    <value>フォレスト</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>書式</value>
+  </data>
+  <data name="Format all" xml:space="preserve">
+    <value>すべてを書式設定</value>
+  </data>
+  <data name="Format all cells with a color scale" xml:space="preserve">
+    <value>カラー スケールを使用してすべてのセルを書式設定</value>
+  </data>
+  <data name="Format all cells with a data bar" xml:space="preserve">
+    <value>データ バーを使用してすべてのセルを書式設定</value>
+  </data>
+  <data name="Format all cells with an icon set" xml:space="preserve">
+    <value>アイコン セットを使用してすべてのセルを書式設定</value>
+  </data>
+  <data name="Format as Table" xml:space="preserve">
+    <value>テーブルとして書式設定</value>
+  </data>
+  <data name="Format Cells" xml:space="preserve">
+    <value>セルの書式設定</value>
+  </data>
+  <data name="_Format cells" xml:space="preserve">
+    <value>セルの書式設定</value>
+  </data>
+  <data name="Format Cells..." xml:space="preserve">
+    <value>セルの書式設定...</value>
+  </data>
+  <data name="Format only cells that contain a value" xml:space="preserve">
+    <value>値を含むセルだけを書式設定</value>
+  </data>
+  <data name="Format only cells with" xml:space="preserve">
+    <value>次のセルのみを書式設定</value>
+  </data>
+  <data name="Format only cells with specific text" xml:space="preserve">
+    <value>特定の文字列を含むセルだけを書式設定</value>
+  </data>
+  <data name="Format only dates occurring" xml:space="preserve">
+    <value>日付だけを書式設定</value>
+  </data>
+  <data name="Format only top or bottom ranked values" xml:space="preserve">
+    <value>上位または下位に入る値だけを書式設定</value>
+  </data>
+  <data name="Format only unique or duplicate values" xml:space="preserve">
+    <value>一意の値または重複する値だけを書式設定</value>
+  </data>
+  <data name="Format only values that are above or below average" xml:space="preserve">
+    <value>平均より上または下の値だけを書式設定</value>
+  </data>
+  <data name="Format shape" xml:space="preserve">
+    <value>図形の書式設定</value>
+  </data>
+  <data name="Format text" xml:space="preserve">
+    <value>文字の書式設定</value>
+  </data>
+  <data name="Format values that are" xml:space="preserve">
+    <value>次の値を書式設定</value>
+  </data>
+  <data name="Format values that rank in the" xml:space="preserve">
+    <value>次の順位に入る値を書式設定</value>
+  </data>
+  <data name="Format values where this formula is true" xml:space="preserve">
+    <value>次の数式を満たす場合に値を書式設定</value>
+  </data>
+  <data name="Format with" xml:space="preserve">
+    <value>書式</value>
+  </data>
+  <data name="Formatting Marks" xml:space="preserve">
+    <value>編集記号</value>
+  </data>
+  <data name="Formula" xml:space="preserve">
+    <value>数式</value>
+  </data>
+  <data name="Formula Bar" xml:space="preserve">
+    <value>数式バー</value>
+  </data>
+  <data name="Formula: {0}" xml:space="preserve">
+    <value>数式: {0}</value>
+  </data>
+  <data name="Formulas" xml:space="preserve">
+    <value>数式</value>
+  </data>
+  <data name="Fraction" xml:space="preserve">
+    <value>分数</value>
+  </data>
+  <data name="Frame" xml:space="preserve">
+    <value>フレーム</value>
+  </data>
+  <data name="Freeze First Column" xml:space="preserve">
+    <value>先頭列の固定</value>
+  </data>
+  <data name="Freeze Panes" xml:space="preserve">
+    <value>ウィンドウ枠の固定</value>
+  </data>
+  <data name="Freeze Top Row" xml:space="preserve">
+    <value>先頭行の固定</value>
+  </data>
+  <data name="From Beginning" xml:space="preserve">
+    <value>最初から</value>
+  </data>
+  <data name="From Bottom" xml:space="preserve">
+    <value>下から</value>
+  </data>
+  <data name="From Current Slide" xml:space="preserve">
+    <value>現在のスライドから</value>
+  </data>
+  <data name="From Left" xml:space="preserve">
+    <value>左から</value>
+  </data>
+  <data name="From Right" xml:space="preserve">
+    <value>右から</value>
+  </data>
+  <data name="From Top" xml:space="preserve">
+    <value>上から</value>
+  </data>
+  <data name="Function" xml:space="preserve">
+    <value>関数</value>
+  </data>
+  <data name="Function Library" xml:space="preserve">
+    <value>関数ライブラリ</value>
+  </data>
+  <data name="Functions" xml:space="preserve">
+    <value>関数</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="Go To" xml:space="preserve">
+    <value>ジャンプ</value>
+  </data>
+  <data name="Go To..." xml:space="preserve">
+    <value>ジャンプ...</value>
+  </data>
+  <data name="Go to:" xml:space="preserve">
+    <value>移動先:</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>良い</value>
+  </data>
+  <data name="Graded Color Scale" xml:space="preserve">
+    <value>段階的なカラー スケール</value>
+  </data>
+  <data name="Gray" xml:space="preserve">
+    <value>灰色</value>
+  </data>
+  <data name="Greater Than..." xml:space="preserve">
+    <value>指定の値より大きい...</value>
+  </data>
+  <data name="Green" xml:space="preserve">
+    <value>緑</value>
+  </data>
+  <data name="Green - White" xml:space="preserve">
+    <value>緑 - 白</value>
+  </data>
+  <data name="Green - White - Red" xml:space="preserve">
+    <value>緑 - 白 - 赤</value>
+  </data>
+  <data name="Green - Yellow - Red" xml:space="preserve">
+    <value>緑 - 黄 - 赤</value>
+  </data>
+  <data name="Green Fill with Dark Green Text" xml:space="preserve">
+    <value>濃い緑の文字、緑の背景</value>
+  </data>
+  <data name="Green Highlighter" xml:space="preserve">
+    <value>緑の蛍光ペン</value>
+  </data>
+  <data name="Green Pen" xml:space="preserve">
+    <value>緑のペン</value>
+  </data>
+  <data name="Grid" xml:space="preserve">
+    <value>グリッド</value>
+  </data>
+  <data name="Gridlines" xml:space="preserve">
+    <value>枠線</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>グループ化</value>
+  </data>
+  <data name="Grow font" xml:space="preserve">
+    <value>フォントを拡大</value>
+  </data>
+  <data name="Hanging" xml:space="preserve">
+    <value>ぶら下げ</value>
+  </data>
+  <data name="Header" xml:space="preserve">
+    <value>ヘッダー</value>
+  </data>
+  <data name="Header &amp; Footer" xml:space="preserve">
+    <value>ヘッダーとフッター</value>
+  </data>
+  <data name="Header and Footer" xml:space="preserve">
+    <value>ヘッダーとフッター</value>
+  </data>
+  <data name="Header Row" xml:space="preserve">
+    <value>見出し行</value>
+  </data>
+  <data name="headers and footers" xml:space="preserve">
+    <value>ヘッダーとフッター</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>見出し</value>
+  </data>
+  <data name="Heading 1" xml:space="preserve">
+    <value>見出し 1</value>
+  </data>
+  <data name="Heading 2" xml:space="preserve">
+    <value>見出し 2</value>
+  </data>
+  <data name="Heading 3" xml:space="preserve">
+    <value>見出し 3</value>
+  </data>
+  <data name="Heading 4" xml:space="preserve">
+    <value>見出し 4</value>
+  </data>
+  <data name="Headings" xml:space="preserve">
+    <value>見出し</value>
+  </data>
+  <data name="Heart" xml:space="preserve">
+    <value>ハート</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>高さ</value>
+  </data>
+  <data name="Hexagon" xml:space="preserve">
+    <value>六角形</value>
+  </data>
+  <data name="Hidden" xml:space="preserve">
+    <value>隠し文字</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>非表示</value>
+  </data>
+  <data name="Hide &amp; Unhide" xml:space="preserve">
+    <value>非表示/再表示</value>
+  </data>
+  <data name="Hide Columns" xml:space="preserve">
+    <value>列を表示しない</value>
+  </data>
+  <data name="Hide Rows" xml:space="preserve">
+    <value>行を表示しない</value>
+  </data>
+  <data name="Hide Sheet" xml:space="preserve">
+    <value>シートを表示しない</value>
+  </data>
+  <data name="Hide Slide" xml:space="preserve">
+    <value>非表示スライドに設定</value>
+  </data>
+  <data name="_Hide slide" xml:space="preserve">
+    <value>非表示スライドに設定</value>
+  </data>
+  <data name="Highlight" xml:space="preserve">
+    <value>強調表示</value>
+  </data>
+  <data name="Highlight Cells Rules" xml:space="preserve">
+    <value>セルの強調表示ルール</value>
+  </data>
+  <data name="Highlight Color" xml:space="preserve">
+    <value>蛍光ペンの色</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>ホーム</value>
+  </data>
+  <data name="Horizontal" xml:space="preserve">
+    <value>横方向</value>
+  </data>
+  <data name="HTML Colors" xml:space="preserve">
+    <value>HTML カラー</value>
+  </data>
+  <data name="Hyperlink" xml:space="preserve">
+    <value>ハイパーリンク</value>
+  </data>
+  <data name="Icon Set" xml:space="preserve">
+    <value>アイコン セット</value>
+  </data>
+  <data name="Icon Sets" xml:space="preserve">
+    <value>アイコン セット</value>
+  </data>
+  <data name="Icon Style" xml:space="preserve">
+    <value>アイコン スタイル</value>
+  </data>
+  <data name="Icons" xml:space="preserve">
+    <value>アイコン</value>
+  </data>
+  <data name="Ignore blank" xml:space="preserve">
+    <value>空白を無視する</value>
+  </data>
+  <data name="Illustrations" xml:space="preserve">
+    <value>図</value>
+  </data>
+  <data name="Images" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="In the last 7 days" xml:space="preserve">
+    <value>過去 7 日間</value>
+  </data>
+  <data name="In-cell dropdown" xml:space="preserve">
+    <value>ドロップダウン リストから選択する</value>
+  </data>
+  <data name="Include on slide" xml:space="preserve">
+    <value>スライドに含める</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>増やす</value>
+  </data>
+  <data name="Increase Decimal" xml:space="preserve">
+    <value>小数点以下の表示桁数を増やす</value>
+  </data>
+  <data name="Increase Font Size" xml:space="preserve">
+    <value>フォント サイズの拡大</value>
+  </data>
+  <data name="Increase Indent" xml:space="preserve">
+    <value>インデントを増やす</value>
+  </data>
+  <data name="Indent" xml:space="preserve">
+    <value>インデント</value>
+  </data>
+  <data name="Indent Left" xml:space="preserve">
+    <value>左インデント</value>
+  </data>
+  <data name="Indent Right" xml:space="preserve">
+    <value>右インデント</value>
+  </data>
+  <data name="Indentation" xml:space="preserve">
+    <value>インデント</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>情報</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>情報</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>入力</value>
+  </data>
+  <data name="Input Message" xml:space="preserve">
+    <value>入力時メッセージ</value>
+  </data>
+  <data name="_Input message" xml:space="preserve">
+    <value>入力時メッセージ</value>
+  </data>
+  <data name="Insert" xml:space="preserve">
+    <value>挿入</value>
+  </data>
+  <data name="Insert Above" xml:space="preserve">
+    <value>上に行を挿入</value>
+  </data>
+  <data name="Insert Below" xml:space="preserve">
+    <value>下に行を挿入</value>
+  </data>
+  <data name="Insert Column Left" xml:space="preserve">
+    <value>左に列を挿入</value>
+  </data>
+  <data name="Insert Column Right" xml:space="preserve">
+    <value>右に列を挿入</value>
+  </data>
+  <data name="Insert Function" xml:space="preserve">
+    <value>関数の挿入</value>
+  </data>
+  <data name="Insert Hyperlink" xml:space="preserve">
+    <value>リンクの挿入</value>
+  </data>
+  <data name="Insert Left" xml:space="preserve">
+    <value>左に列を挿入</value>
+  </data>
+  <data name="Insert link" xml:space="preserve">
+    <value>リンクの挿入</value>
+  </data>
+  <data name="Insert Page Number" xml:space="preserve">
+    <value>ページ番号の挿入</value>
+  </data>
+  <data name="Insert Right" xml:space="preserve">
+    <value>右に列を挿入</value>
+  </data>
+  <data name="Insert Row Above" xml:space="preserve">
+    <value>上に行を挿入</value>
+  </data>
+  <data name="Insert Row Below" xml:space="preserve">
+    <value>下に行を挿入</value>
+  </data>
+  <data name="Insert Sheet" xml:space="preserve">
+    <value>シートの挿入</value>
+  </data>
+  <data name="Insert Sheet Columns" xml:space="preserve">
+    <value>シートの列を挿入</value>
+  </data>
+  <data name="Insert Sheet Rows" xml:space="preserve">
+    <value>シートの行を挿入</value>
+  </data>
+  <data name="Insert Table" xml:space="preserve">
+    <value>表の挿入</value>
+  </data>
+  <data name="_Insert table" xml:space="preserve">
+    <value>表の挿入</value>
+  </data>
+  <data name="Insert Table..." xml:space="preserve">
+    <value>表の挿入...</value>
+  </data>
+  <data name="Insert text box" xml:space="preserve">
+    <value>テキスト ボックスの挿入</value>
+  </data>
+  <data name="Invalid regular expression." xml:space="preserve">
+    <value>正規表現が無効です。</value>
+  </data>
+  <data name="Is Greater Than" xml:space="preserve">
+    <value>指定の値より大きい</value>
+  </data>
+  <data name="Is Greater Than Or Equal To" xml:space="preserve">
+    <value>指定の値以上</value>
+  </data>
+  <data name="Is Less Than" xml:space="preserve">
+    <value>指定の値より小さい</value>
+  </data>
+  <data name="Is Less Than Or Equal To" xml:space="preserve">
+    <value>指定の値以下</value>
+  </data>
+  <data name="Isosceles Triangle" xml:space="preserve">
+    <value>二等辺三角形</value>
+  </data>
+  <data name="Italic" xml:space="preserve">
+    <value>斜体</value>
+  </data>
+  <data name="Justify" xml:space="preserve">
+    <value>両端揃え</value>
+  </data>
+  <data name="Keep lines together" xml:space="preserve">
+    <value>段落を分割しない</value>
+  </data>
+  <data name="Keep with next" xml:space="preserve">
+    <value>次の段落と分離しない</value>
+  </data>
+  <data name="Keep {0}" xml:space="preserve">
+    <value>{0} のまま保存</value>
+  </data>
+  <data name="Keywords" xml:space="preserve">
+    <value>キーワード</value>
+  </data>
+  <data name="Label" xml:space="preserve">
+    <value>ラベル</value>
+  </data>
+  <data name="Landscape" xml:space="preserve">
+    <value>横</value>
+  </data>
+  <data name="Larger notes" xml:space="preserve">
+    <value>ノートを大きく</value>
+  </data>
+  <data name="Lasso Select" xml:space="preserve">
+    <value>なげなわ選択</value>
+  </data>
+  <data name="Last Column" xml:space="preserve">
+    <value>最後の列</value>
+  </data>
+  <data name="Last month" xml:space="preserve">
+    <value>先月</value>
+  </data>
+  <data name="Last week" xml:space="preserve">
+    <value>先週</value>
+  </data>
+  <data name="Layout" xml:space="preserve">
+    <value>レイアウト</value>
+  </data>
+  <data name="Layouts" xml:space="preserve">
+    <value>レイアウト</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Left Arrow" xml:space="preserve">
+    <value>左矢印</value>
+  </data>
+  <data name="Left Border" xml:space="preserve">
+    <value>左罫線</value>
+  </data>
+  <data name="Left Indent" xml:space="preserve">
+    <value>左インデント</value>
+  </data>
+  <data name="Left-Right Arrow" xml:space="preserve">
+    <value>左右矢印</value>
+  </data>
+  <data name="Legal" xml:space="preserve">
+    <value>リーガル</value>
+  </data>
+  <data name="Legend" xml:space="preserve">
+    <value>凡例</value>
+  </data>
+  <data name="Less Than..." xml:space="preserve">
+    <value>指定の値より小さい...</value>
+  </data>
+  <data name="Letter" xml:space="preserve">
+    <value>レター</value>
+  </data>
+  <data name="Level" xml:space="preserve">
+    <value>レベル</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>淡色</value>
+  </data>
+  <data name="Light Blue" xml:space="preserve">
+    <value>薄い青</value>
+  </data>
+  <data name="Light Red Fill" xml:space="preserve">
+    <value>明るい赤の背景</value>
+  </data>
+  <data name="Light Red Fill with Dark Red Text" xml:space="preserve">
+    <value>濃い赤の文字、明るい赤の背景</value>
+  </data>
+  <data name="Line" xml:space="preserve">
+    <value>線</value>
+  </data>
+  <data name="Line and page breaks" xml:space="preserve">
+    <value>改ページと改行</value>
+  </data>
+  <data name="Line and Paragraph Spacing" xml:space="preserve">
+    <value>行と段落の間隔</value>
+  </data>
+  <data name="Line spacing" xml:space="preserve">
+    <value>行間</value>
+  </data>
+  <data name="Lines" xml:space="preserve">
+    <value>線</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>リンク</value>
+  </data>
+  <data name="Link..." xml:space="preserve">
+    <value>リンク...</value>
+  </data>
+  <data name="Links" xml:space="preserve">
+    <value>リンク</value>
+  </data>
+  <data name="links and bookmarks" xml:space="preserve">
+    <value>リンクとブックマーク</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>リスト</value>
+  </data>
+  <data name="lists" xml:space="preserve">
+    <value>リスト</value>
+  </data>
+  <data name="Loading document..." xml:space="preserve">
+    <value>文書を読み込んでいます...</value>
+  </data>
+  <data name="Lock Aspect Ratio" xml:space="preserve">
+    <value>縦横比を固定する</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>論理</value>
+  </data>
+  <data name="Long Dash" xml:space="preserve">
+    <value>長破線</value>
+  </data>
+  <data name="Long Dash Dot" xml:space="preserve">
+    <value>長鎖線</value>
+  </data>
+  <data name="Long Dash Dot Dot" xml:space="preserve">
+    <value>長二点鎖線</value>
+  </data>
+  <data name="Long Date" xml:space="preserve">
+    <value>長い日付形式</value>
+  </data>
+  <data name="Look in:" xml:space="preserve">
+    <value>検索対象:</value>
+  </data>
+  <data name="Lookup &amp; Reference" xml:space="preserve">
+    <value>検索/行列</value>
+  </data>
+  <data name="Magenta" xml:space="preserve">
+    <value>マゼンタ</value>
+  </data>
+  <data name="Make Subpage" xml:space="preserve">
+    <value>サブページにする</value>
+  </data>
+  <data name="Manage Rules..." xml:space="preserve">
+    <value>ルールの管理...</value>
+  </data>
+  <data name="Margins" xml:space="preserve">
+    <value>余白</value>
+  </data>
+  <data name="Match" xml:space="preserve">
+    <value>一致</value>
+  </data>
+  <data name="Match case" xml:space="preserve">
+    <value>大文字と小文字を区別する</value>
+  </data>
+  <data name="Match entire cell contents" xml:space="preserve">
+    <value>セル内容が完全に同一であるものを検索する</value>
+  </data>
+  <data name="Math" xml:space="preserve">
+    <value>数学</value>
+  </data>
+  <data name="Math &amp; Trig" xml:space="preserve">
+    <value>数学/三角</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>最大</value>
+  </data>
+  <data name="Maximum" xml:space="preserve">
+    <value>最大値</value>
+  </data>
+  <data name="Medium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="Menu bar" xml:space="preserve">
+    <value>メニュー バー</value>
+  </data>
+  <data name="Merge" xml:space="preserve">
+    <value>結合</value>
+  </data>
+  <data name="Merge &amp; Center" xml:space="preserve">
+    <value>セルを結合して中央揃え</value>
+  </data>
+  <data name="Merge Across" xml:space="preserve">
+    <value>横方向に結合</value>
+  </data>
+  <data name="Merge Cells" xml:space="preserve">
+    <value>セルの結合</value>
+  </data>
+  <data name="merged cells" xml:space="preserve">
+    <value>結合されたセル</value>
+  </data>
+  <data name="Middle Align" xml:space="preserve">
+    <value>上下中央揃え</value>
+  </data>
+  <data name="Midpoint" xml:space="preserve">
+    <value>中間点</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>最小</value>
+  </data>
+  <data name="Minimum" xml:space="preserve">
+    <value>最小値</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>モード</value>
+  </data>
+  <data name="Modified" xml:space="preserve">
+    <value>更新日時</value>
+  </data>
+  <data name="More colors…" xml:space="preserve">
+    <value>その他の色…</value>
+  </data>
+  <data name="More commands" xml:space="preserve">
+    <value>その他のコマンド</value>
+  </data>
+  <data name="More options: {0}" xml:space="preserve">
+    <value>その他のオプション: {0}</value>
+  </data>
+  <data name="More Paper Sizes..." xml:space="preserve">
+    <value>その他の用紙サイズ...</value>
+  </data>
+  <data name="More: {0}" xml:space="preserve">
+    <value>その他: {0}</value>
+  </data>
+  <data name="Move" xml:space="preserve">
+    <value>移動</value>
+  </data>
+  <data name="Move Down" xml:space="preserve">
+    <value>下へ移動</value>
+  </data>
+  <data name="Move Left" xml:space="preserve">
+    <value>左へ移動</value>
+  </data>
+  <data name="Move Right" xml:space="preserve">
+    <value>右へ移動</value>
+  </data>
+  <data name="Move Section Down" xml:space="preserve">
+    <value>セクションを下へ移動</value>
+  </data>
+  <data name="Move Section Up" xml:space="preserve">
+    <value>セクションを上へ移動</value>
+  </data>
+  <data name="Move slide" xml:space="preserve">
+    <value>スライドの移動</value>
+  </data>
+  <data name="Move Up" xml:space="preserve">
+    <value>上へ移動</value>
+  </data>
+  <data name="Multilevel List" xml:space="preserve">
+    <value>アウトライン</value>
+  </data>
+  <data name="Multiple" xml:space="preserve">
+    <value>倍数</value>
+  </data>
+  <data name="My data has headers" xml:space="preserve">
+    <value>先頭行をデータの見出しとして使用する</value>
+  </data>
+  <data name="My table has headers" xml:space="preserve">
+    <value>先頭行をテーブルの見出しとして使用する</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="Name Box" xml:space="preserve">
+    <value>名前ボックス</value>
+  </data>
+  <data name="Name Manager" xml:space="preserve">
+    <value>名前の管理</value>
+  </data>
+  <data name="Name:" xml:space="preserve">
+    <value>名前:</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="Narrow" xml:space="preserve">
+    <value>狭い</value>
+  </data>
+  <data name="Navigation" xml:space="preserve">
+    <value>ナビゲーション</value>
+  </data>
+  <data name="Navigation Pane" xml:space="preserve">
+    <value>ナビゲーション ウィンドウ</value>
+  </data>
+  <data name="nested tables" xml:space="preserve">
+    <value>入れ子になった表</value>
+  </data>
+  <data name="Neutral" xml:space="preserve">
+    <value>どちらでもない</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>新規</value>
+  </data>
+  <data name="New Name" xml:space="preserve">
+    <value>新しい名前</value>
+  </data>
+  <data name="New Note" xml:space="preserve">
+    <value>新しいメモ</value>
+  </data>
+  <data name="New Rule..." xml:space="preserve">
+    <value>新しいルール...</value>
+  </data>
+  <data name="New Section {0}" xml:space="preserve">
+    <value>新しいセクション {0}</value>
+  </data>
+  <data name="New sheet" xml:space="preserve">
+    <value>新しいシート</value>
+  </data>
+  <data name="New Slide" xml:space="preserve">
+    <value>新しいスライド</value>
+  </data>
+  <data name="_New slide" xml:space="preserve">
+    <value>新しいスライド</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="Next month" xml:space="preserve">
+    <value>来月</value>
+  </data>
+  <data name="Next row" xml:space="preserve">
+    <value>次の行</value>
+  </data>
+  <data name="Next week" xml:space="preserve">
+    <value>来週</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>いいえ</value>
+  </data>
+  <data name="No Border" xml:space="preserve">
+    <value>枠なし</value>
+  </data>
+  <data name="No Color" xml:space="preserve">
+    <value>色なし</value>
+  </data>
+  <data name="No comments" xml:space="preserve">
+    <value>コメントはありません</value>
+  </data>
+  <data name="No Fill" xml:space="preserve">
+    <value>塗りつぶしなし</value>
+  </data>
+  <data name="No headings" xml:space="preserve">
+    <value>見出しはありません</value>
+  </data>
+  <data name="No Outline" xml:space="preserve">
+    <value>枠線なし</value>
+  </data>
+  <data name="No results" xml:space="preserve">
+    <value>結果はありません</value>
+  </data>
+  <data name="No rules." xml:space="preserve">
+    <value>ルールはありません。</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="Not all items are shown. Use the search to find more." xml:space="preserve">
+    <value>一部の項目だけが表示されています。検索を使用して他の項目を探してください。</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>メモ</value>
+  </data>
+  <data name="Notebook" xml:space="preserve">
+    <value>ノートブック</value>
+  </data>
+  <data name="Notebook editor" xml:space="preserve">
+    <value>ノートブック エディター</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>ノート</value>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>数値</value>
+  </data>
+  <data name="Number Filters" xml:space="preserve">
+    <value>数値フィルター</value>
+  </data>
+  <data name="Number Format" xml:space="preserve">
+    <value>表示形式</value>
+  </data>
+  <data name="_Number format" xml:space="preserve">
+    <value>表示形式</value>
+  </data>
+  <data name="Number of columns:" xml:space="preserve">
+    <value>列数:</value>
+  </data>
+  <data name="Number of rows:" xml:space="preserve">
+    <value>行数:</value>
+  </data>
+  <data name="Numbering" xml:space="preserve">
+    <value>段落番号</value>
+  </data>
+  <data name="Ocean" xml:space="preserve">
+    <value>オーシャン</value>
+  </data>
+  <data name="Octagon" xml:space="preserve">
+    <value>八角形</value>
+  </data>
+  <data name="Office live viewer" xml:space="preserve">
+    <value>Office ライブ ビューアー</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>オフセット</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="On Click" xml:space="preserve">
+    <value>クリック時</value>
+  </data>
+  <data name="On Mouse Click" xml:space="preserve">
+    <value>クリック時</value>
+  </data>
+  <data name="OneNote section" xml:space="preserve">
+    <value>OneNote セクション</value>
+  </data>
+  <data name="Only http, https and mailto addresses can be opened." xml:space="preserve">
+    <value>開くことができるのは http、https、mailto のアドレスだけです。</value>
+  </data>
+  <data name="Only PNG, JPEG, GIF and BMP pictures can be inserted." xml:space="preserve">
+    <value>挿入できるのは PNG、JPEG、GIF、BMP の画像だけです。</value>
+  </data>
+  <data name="Only the active sheet &quot;{0}&quot; is saved. {1} files cannot hold several sheets." xml:space="preserve">
+    <value>アクティブなシート "{0}" だけが保存されます。{1} ファイルには複数のシートを保存できません。</value>
+  </data>
+  <data name="Only the first {0} cells are printed." xml:space="preserve">
+    <value>最初の {0} 個のセルだけが印刷されます。</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="OpenDocument Text" xml:space="preserve">
+    <value>OpenDocument テキスト</value>
+  </data>
+  <data name="Operator" xml:space="preserve">
+    <value>演算子</value>
+  </data>
+  <data name="Or" xml:space="preserve">
+    <value>OR</value>
+  </data>
+  <data name="Orange" xml:space="preserve">
+    <value>オレンジ</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>順序</value>
+  </data>
+  <data name="Orientation" xml:space="preserve">
+    <value>印刷の向き</value>
+  </data>
+  <data name="other content" xml:space="preserve">
+    <value>その他のコンテンツ</value>
+  </data>
+  <data name="Outline Color" xml:space="preserve">
+    <value>枠線の色</value>
+  </data>
+  <data name="Outside Borders" xml:space="preserve">
+    <value>外枠</value>
+  </data>
+  <data name="Oval" xml:space="preserve">
+    <value>楕円</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>ページ</value>
+  </data>
+  <data name="Page Break" xml:space="preserve">
+    <value>改ページ</value>
+  </data>
+  <data name="Page break before" xml:space="preserve">
+    <value>段落前で改ページする</value>
+  </data>
+  <data name="Page List" xml:space="preserve">
+    <value>ページ一覧</value>
+  </data>
+  <data name="Page Number" xml:space="preserve">
+    <value>ページ番号</value>
+  </data>
+  <data name="Page Setup" xml:space="preserve">
+    <value>ページ設定</value>
+  </data>
+  <data name="Page title" xml:space="preserve">
+    <value>ページ タイトル</value>
+  </data>
+  <data name="Page x of y" xml:space="preserve">
+    <value>ページ x / y</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>{0} / {1} ページ</value>
+  </data>
+  <data name="Pages" xml:space="preserve">
+    <value>ページ</value>
+  </data>
+  <data name="Pages / sheets" xml:space="preserve">
+    <value>ページ / シート</value>
+  </data>
+  <data name="Paper" xml:space="preserve">
+    <value>用紙</value>
+  </data>
+  <data name="Paper size" xml:space="preserve">
+    <value>用紙サイズ</value>
+  </data>
+  <data name="Paragraph" xml:space="preserve">
+    <value>段落</value>
+  </data>
+  <data name="paragraph formatting" xml:space="preserve">
+    <value>段落書式</value>
+  </data>
+  <data name="Paragraph {0}" xml:space="preserve">
+    <value>段落 {0}</value>
+  </data>
+  <data name="Paragraph..." xml:space="preserve">
+    <value>段落...</value>
+  </data>
+  <data name="Parallelogram" xml:space="preserve">
+    <value>平行四辺形</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>貼り付け</value>
+  </data>
+  <data name="Paste Values" xml:space="preserve">
+    <value>値の貼り付け</value>
+  </data>
+  <data name="Pause timer" xml:space="preserve">
+    <value>タイマーを一時停止</value>
+  </data>
+  <data name="Pens" xml:space="preserve">
+    <value>ペン</value>
+  </data>
+  <data name="Pentagon Arrow" xml:space="preserve">
+    <value>矢印: 五方向</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>パーセンテージ</value>
+  </data>
+  <data name="Percent Style" xml:space="preserve">
+    <value>パーセント スタイル</value>
+  </data>
+  <data name="Percentage" xml:space="preserve">
+    <value>パーセンテージ</value>
+  </data>
+  <data name="Picture" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="Picture Tools" xml:space="preserve">
+    <value>図ツール</value>
+  </data>
+  <data name="Pictures" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="_pictures" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="Pie" xml:space="preserve">
+    <value>円</value>
+  </data>
+  <data name="Place in this document" xml:space="preserve">
+    <value>このドキュメント内</value>
+  </data>
+  <data name="Plain Text" xml:space="preserve">
+    <value>書式なし</value>
+  </data>
+  <data name="Portrait" xml:space="preserve">
+    <value>縦</value>
+  </data>
+  <data name="PowerPoint Presentation" xml:space="preserve">
+    <value>PowerPoint プレゼンテーション</value>
+  </data>
+  <data name="Presentation" xml:space="preserve">
+    <value>プレゼンテーション</value>
+  </data>
+  <data name="Presenter View" xml:space="preserve">
+    <value>発表者ツール</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>プレビュー</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>前へ</value>
+  </data>
+  <data name="Previous row" xml:space="preserve">
+    <value>前の行</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>印刷</value>
+  </data>
+  <data name="Print Layout" xml:space="preserve">
+    <value>印刷レイアウト</value>
+  </data>
+  <data name="Print Page" xml:space="preserve">
+    <value>ページの印刷</value>
+  </data>
+  <data name="Promote Subpage" xml:space="preserve">
+    <value>サブページを昇格</value>
+  </data>
+  <data name="Properties..." xml:space="preserve">
+    <value>プロパティ...</value>
+  </data>
+  <data name="Purple" xml:space="preserve">
+    <value>紫</value>
+  </data>
+  <data name="Quick Access Toolbar" xml:space="preserve">
+    <value>クイック アクセス ツール バー</value>
+  </data>
+  <data name="Random Bars" xml:space="preserve">
+    <value>ランダム ストライプ</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>順位</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>評価</value>
+  </data>
+  <data name="Reapply" xml:space="preserve">
+    <value>再適用</value>
+  </data>
+  <data name="Rectangle" xml:space="preserve">
+    <value>正方形/長方形</value>
+  </data>
+  <data name="Rectangles" xml:space="preserve">
+    <value>四角形</value>
+  </data>
+  <data name="Rectangular Callout" xml:space="preserve">
+    <value>吹き出し: 四角形</value>
+  </data>
+  <data name="Red" xml:space="preserve">
+    <value>赤</value>
+  </data>
+  <data name="Red - Yellow - Green" xml:space="preserve">
+    <value>赤 - 黄 - 緑</value>
+  </data>
+  <data name="Red Pen" xml:space="preserve">
+    <value>赤のペン</value>
+  </data>
+  <data name="Red Text" xml:space="preserve">
+    <value>赤の文字</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>やり直し</value>
+  </data>
+  <data name="Reference is not valid." xml:space="preserve">
+    <value>参照が正しくありません。</value>
+  </data>
+  <data name="Reference:" xml:space="preserve">
+    <value>参照先:</value>
+  </data>
+  <data name="Refers to:" xml:space="preserve">
+    <value>参照範囲:</value>
+  </data>
+  <data name="Regular expression" xml:space="preserve">
+    <value>正規表現</value>
+  </data>
+  <data name="Regular Pentagon" xml:space="preserve">
+    <value>正五角形</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Remove All Sections" xml:space="preserve">
+    <value>すべてのセクションを削除</value>
+  </data>
+  <data name="Remove Footer" xml:space="preserve">
+    <value>フッターの削除</value>
+  </data>
+  <data name="Remove from Quick Access Toolbar" xml:space="preserve">
+    <value>クイック アクセス ツール バーから削除</value>
+  </data>
+  <data name="Remove Header" xml:space="preserve">
+    <value>ヘッダーの削除</value>
+  </data>
+  <data name="Remove Hyperlink" xml:space="preserve">
+    <value>ハイパーリンクの削除</value>
+  </data>
+  <data name="Remove Link" xml:space="preserve">
+    <value>リンクの削除</value>
+  </data>
+  <data name="Remove Section" xml:space="preserve">
+    <value>セクションの削除</value>
+  </data>
+  <data name="Remove Section &amp; Slides" xml:space="preserve">
+    <value>セクションとスライドの削除</value>
+  </data>
+  <data name="Remove series" xml:space="preserve">
+    <value>系列の削除</value>
+  </data>
+  <data name="Remove Space After Paragraph" xml:space="preserve">
+    <value>段落後の間隔を削除</value>
+  </data>
+  <data name="Remove Space Before Paragraph" xml:space="preserve">
+    <value>段落前の間隔を削除</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>名前の変更</value>
+  </data>
+  <data name="Rename Section" xml:space="preserve">
+    <value>セクション名の変更</value>
+  </data>
+  <data name="Rename Sheet" xml:space="preserve">
+    <value>シート名の変更</value>
+  </data>
+  <data name="Replace" xml:space="preserve">
+    <value>置換</value>
+  </data>
+  <data name="Replace All" xml:space="preserve">
+    <value>すべて置換</value>
+  </data>
+  <data name="_Replace all" xml:space="preserve">
+    <value>すべて置換</value>
+  </data>
+  <data name="Replace with:" xml:space="preserve">
+    <value>置換後の文字列:</value>
+  </data>
+  <data name="Replace..." xml:space="preserve">
+    <value>置換...</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>リセット</value>
+  </data>
+  <data name="Reset Size" xml:space="preserve">
+    <value>サイズのリセット</value>
+  </data>
+  <data name="Restart timer" xml:space="preserve">
+    <value>タイマーを再開始</value>
+  </data>
+  <data name="Resume timer" xml:space="preserve">
+    <value>タイマーを再開</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="Reverse Icon Order" xml:space="preserve">
+    <value>アイコンの順序を逆にする</value>
+  </data>
+  <data name="Ribbon" xml:space="preserve">
+    <value>リボン</value>
+  </data>
+  <data name="Ribbon display options" xml:space="preserve">
+    <value>リボンの表示オプション</value>
+  </data>
+  <data name="Rich Text Format" xml:space="preserve">
+    <value>リッチ テキスト形式</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Right Arrow" xml:space="preserve">
+    <value>右矢印</value>
+  </data>
+  <data name="Right Border" xml:space="preserve">
+    <value>右罫線</value>
+  </data>
+  <data name="Right Indent" xml:space="preserve">
+    <value>右インデント</value>
+  </data>
+  <data name="Right Triangle" xml:space="preserve">
+    <value>直角三角形</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>回転</value>
+  </data>
+  <data name="Rotate Left 90°" xml:space="preserve">
+    <value>左へ 90 度回転</value>
+  </data>
+  <data name="Rotate Right 90°" xml:space="preserve">
+    <value>右へ 90 度回転</value>
+  </data>
+  <data name="Round Dot" xml:space="preserve">
+    <value>丸点線</value>
+  </data>
+  <data name="Round Same Side Corner Rectangle" xml:space="preserve">
+    <value>四角形: 上の 2 つの角を丸める</value>
+  </data>
+  <data name="Rounded Rectangle" xml:space="preserve">
+    <value>四角形: 角を丸くする</value>
+  </data>
+  <data name="Rounded Rectangular Callout" xml:space="preserve">
+    <value>吹き出し: 角を丸めた四角形</value>
+  </data>
+  <data name="Row" xml:space="preserve">
+    <value>行</value>
+  </data>
+  <data name="Row Height" xml:space="preserve">
+    <value>行の高さ</value>
+  </data>
+  <data name="_Row height" xml:space="preserve">
+    <value>行の高さ</value>
+  </data>
+  <data name="Row Height..." xml:space="preserve">
+    <value>行の高さ...</value>
+  </data>
+  <data name="Row height:" xml:space="preserve">
+    <value>行の高さ:</value>
+  </data>
+  <data name="Rows" xml:space="preserve">
+    <value>行</value>
+  </data>
+  <data name="Rows &amp; Columns" xml:space="preserve">
+    <value>行と列</value>
+  </data>
+  <data name="Rule" xml:space="preserve">
+    <value>ルール</value>
+  </data>
+  <data name="Ruler" xml:space="preserve">
+    <value>ルーラー</value>
+  </data>
+  <data name="Sample" xml:space="preserve">
+    <value>サンプル</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Save as" xml:space="preserve">
+    <value>名前を付けて保存</value>
+  </data>
+  <data name="Save as {0}" xml:space="preserve">
+    <value>{0} として保存</value>
+  </data>
+  <data name="Save it as a Word document to keep them?" xml:space="preserve">
+    <value>保持するには Word 文書として保存しますか?</value>
+  </data>
+  <data name="Scatter" xml:space="preserve">
+    <value>散布図</value>
+  </data>
+  <data name="Scientific" xml:space="preserve">
+    <value>指数</value>
+  </data>
+  <data name="ScreenTip:" xml:space="preserve">
+    <value>ヒント:</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="Search commands" xml:space="preserve">
+    <value>コマンドの検索</value>
+  </data>
+  <data name="Search for a function:" xml:space="preserve">
+    <value>関数の検索:</value>
+  </data>
+  <data name="Search Notebook" xml:space="preserve">
+    <value>ノートブックを検索</value>
+  </data>
+  <data name="Section" xml:space="preserve">
+    <value>セクション</value>
+  </data>
+  <data name="Section 1" xml:space="preserve">
+    <value>セクション 1</value>
+  </data>
+  <data name="Section name" xml:space="preserve">
+    <value>セクション名</value>
+  </data>
+  <data name="Section Tabs" xml:space="preserve">
+    <value>セクション タブ</value>
+  </data>
+  <data name="Sections" xml:space="preserve">
+    <value>セクション</value>
+  </data>
+  <data name="_sections" xml:space="preserve">
+    <value>セクション</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="Select a function:" xml:space="preserve">
+    <value>関数名:</value>
+  </data>
+  <data name="Select a Rule Type" xml:space="preserve">
+    <value>ルールの種類を選択してください</value>
+  </data>
+  <data name="Select a shape and choose an effect to add an animation." xml:space="preserve">
+    <value>図形を選択して効果を選ぶと、アニメーションが追加されます。</value>
+  </data>
+  <data name="Select All" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="_Select all" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>選択範囲</value>
+  </data>
+  <data name="Send Backward" xml:space="preserve">
+    <value>背面へ移動</value>
+  </data>
+  <data name="Send to Back" xml:space="preserve">
+    <value>最背面へ移動</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>系列</value>
+  </data>
+  <data name="Set Up" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Shading" xml:space="preserve">
+    <value>網かけ</value>
+  </data>
+  <data name="Shape Fill" xml:space="preserve">
+    <value>図形の塗りつぶし</value>
+  </data>
+  <data name="Shape Outline" xml:space="preserve">
+    <value>図形の枠線</value>
+  </data>
+  <data name="Shapes" xml:space="preserve">
+    <value>図形</value>
+  </data>
+  <data name="Sheet" xml:space="preserve">
+    <value>シート</value>
+  </data>
+  <data name="Sheet name" xml:space="preserve">
+    <value>シート名</value>
+  </data>
+  <data name="Sheet name:" xml:space="preserve">
+    <value>シート名:</value>
+  </data>
+  <data name="Sheet:" xml:space="preserve">
+    <value>シート:</value>
+  </data>
+  <data name="Sheets" xml:space="preserve">
+    <value>シート</value>
+  </data>
+  <data name="Short Date" xml:space="preserve">
+    <value>短い日付形式</value>
+  </data>
+  <data name="Shortcuts" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="Show Icon Only" xml:space="preserve">
+    <value>アイコンのみ表示</value>
+  </data>
+  <data name="Show rules for this worksheet" xml:space="preserve">
+    <value>このワークシートのルールを表示</value>
+  </data>
+  <data name="Show Slide" xml:space="preserve">
+    <value>スライドを表示</value>
+  </data>
+  <data name="_Show slide" xml:space="preserve">
+    <value>スライドを表示</value>
+  </data>
+  <data name="Shrink font" xml:space="preserve">
+    <value>フォントを縮小</value>
+  </data>
+  <data name="Simplified ribbon" xml:space="preserve">
+    <value>シンプル リボン</value>
+  </data>
+  <data name="Single" xml:space="preserve">
+    <value>1 行</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="Slate" xml:space="preserve">
+    <value>スレート</value>
+  </data>
+  <data name="Slide" xml:space="preserve">
+    <value>スライド</value>
+  </data>
+  <data name="Slide editor" xml:space="preserve">
+    <value>スライド エディター</value>
+  </data>
+  <data name="Slide number" xml:space="preserve">
+    <value>スライド番号</value>
+  </data>
+  <data name="Slide Panel" xml:space="preserve">
+    <value>スライド ウィンドウ</value>
+  </data>
+  <data name="Slide Show" xml:space="preserve">
+    <value>スライド ショー</value>
+  </data>
+  <data name="Slide Size" xml:space="preserve">
+    <value>スライドのサイズ</value>
+  </data>
+  <data name="_Slide size" xml:space="preserve">
+    <value>スライドのサイズ</value>
+  </data>
+  <data name="Slide {0} of {1}" xml:space="preserve">
+    <value>スライド {0}/{1}</value>
+  </data>
+  <data name="Slides" xml:space="preserve">
+    <value>スライド</value>
+  </data>
+  <data name="Small caps" xml:space="preserve">
+    <value>小型英大文字</value>
+  </data>
+  <data name="Smaller notes" xml:space="preserve">
+    <value>ノートを小さく</value>
+  </data>
+  <data name="Snip Single Corner Rectangle" xml:space="preserve">
+    <value>四角形: 1 つの角を切り取る</value>
+  </data>
+  <data name="Solid" xml:space="preserve">
+    <value>実線</value>
+  </data>
+  <data name="Sort" xml:space="preserve">
+    <value>並べ替え</value>
+  </data>
+  <data name="Sort &amp; Filter" xml:space="preserve">
+    <value>並べ替えとフィルター</value>
+  </data>
+  <data name="Sort A to Z" xml:space="preserve">
+    <value>昇順</value>
+  </data>
+  <data name="Sort by" xml:space="preserve">
+    <value>最優先されるキー</value>
+  </data>
+  <data name="Sort Largest to Smallest" xml:space="preserve">
+    <value>降順</value>
+  </data>
+  <data name="Sort Smallest to Largest" xml:space="preserve">
+    <value>昇順</value>
+  </data>
+  <data name="Sort Z to A" xml:space="preserve">
+    <value>降順</value>
+  </data>
+  <data name="Sort..." xml:space="preserve">
+    <value>並べ替え...</value>
+  </data>
+  <data name="Space after" xml:space="preserve">
+    <value>段落後</value>
+  </data>
+  <data name="Space before" xml:space="preserve">
+    <value>段落前</value>
+  </data>
+  <data name="Spacing" xml:space="preserve">
+    <value>間隔</value>
+  </data>
+  <data name="Spacing After" xml:space="preserve">
+    <value>段落後の間隔</value>
+  </data>
+  <data name="Spacing Before" xml:space="preserve">
+    <value>段落前の間隔</value>
+  </data>
+  <data name="Special" xml:space="preserve">
+    <value>最初の行</value>
+  </data>
+  <data name="Specific text: {0} {1}" xml:space="preserve">
+    <value>特定の文字列: {0} {1}</value>
+  </data>
+  <data name="Split Cell" xml:space="preserve">
+    <value>セルの分割</value>
+  </data>
+  <data name="Spreadsheet" xml:space="preserve">
+    <value>スプレッドシート</value>
+  </data>
+  <data name="Square Dot" xml:space="preserve">
+    <value>角点線</value>
+  </data>
+  <data name="Stacked" xml:space="preserve">
+    <value>積み上げ</value>
+  </data>
+  <data name="Standard (4:3)" xml:space="preserve">
+    <value>標準 (4:3)</value>
+  </data>
+  <data name="Star: 5 Points" xml:space="preserve">
+    <value>星: 5 pt</value>
+  </data>
+  <data name="Star: 6 Points" xml:space="preserve">
+    <value>星: 6 pt</value>
+  </data>
+  <data name="Stars" xml:space="preserve">
+    <value>星</value>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>開始</value>
+  </data>
+  <data name="Start Slide Show" xml:space="preserve">
+    <value>スライド ショーの開始</value>
+  </data>
+  <data name="Statistical" xml:space="preserve">
+    <value>統計</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Stop If True" xml:space="preserve">
+    <value>条件を満たす場合は停止</value>
+  </data>
+  <data name="Straight Connector" xml:space="preserve">
+    <value>直線コネクタ</value>
+  </data>
+  <data name="Strikethrough" xml:space="preserve">
+    <value>取り消し線</value>
+  </data>
+  <data name="Style" xml:space="preserve">
+    <value>スタイル</value>
+  </data>
+  <data name="Style Options" xml:space="preserve">
+    <value>スタイルのオプション</value>
+  </data>
+  <data name="Styles" xml:space="preserve">
+    <value>スタイル</value>
+  </data>
+  <data name="_styles" xml:space="preserve">
+    <value>スタイル</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>件名</value>
+  </data>
+  <data name="Subscript" xml:space="preserve">
+    <value>下付き</value>
+  </data>
+  <data name="Sum" xml:space="preserve">
+    <value>合計</value>
+  </data>
+  <data name="Sunset" xml:space="preserve">
+    <value>サンセット</value>
+  </data>
+  <data name="Superscript" xml:space="preserve">
+    <value>上付き</value>
+  </data>
+  <data name="Symbol" xml:space="preserve">
+    <value>記号</value>
+  </data>
+  <data name="Symbols" xml:space="preserve">
+    <value>記号</value>
+  </data>
+  <data name="Tab Color" xml:space="preserve">
+    <value>シート見出しの色</value>
+  </data>
+  <data name="Tab Stop" xml:space="preserve">
+    <value>タブ位置</value>
+  </data>
+  <data name="Tab stops" xml:space="preserve">
+    <value>タブ位置</value>
+  </data>
+  <data name="Tabbed" xml:space="preserve">
+    <value>タブ付き</value>
+  </data>
+  <data name="Table" xml:space="preserve">
+    <value>表</value>
+  </data>
+  <data name="Table Design" xml:space="preserve">
+    <value>テーブル デザイン</value>
+  </data>
+  <data name="Table of Contents" xml:space="preserve">
+    <value>目次</value>
+  </data>
+  <data name="Table Properties" xml:space="preserve">
+    <value>表のプロパティ</value>
+  </data>
+  <data name="_Table properties" xml:space="preserve">
+    <value>表のプロパティ</value>
+  </data>
+  <data name="Table Properties..." xml:space="preserve">
+    <value>表のプロパティ...</value>
+  </data>
+  <data name="Table Style" xml:space="preserve">
+    <value>表のスタイル</value>
+  </data>
+  <data name="Table Style Options" xml:space="preserve">
+    <value>表スタイルのオプション</value>
+  </data>
+  <data name="Table Styles" xml:space="preserve">
+    <value>表のスタイル</value>
+  </data>
+  <data name="Table Tools" xml:space="preserve">
+    <value>表ツール</value>
+  </data>
+  <data name="Tables" xml:space="preserve">
+    <value>表</value>
+  </data>
+  <data name="_tables" xml:space="preserve">
+    <value>表</value>
+  </data>
+  <data name="Teal" xml:space="preserve">
+    <value>青緑</value>
+  </data>
+  <data name="Templates" xml:space="preserve">
+    <value>テンプレート</value>
+  </data>
+  <data name="Text" xml:space="preserve">
+    <value>文字列</value>
+  </data>
+  <data name="Text (Tab delimited)" xml:space="preserve">
+    <value>テキスト (タブ区切り)</value>
+  </data>
+  <data name="Text Box" xml:space="preserve">
+    <value>テキスト ボックス</value>
+  </data>
+  <data name="Text Filters" xml:space="preserve">
+    <value>テキスト フィルター</value>
+  </data>
+  <data name="Text Highlight Color" xml:space="preserve">
+    <value>蛍光ペンの色</value>
+  </data>
+  <data name="Text length" xml:space="preserve">
+    <value>文字列 (長さ指定)</value>
+  </data>
+  <data name="Text that Contains..." xml:space="preserve">
+    <value>文字列...</value>
+  </data>
+  <data name="Text to display:" xml:space="preserve">
+    <value>表示文字列:</value>
+  </data>
+  <data name="The browser blocked the audience window. The slide show runs in this window." xml:space="preserve">
+    <value>ブラウザーが聴衆用ウィンドウをブロックしました。スライド ショーはこのウィンドウで実行されます。</value>
+  </data>
+  <data name="The browser does not allow reading the clipboard here. Use Ctrl+V to paste." xml:space="preserve">
+    <value>ブラウザーはここでのクリップボードの読み取りを許可していません。Ctrl+V キーで貼り付けてください。</value>
+  </data>
+  <data name="The clipboard content cannot be pasted." xml:space="preserve">
+    <value>クリップボードの内容を貼り付けることができません。</value>
+  </data>
+  <data name="The clipboard content is too large to paste." xml:space="preserve">
+    <value>クリップボードの内容が大きすぎて貼り付けられません。</value>
+  </data>
+  <data name="The file could not be loaded and cannot be saved." xml:space="preserve">
+    <value>ファイルを読み込めなかったため、保存できません。</value>
+  </data>
+  <data name="The file is empty." xml:space="preserve">
+    <value>ファイルが空です。</value>
+  </data>
+  <data name="The file is not a supported document." xml:space="preserve">
+    <value>このファイルはサポートされている文書ではありません。</value>
+  </data>
+  <data name="The formula contains an error." xml:space="preserve">
+    <value>数式にエラーがあります。</value>
+  </data>
+  <data name="The margins leave no room for text." xml:space="preserve">
+    <value>余白が大きすぎて文字を配置できません。</value>
+  </data>
+  <data name="The name '{0}' already exists." xml:space="preserve">
+    <value>名前 '{0}' は既に存在します。</value>
+  </data>
+  <data name="The page file is missing." xml:space="preserve">
+    <value>ページ ファイルが見つかりません。</value>
+  </data>
+  <data name="The picture format is not supported." xml:space="preserve">
+    <value>この画像形式はサポートされていません。</value>
+  </data>
+  <data name="The search took too long; results are incomplete." xml:space="preserve">
+    <value>検索に時間がかかりすぎたため、結果は不完全です。</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>テーマ</value>
+  </data>
+  <data name="Theme Colors" xml:space="preserve">
+    <value>テーマの色</value>
+  </data>
+  <data name="Themes" xml:space="preserve">
+    <value>テーマ</value>
+  </data>
+  <data name="Then by" xml:space="preserve">
+    <value>次に優先されるキー</value>
+  </data>
+  <data name="There is no document to export." xml:space="preserve">
+    <value>エクスポートする文書がありません。</value>
+  </data>
+  <data name="Thick" xml:space="preserve">
+    <value>太線</value>
+  </data>
+  <data name="Thick Outside Borders" xml:space="preserve">
+    <value>太い外枠</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>太さ</value>
+  </data>
+  <data name="This document contains tracked changes. They are shown accepted; paragraphs you edit are saved without their marks." xml:space="preserve">
+    <value>この文書には変更履歴が含まれています。変更は承諾済みとして表示され、編集した段落は変更履歴なしで保存されます。</value>
+  </data>
+  <data name="This document format is not supported by the viewer." xml:space="preserve">
+    <value>この文書形式はビューアーでサポートされていません。</value>
+  </data>
+  <data name="This footer contains formatting or objects that will be replaced by plain text. Continue?" xml:space="preserve">
+    <value>このフッターには書式またはオブジェクトが含まれており、プレーン テキストに置き換えられます。続行しますか?</value>
+  </data>
+  <data name="This header contains formatting or objects that will be replaced by plain text. Continue?" xml:space="preserve">
+    <value>このヘッダーには書式またはオブジェクトが含まれており、プレーン テキストに置き換えられます。続行しますか?</value>
+  </data>
+  <data name="This month" xml:space="preserve">
+    <value>今月</value>
+  </data>
+  <data name="This notebook does not contain any cells." xml:space="preserve">
+    <value>このノートブックにはセルがありません。</value>
+  </data>
+  <data name="This Page" xml:space="preserve">
+    <value>このページ</value>
+  </data>
+  <data name="This page could not be read. It is shown read-only and saved unchanged: {0}" xml:space="preserve">
+    <value>このページを読み取れませんでした。読み取り専用で表示され、変更されずに保存されます: {0}</value>
+  </data>
+  <data name="This presentation has no notes master, so notes cannot be added to this slide." xml:space="preserve">
+    <value>このプレゼンテーションにはノート マスターがないため、このスライドにノートを追加できません。</value>
+  </data>
+  <data name="This value doesn't match the data validation restrictions defined for this cell." xml:space="preserve">
+    <value>この値は、このセルに定義されているデータの入力規則の制限を満たしていません。</value>
+  </data>
+  <data name="This week" xml:space="preserve">
+    <value>今週</value>
+  </data>
+  <data name="This workbook contains content such as conditional formatting, tables, charts or pivot tables whose references are not updated when rows, columns or sheet names change. Check them before you save." xml:space="preserve">
+    <value>このブックには、条件付き書式、テーブル、グラフ、ピボットテーブルなど、行、列、シート名が変更されても参照が更新されないコンテンツが含まれています。保存する前に確認してください。</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>時刻</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>タイミング</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>タイトル</value>
+  </data>
+  <data name="To Do" xml:space="preserve">
+    <value>タスク</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>今日</value>
+  </data>
+  <data name="Tomorrow" xml:space="preserve">
+    <value>明日</value>
+  </data>
+  <data name="Toolbar" xml:space="preserve">
+    <value>ツール バー</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>ツール</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="Top 10 Items..." xml:space="preserve">
+    <value>上位 10 項目...</value>
+  </data>
+  <data name="Top 10%..." xml:space="preserve">
+    <value>上位 10%...</value>
+  </data>
+  <data name="Top Align" xml:space="preserve">
+    <value>上揃え</value>
+  </data>
+  <data name="Top Border" xml:space="preserve">
+    <value>上罫線</value>
+  </data>
+  <data name="Top/Bottom Rules" xml:space="preserve">
+    <value>上位/下位ルール</value>
+  </data>
+  <data name="Total Row" xml:space="preserve">
+    <value>集計行</value>
+  </data>
+  <data name="Transition to This Slide" xml:space="preserve">
+    <value>画面切り替え</value>
+  </data>
+  <data name="Transitions" xml:space="preserve">
+    <value>画面切り替え</value>
+  </data>
+  <data name="Trapezoid" xml:space="preserve">
+    <value>台形</value>
+  </data>
+  <data name="Triangle" xml:space="preserve">
+    <value>三角形</value>
+  </data>
+  <data name="Triangles" xml:space="preserve">
+    <value>三角形</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="Underline" xml:space="preserve">
+    <value>下線</value>
+  </data>
+  <data name="Underline style" xml:space="preserve">
+    <value>下線のスタイル</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="Unfreeze Panes" xml:space="preserve">
+    <value>ウィンドウ枠固定の解除</value>
+  </data>
+  <data name="Ungroup" xml:space="preserve">
+    <value>グループ解除</value>
+  </data>
+  <data name="Unhide" xml:space="preserve">
+    <value>再表示</value>
+  </data>
+  <data name="Unhide Columns" xml:space="preserve">
+    <value>列の再表示</value>
+  </data>
+  <data name="Unhide Rows" xml:space="preserve">
+    <value>行の再表示</value>
+  </data>
+  <data name="Unhide Sheet" xml:space="preserve">
+    <value>シートの再表示</value>
+  </data>
+  <data name="Unhide..." xml:space="preserve">
+    <value>再表示...</value>
+  </data>
+  <data name="unique" xml:space="preserve">
+    <value>一意</value>
+  </data>
+  <data name="Unique Values" xml:space="preserve">
+    <value>一意の値</value>
+  </data>
+  <data name="Unlock" xml:space="preserve">
+    <value>ロック解除</value>
+  </data>
+  <data name="Unmerge Cells" xml:space="preserve">
+    <value>セル結合の解除</value>
+  </data>
+  <data name="Unsupported Format" xml:space="preserve">
+    <value>サポートされていない形式</value>
+  </data>
+  <data name="Untitled page" xml:space="preserve">
+    <value>無題のページ</value>
+  </data>
+  <data name="Untitled Section" xml:space="preserve">
+    <value>タイトルなしのセクション</value>
+  </data>
+  <data name="Up Arrow" xml:space="preserve">
+    <value>上矢印</value>
+  </data>
+  <data name="Update automatically" xml:space="preserve">
+    <value>自動的に更新</value>
+  </data>
+  <data name="Update {0} to Match Selection" xml:space="preserve">
+    <value>選択箇所と一致するように {0} を更新する</value>
+  </data>
+  <data name="Use 1000 Separator (,)" xml:space="preserve">
+    <value>桁区切り (,) を使用する</value>
+  </data>
+  <data name="Use a formula to determine which cells to format" xml:space="preserve">
+    <value>数式を使用して、書式設定するセルを決定</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="Values" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="Variants" xml:space="preserve">
+    <value>バリエーション</value>
+  </data>
+  <data name="Vertical" xml:space="preserve">
+    <value>縦方向</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="Visible" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>注意</value>
+  </data>
+  <data name="Wave" xml:space="preserve">
+    <value>波線</value>
+  </data>
+  <data name="Web Layout" xml:space="preserve">
+    <value>Web レイアウト</value>
+  </data>
+  <data name="Web Page" xml:space="preserve">
+    <value>Web ページ</value>
+  </data>
+  <data name="Web page or e-mail address" xml:space="preserve">
+    <value>Web ページまたは電子メール アドレス</value>
+  </data>
+  <data name="Weight" xml:space="preserve">
+    <value>太さ</value>
+  </data>
+  <data name="Where is the data for your table?" xml:space="preserve">
+    <value>テーブルに変換するデータ範囲を指定してください</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>白</value>
+  </data>
+  <data name="White - Red" xml:space="preserve">
+    <value>白 - 赤</value>
+  </data>
+  <data name="Whole number" xml:space="preserve">
+    <value>整数</value>
+  </data>
+  <data name="Whole word" xml:space="preserve">
+    <value>単語単位</value>
+  </data>
+  <data name="Wide" xml:space="preserve">
+    <value>広い</value>
+  </data>
+  <data name="Widescreen (16:9)" xml:space="preserve">
+    <value>ワイド画面 (16:9)</value>
+  </data>
+  <data name="Widow/Orphan control" xml:space="preserve">
+    <value>改ページ時 1 行残して段落を区切らない</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>幅</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>ウィンドウ</value>
+  </data>
+  <data name="With Previous" xml:space="preserve">
+    <value>直前の動作と同時</value>
+  </data>
+  <data name="Within:" xml:space="preserve">
+    <value>検索場所:</value>
+  </data>
+  <data name="Word 97-2003 Document" xml:space="preserve">
+    <value>Word 97-2003 文書</value>
+  </data>
+  <data name="Word Document" xml:space="preserve">
+    <value>Word 文書</value>
+  </data>
+  <data name="Word Macro-Enabled Document" xml:space="preserve">
+    <value>Word マクロ有効文書</value>
+  </data>
+  <data name="Word Macro-Enabled Template" xml:space="preserve">
+    <value>Word マクロ有効テンプレート</value>
+  </data>
+  <data name="Word Template" xml:space="preserve">
+    <value>Word テンプレート</value>
+  </data>
+  <data name="Words" xml:space="preserve">
+    <value>単語</value>
+  </data>
+  <data name="Words only" xml:space="preserve">
+    <value>単語のみ</value>
+  </data>
+  <data name="Workbook" xml:space="preserve">
+    <value>ブック</value>
+  </data>
+  <data name="Wrap Text" xml:space="preserve">
+    <value>折り返して全体を表示する</value>
+  </data>
+  <data name="_Wrap text" xml:space="preserve">
+    <value>折り返して全体を表示する</value>
+  </data>
+  <data name="Yellow" xml:space="preserve">
+    <value>黄</value>
+  </data>
+  <data name="Yellow Fill with Dark Yellow Text" xml:space="preserve">
+    <value>濃い黄色の文字、黄色の背景</value>
+  </data>
+  <data name="Yellow Highlighter" xml:space="preserve">
+    <value>黄色の蛍光ペン</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>はい</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>昨日</value>
+  </data>
+  <data name="Z to A" xml:space="preserve">
+    <value>降順</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>ズーム</value>
+  </data>
+  <data name="Zoom In" xml:space="preserve">
+    <value>拡大</value>
+  </data>
+  <data name="Zoom Out" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="Zoom to Selection" xml:space="preserve">
+    <value>選択範囲に合わせて拡大/縮小</value>
+  </data>
+  <data name="{0} cannot keep everything in this document: {1}." xml:space="preserve">
+    <value>{0} では、この文書のすべてを保持できません: {1}。</value>
+  </data>
+  <data name="{0} of {1}" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="{0} replacement made" xml:space="preserve">
+    <value>{0} 件置換しました</value>
+  </data>
+  <data name="{0} replacements made" xml:space="preserve">
+    <value>{0} 件置換しました</value>
+  </data>
+  <data name="{0} word" xml:space="preserve">
+    <value>{0} 語</value>
+  </data>
+  <data name="{0} words" xml:space="preserve">
+    <value>{0} 語</value>
+  </data>
+  <data name="{0} {1}{2}" xml:space="preserve">
+    <value>{0} {1}{2}</value>
+  </data>
+</root>

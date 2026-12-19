@@ -1,6 +1,6 @@
 using System.Collections.Concurrent;
 using System.Globalization;
-using System.Text.Json;
+using System.Resources;
 using Microsoft.Extensions.Localization;
 
 namespace Kontor.Services;
@@ -10,9 +10,15 @@ namespace Kontor.Services;
 /// The library has no translations of its own: every component sends its English text through
 /// TryLocalize to the IStringLocalizer&lt;T&gt; from DI. Registered as the open generic
 /// IStringLocalizer&lt;&gt; in Program.cs, this answers those lookups from
-/// Resources/EditorTexts/EditorTexts.&lt;language&gt;.json (English text → translation).
+/// Resources/EditorTexts.&lt;language&gt;.resx, whose keys are the English texts.
 /// A text without a translation stays English.
 /// </summary>
+/// <remarks>
+/// The default localizer would look for a RESX named after T inside the library's own assembly,
+/// where Kontor cannot add one; hence one shared table for all editor components.
+/// The keys come from the library's source (TryLocalize("…") calls): when MudBlazor.Extensions is
+/// updated, new texts show up in the debug log as "No … translation for editor text".
+/// </remarks>
 public sealed class EditorStringLocalizer<T>(ILogger<EditorStringLocalizer<T>> logger) : IStringLocalizer<T>
 {
     public LocalizedString this[string name] => Lookup(name, null);
@@ -20,12 +26,13 @@ public sealed class EditorStringLocalizer<T>(ILogger<EditorStringLocalizer<T>> l
     public LocalizedString this[string name, params object[] arguments] => Lookup(name, arguments);
 
     public IEnumerable<LocalizedString> GetAllStrings(bool includeParentCultures) =>
-        EditorTexts.For(CultureInfo.CurrentUICulture).Select(e => new LocalizedString(e.Key, e.Value));
+        EditorTexts.All(CultureInfo.CurrentUICulture).Select(e => new LocalizedString(e.Key, e.Value));
 
     private LocalizedString Lookup(string name, object[]? arguments)
     {
         var culture = CultureInfo.CurrentUICulture;
-        var found = EditorTexts.For(culture).TryGetValue(name, out var text);
+        var text = EditorTexts.Get(name, culture);
+        var found = text != null;
         if (!found)
         {
             text = name;
@@ -51,25 +58,30 @@ public sealed class EditorStringLocalizer<T>(ILogger<EditorStringLocalizer<T>> l
     }
 }
 
-/// <summary>The embedded translation tables of <see cref="EditorStringLocalizer{T}"/>, loaded once per language.</summary>
+/// <summary>The translation tables of <see cref="EditorStringLocalizer{T}"/> (Resources/EditorTexts*.resx).</summary>
 internal static class EditorTexts
 {
-    private static readonly IReadOnlyDictionary<string, string> Empty = new Dictionary<string, string>();
-    private static readonly ConcurrentDictionary<string, IReadOnlyDictionary<string, string>> Tables = new();
+    private static readonly ResourceManager Resources = new("Kontor.Resources.EditorTexts", typeof(EditorTexts).Assembly);
     private static readonly ConcurrentDictionary<string, byte> Missing = new();
 
-    public static IReadOnlyDictionary<string, string> For(CultureInfo culture) =>
-        Tables.GetOrAdd(culture.TwoLetterISOLanguageName, Load);
+    /// <summary>The translation of an English editor text, or null if there is none (English needs none).</summary>
+    /// <remarks>
+    /// RESX names must be unique ignoring case, but the library uses pairs such as "And"/"and" or
+    /// "Duplicate" (command) / "duplicate" (values) that translate differently. The second spelling of
+    /// such a pair is stored as "_" + text, so a lookup tries the exact text first, then that key.
+    /// </remarks>
+    public static string? Get(string name, CultureInfo culture) =>
+        culture.TwoLetterISOLanguageName == "en"
+            ? null
+            : Resources.GetString(name, culture) ?? Resources.GetString("_" + name, culture);
+
+    public static IEnumerable<KeyValuePair<string, string>> All(CultureInfo culture) =>
+        Resources.GetResourceSet(culture, createIfNotExists: true, tryParents: true)?
+            .Cast<System.Collections.DictionaryEntry>()
+            .Select(e => new KeyValuePair<string, string>(((string)e.Key).TrimStart('_'), (string)e.Value!))
+        ?? [];
 
     /// <summary>True the first time a text is missing for a language (so it is logged once).</summary>
     public static bool ReportMissing(CultureInfo culture, string name) =>
         culture.TwoLetterISOLanguageName != "en" && Missing.TryAdd($"{culture.TwoLetterISOLanguageName}\n{name}", 0);
-
-    private static IReadOnlyDictionary<string, string> Load(string language)
-    {
-        using var stream = typeof(EditorTexts).Assembly.GetManifestResourceStream($"Kontor.EditorTexts.{language}.json");
-        return stream == null
-            ? Empty
-            : JsonSerializer.Deserialize<Dictionary<string, string>>(stream) ?? Empty;
-    }
 }

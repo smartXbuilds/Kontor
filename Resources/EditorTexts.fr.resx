@@ -1,0 +1,3160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="% of the selected range" xml:space="preserve">
+    <value>% de la plage sélectionnée</value>
+  </data>
+  <data name="'{0}' is not a reference to cells of a sheet, for example {1}!B2:B5." xml:space="preserve">
+    <value>'{0}' n'est pas une référence à des cellules d'une feuille, par exemple {1}!B2:B5.</value>
+  </data>
+  <data name="(Blanks)" xml:space="preserve">
+    <value>(Vides)</value>
+  </data>
+  <data name="(Select All)" xml:space="preserve">
+    <value>(Sélectionner tout)</value>
+  </data>
+  <data name="1.5 lines" xml:space="preserve">
+    <value>1,5 ligne</value>
+  </data>
+  <data name="100%" xml:space="preserve">
+    <value>100 %</value>
+  </data>
+  <data name="3 Arrows" xml:space="preserve">
+    <value>3 flèches</value>
+  </data>
+  <data name="3 Arrows (Gray)" xml:space="preserve">
+    <value>3 flèches (grises)</value>
+  </data>
+  <data name="3 Flags" xml:space="preserve">
+    <value>3 drapeaux</value>
+  </data>
+  <data name="3 Stars" xml:space="preserve">
+    <value>3 étoiles</value>
+  </data>
+  <data name="3 Symbols" xml:space="preserve">
+    <value>3 symboles</value>
+  </data>
+  <data name="3 Traffic Lights" xml:space="preserve">
+    <value>3 feux de signalisation</value>
+  </data>
+  <data name="3 Triangles" xml:space="preserve">
+    <value>3 triangles</value>
+  </data>
+  <data name="3-Color Scale" xml:space="preserve">
+    <value>Échelle à trois couleurs</value>
+  </data>
+  <data name="4 Arrows" xml:space="preserve">
+    <value>4 flèches</value>
+  </data>
+  <data name="4 Ratings" xml:space="preserve">
+    <value>4 évaluations</value>
+  </data>
+  <data name="4 Traffic Lights" xml:space="preserve">
+    <value>4 feux de signalisation</value>
+  </data>
+  <data name="5 Arrows" xml:space="preserve">
+    <value>5 flèches</value>
+  </data>
+  <data name="5 Quarters" xml:space="preserve">
+    <value>5 quarts</value>
+  </data>
+  <data name="A date occurring" xml:space="preserve">
+    <value>Une date se produisant</value>
+  </data>
+  <data name="A Date Occurring..." xml:space="preserve">
+    <value>Une date se produisant...</value>
+  </data>
+  <data name="A to Z" xml:space="preserve">
+    <value>A à Z</value>
+  </data>
+  <data name="above" xml:space="preserve">
+    <value>au-dessus de</value>
+  </data>
+  <data name="Above Average" xml:space="preserve">
+    <value>Au-dessus de la moyenne</value>
+  </data>
+  <data name="Above Average..." xml:space="preserve">
+    <value>Au-dessus de la moyenne...</value>
+  </data>
+  <data name="Accessibility" xml:space="preserve">
+    <value>Accessibilité</value>
+  </data>
+  <data name="Accounting" xml:space="preserve">
+    <value>Comptabilité</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="Add animation" xml:space="preserve">
+    <value>Ajouter une animation</value>
+  </data>
+  <data name="Add Level" xml:space="preserve">
+    <value>Ajouter un niveau</value>
+  </data>
+  <data name="Add Page" xml:space="preserve">
+    <value>Ajouter une page</value>
+  </data>
+  <data name="Add Section" xml:space="preserve">
+    <value>Ajouter une section</value>
+  </data>
+  <data name="Add series" xml:space="preserve">
+    <value>Ajouter une série</value>
+  </data>
+  <data name="Add Space After Paragraph" xml:space="preserve">
+    <value>Ajouter un espace après le paragraphe</value>
+  </data>
+  <data name="Add Space Before Paragraph" xml:space="preserve">
+    <value>Ajouter un espace avant le paragraphe</value>
+  </data>
+  <data name="Add to Quick Access Toolbar" xml:space="preserve">
+    <value>Ajouter à la barre d'outils Accès rapide</value>
+  </data>
+  <data name="Address:" xml:space="preserve">
+    <value>Adresse :</value>
+  </data>
+  <data name="Advanced Animation" xml:space="preserve">
+    <value>Animation avancée</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>Après</value>
+  </data>
+  <data name="After Previous" xml:space="preserve">
+    <value>Après la précédente</value>
+  </data>
+  <data name="Align" xml:space="preserve">
+    <value>Aligner</value>
+  </data>
+  <data name="Align Bottom" xml:space="preserve">
+    <value>Aligner en bas</value>
+  </data>
+  <data name="Align Center" xml:space="preserve">
+    <value>Aligner au centre</value>
+  </data>
+  <data name="Align Left" xml:space="preserve">
+    <value>Aligner à gauche</value>
+  </data>
+  <data name="Align Middle" xml:space="preserve">
+    <value>Aligner au milieu</value>
+  </data>
+  <data name="Align Right" xml:space="preserve">
+    <value>Aligner à droite</value>
+  </data>
+  <data name="Align Selected Objects" xml:space="preserve">
+    <value>Aligner les objets sélectionnés</value>
+  </data>
+  <data name="Align to Slide" xml:space="preserve">
+    <value>Aligner sur la diapositive</value>
+  </data>
+  <data name="Align Top" xml:space="preserve">
+    <value>Aligner en haut</value>
+  </data>
+  <data name="Alignment" xml:space="preserve">
+    <value>Alignement</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tout</value>
+  </data>
+  <data name="All Borders" xml:space="preserve">
+    <value>Toutes les bordures</value>
+  </data>
+  <data name="All caps" xml:space="preserve">
+    <value>Majuscules</value>
+  </data>
+  <data name="All done. We made {0} replacements." xml:space="preserve">
+    <value>Terminé. {0} remplacements effectués.</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>Autoriser</value>
+  </data>
+  <data name="Alt Text" xml:space="preserve">
+    <value>Texte de remplacement</value>
+  </data>
+  <data name="Alt Text..." xml:space="preserve">
+    <value>Texte de remplacement...</value>
+  </data>
+  <data name="And" xml:space="preserve">
+    <value>Et</value>
+  </data>
+  <data name="_and" xml:space="preserve">
+    <value>et</value>
+  </data>
+  <data name="Animation" xml:space="preserve">
+    <value>Animation</value>
+  </data>
+  <data name="Animation Pane" xml:space="preserve">
+    <value>Volet Animation</value>
+  </data>
+  <data name="Animation Styles" xml:space="preserve">
+    <value>Styles d'animation</value>
+  </data>
+  <data name="Animations" xml:space="preserve">
+    <value>Animations</value>
+  </data>
+  <data name="Any value" xml:space="preserve">
+    <value>Toute valeur</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Apparence</value>
+  </data>
+  <data name="Applies to" xml:space="preserve">
+    <value>S'applique à</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Appliquer</value>
+  </data>
+  <data name="Apply To All" xml:space="preserve">
+    <value>Appliquer partout</value>
+  </data>
+  <data name="_Apply to All" xml:space="preserve">
+    <value>Appliquer partout</value>
+  </data>
+  <data name="Area" xml:space="preserve">
+    <value>Aires</value>
+  </data>
+  <data name="Arrange" xml:space="preserve">
+    <value>Organiser</value>
+  </data>
+  <data name="Arrow" xml:space="preserve">
+    <value>Flèche</value>
+  </data>
+  <data name="Arrows" xml:space="preserve">
+    <value>Flèches</value>
+  </data>
+  <data name="At" xml:space="preserve">
+    <value>De</value>
+  </data>
+  <data name="At least" xml:space="preserve">
+    <value>Au moins</value>
+  </data>
+  <data name="Author" xml:space="preserve">
+    <value>Auteur</value>
+  </data>
+  <data name="AutoFit Column Width" xml:space="preserve">
+    <value>Ajuster la largeur de colonne</value>
+  </data>
+  <data name="AutoFit Row Height" xml:space="preserve">
+    <value>Ajuster la hauteur de ligne</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Automatique</value>
+  </data>
+  <data name="AutoSum" xml:space="preserve">
+    <value>Somme automatique</value>
+  </data>
+  <data name="Average" xml:space="preserve">
+    <value>Moyenne</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Retour</value>
+  </data>
+  <data name="Background" xml:space="preserve">
+    <value>Arrière-plan</value>
+  </data>
+  <data name="Background Color" xml:space="preserve">
+    <value>Couleur d'arrière-plan</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>Insatisfaisant</value>
+  </data>
+  <data name="Banded Columns" xml:space="preserve">
+    <value>Colonnes à bandes</value>
+  </data>
+  <data name="Banded Rows" xml:space="preserve">
+    <value>Lignes à bandes</value>
+  </data>
+  <data name="Bar" xml:space="preserve">
+    <value>Barres</value>
+  </data>
+  <data name="Bar Color" xml:space="preserve">
+    <value>Couleur de barre</value>
+  </data>
+  <data name="Basic shapes" xml:space="preserve">
+    <value>Formes de base</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Avant</value>
+  </data>
+  <data name="Begins With" xml:space="preserve">
+    <value>Commence par</value>
+  </data>
+  <data name="Behavior" xml:space="preserve">
+    <value>Comportement</value>
+  </data>
+  <data name="below" xml:space="preserve">
+    <value>en dessous de</value>
+  </data>
+  <data name="Below Average" xml:space="preserve">
+    <value>En dessous de la moyenne</value>
+  </data>
+  <data name="Below Average..." xml:space="preserve">
+    <value>En dessous de la moyenne...</value>
+  </data>
+  <data name="Between" xml:space="preserve">
+    <value>Entre</value>
+  </data>
+  <data name="Between..." xml:space="preserve">
+    <value>Entre...</value>
+  </data>
+  <data name="Black" xml:space="preserve">
+    <value>Noir</value>
+  </data>
+  <data name="Black Pen" xml:space="preserve">
+    <value>Stylo noir</value>
+  </data>
+  <data name="Blocks" xml:space="preserve">
+    <value>Blocs</value>
+  </data>
+  <data name="Blue" xml:space="preserve">
+    <value>Bleu</value>
+  </data>
+  <data name="Blue - White - Red" xml:space="preserve">
+    <value>Bleu - Blanc - Rouge</value>
+  </data>
+  <data name="Blue Pen" xml:space="preserve">
+    <value>Stylo bleu</value>
+  </data>
+  <data name="Bold" xml:space="preserve">
+    <value>Gras</value>
+  </data>
+  <data name="Border" xml:space="preserve">
+    <value>Bordure</value>
+  </data>
+  <data name="Borders" xml:space="preserve">
+    <value>Bordures</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>Bas</value>
+  </data>
+  <data name="Bottom 10 Items..." xml:space="preserve">
+    <value>10 derniers éléments...</value>
+  </data>
+  <data name="Bottom 10%..." xml:space="preserve">
+    <value>10 % inférieurs...</value>
+  </data>
+  <data name="Bottom Align" xml:space="preserve">
+    <value>Aligner en bas</value>
+  </data>
+  <data name="Bottom Border" xml:space="preserve">
+    <value>Bordure inférieure</value>
+  </data>
+  <data name="Boxes" xml:space="preserve">
+    <value>Cases</value>
+  </data>
+  <data name="Bring Forward" xml:space="preserve">
+    <value>Avancer</value>
+  </data>
+  <data name="Bring to Front" xml:space="preserve">
+    <value>Mettre au premier plan</value>
+  </data>
+  <data name="Bullets" xml:space="preserve">
+    <value>Puces</value>
+  </data>
+  <data name="By" xml:space="preserve">
+    <value>De</value>
+  </data>
+  <data name="Calculate Now" xml:space="preserve">
+    <value>Calculer maintenant</value>
+  </data>
+  <data name="Calculation" xml:space="preserve">
+    <value>Calcul</value>
+  </data>
+  <data name="Callouts" xml:space="preserve">
+    <value>Bulles et légendes</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Cannot find &quot;{0}&quot;." xml:space="preserve">
+    <value>Impossible de trouver « {0} ».</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Catégories</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Catégorie</value>
+  </data>
+  <data name="Cell" xml:space="preserve">
+    <value>Cellule</value>
+  </data>
+  <data name="Cell editor" xml:space="preserve">
+    <value>Éditeur de cellule</value>
+  </data>
+  <data name="Cell reference:" xml:space="preserve">
+    <value>Référence de cellule :</value>
+  </data>
+  <data name="Cell shading" xml:space="preserve">
+    <value>Trame de fond de cellule</value>
+  </data>
+  <data name="Cell style" xml:space="preserve">
+    <value>Style de cellule</value>
+  </data>
+  <data name="Cell Styles" xml:space="preserve">
+    <value>Styles de cellules</value>
+  </data>
+  <data name="Cell Value" xml:space="preserve">
+    <value>Valeur de la cellule</value>
+  </data>
+  <data name="Cell Value {0} {1}" xml:space="preserve">
+    <value>Valeur de la cellule {0} {1}</value>
+  </data>
+  <data name="Cells" xml:space="preserve">
+    <value>Cellules</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>Centrer</value>
+  </data>
+  <data name="Centered" xml:space="preserve">
+    <value>Centré</value>
+  </data>
+  <data name="Change animation" xml:space="preserve">
+    <value>Modifier l'animation</value>
+  </data>
+  <data name="Change Shape" xml:space="preserve">
+    <value>Modifier la forme</value>
+  </data>
+  <data name="_Change shape" xml:space="preserve">
+    <value>Modifier la forme</value>
+  </data>
+  <data name="character formatting" xml:space="preserve">
+    <value>mise en forme des caractères</value>
+  </data>
+  <data name="Chart" xml:space="preserve">
+    <value>Graphique</value>
+  </data>
+  <data name="Chart not supported" xml:space="preserve">
+    <value>Graphique non pris en charge</value>
+  </data>
+  <data name="Chart title:" xml:space="preserve">
+    <value>Titre du graphique :</value>
+  </data>
+  <data name="Chart type:" xml:space="preserve">
+    <value>Type de graphique :</value>
+  </data>
+  <data name="Charts" xml:space="preserve">
+    <value>Graphiques</value>
+  </data>
+  <data name="Chevron" xml:space="preserve">
+    <value>Chevron</value>
+  </data>
+  <data name="Choose a value" xml:space="preserve">
+    <value>Choisissez une valeur</value>
+  </data>
+  <data name="Classic ribbon" xml:space="preserve">
+    <value>Ruban classique</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>Effacer</value>
+  </data>
+  <data name="Clear All" xml:space="preserve">
+    <value>Effacer tout</value>
+  </data>
+  <data name="Clear All Formatting" xml:space="preserve">
+    <value>Effacer toute la mise en forme</value>
+  </data>
+  <data name="Clear cells" xml:space="preserve">
+    <value>Effacer les cellules</value>
+  </data>
+  <data name="Clear Contents" xml:space="preserve">
+    <value>Effacer le contenu</value>
+  </data>
+  <data name="_Clear contents" xml:space="preserve">
+    <value>Effacer le contenu</value>
+  </data>
+  <data name="Clear filter" xml:space="preserve">
+    <value>Effacer le filtre</value>
+  </data>
+  <data name="Clear Filter From &quot;{0}&quot;" xml:space="preserve">
+    <value>Effacer le filtre de « {0} »</value>
+  </data>
+  <data name="Clear Formats" xml:space="preserve">
+    <value>Effacer les formats</value>
+  </data>
+  <data name="Clear Formatting" xml:space="preserve">
+    <value>Effacer la mise en forme</value>
+  </data>
+  <data name="_Clear formatting" xml:space="preserve">
+    <value>Effacer la mise en forme</value>
+  </data>
+  <data name="Clear Rules" xml:space="preserve">
+    <value>Effacer les règles</value>
+  </data>
+  <data name="_Clear rules" xml:space="preserve">
+    <value>Effacer les règles</value>
+  </data>
+  <data name="Clear Rules from Entire Sheet" xml:space="preserve">
+    <value>Effacer les règles de la feuille entière</value>
+  </data>
+  <data name="Clear Rules from Selected Cells" xml:space="preserve">
+    <value>Effacer les règles des cellules sélectionnées</value>
+  </data>
+  <data name="Click to add notes" xml:space="preserve">
+    <value>Cliquez pour ajouter des notes</value>
+  </data>
+  <data name="Click to add subtitle" xml:space="preserve">
+    <value>Cliquez pour ajouter un sous-titre</value>
+  </data>
+  <data name="Click to add text" xml:space="preserve">
+    <value>Cliquez pour ajouter du texte</value>
+  </data>
+  <data name="Click to add title" xml:space="preserve">
+    <value>Cliquez pour ajouter un titre</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Presse-papiers</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="Cloud" xml:space="preserve">
+    <value>Nuage</value>
+  </data>
+  <data name="Collapse All" xml:space="preserve">
+    <value>Réduire tout</value>
+  </data>
+  <data name="Collapse the ribbon" xml:space="preserve">
+    <value>Réduire le ruban</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>Couleur</value>
+  </data>
+  <data name="Color Scales" xml:space="preserve">
+    <value>Nuances de couleurs</value>
+  </data>
+  <data name="Colors" xml:space="preserve">
+    <value>Couleurs</value>
+  </data>
+  <data name="Column" xml:space="preserve">
+    <value>Colonne</value>
+  </data>
+  <data name="Column Width" xml:space="preserve">
+    <value>Largeur de colonne</value>
+  </data>
+  <data name="_Column width" xml:space="preserve">
+    <value>Largeur de colonne</value>
+  </data>
+  <data name="Column Width..." xml:space="preserve">
+    <value>Largeur de colonne...</value>
+  </data>
+  <data name="Column width:" xml:space="preserve">
+    <value>Largeur de colonne :</value>
+  </data>
+  <data name="Column widths" xml:space="preserve">
+    <value>Largeurs de colonne</value>
+  </data>
+  <data name="Column {0}" xml:space="preserve">
+    <value>Colonne {0}</value>
+  </data>
+  <data name="Columns" xml:space="preserve">
+    <value>Colonnes</value>
+  </data>
+  <data name="Comma Style" xml:space="preserve">
+    <value>Séparateur de milliers</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Commentaires</value>
+  </data>
+  <data name="_comments" xml:space="preserve">
+    <value>commentaires</value>
+  </data>
+  <data name="Conditional" xml:space="preserve">
+    <value>Conditionnel</value>
+  </data>
+  <data name="Conditional Formatting" xml:space="preserve">
+    <value>Mise en forme conditionnelle</value>
+  </data>
+  <data name="Contains" xml:space="preserve">
+    <value>Contient</value>
+  </data>
+  <data name="Content" xml:space="preserve">
+    <value>Contenu</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Continuer</value>
+  </data>
+  <data name="Continue?" xml:space="preserve">
+    <value>Continuer ?</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copier</value>
+  </data>
+  <data name="Count" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Count Numbers" xml:space="preserve">
+    <value>Nombre de valeurs numériques</value>
+  </data>
+  <data name="Create Table" xml:space="preserve">
+    <value>Créer un tableau</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Créé</value>
+  </data>
+  <data name="Creator" xml:space="preserve">
+    <value>Créateur</value>
+  </data>
+  <data name="Cross" xml:space="preserve">
+    <value>Croix</value>
+  </data>
+  <data name="CSS Color Variables" xml:space="preserve">
+    <value>Variables de couleur CSS</value>
+  </data>
+  <data name="CSV (Comma delimited)" xml:space="preserve">
+    <value>CSV (séparateur : virgule)</value>
+  </data>
+  <data name="Ctrl+click to follow the link." xml:space="preserve">
+    <value>Ctrl+clic pour suivre le lien.</value>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>Monétaire</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Actuel</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Personnalisé</value>
+  </data>
+  <data name="Custom Format" xml:space="preserve">
+    <value>Format personnalisé</value>
+  </data>
+  <data name="Custom Margins..." xml:space="preserve">
+    <value>Marges personnalisées...</value>
+  </data>
+  <data name="Customize" xml:space="preserve">
+    <value>Personnaliser</value>
+  </data>
+  <data name="Cut" xml:space="preserve">
+    <value>Couper</value>
+  </data>
+  <data name="Cyan" xml:space="preserve">
+    <value>Cyan</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Foncé</value>
+  </data>
+  <data name="Dark Blue" xml:space="preserve">
+    <value>Bleu foncé</value>
+  </data>
+  <data name="Dark Green" xml:space="preserve">
+    <value>Vert foncé</value>
+  </data>
+  <data name="Dash" xml:space="preserve">
+    <value>Tiret</value>
+  </data>
+  <data name="Dash Dot" xml:space="preserve">
+    <value>Tiret-point</value>
+  </data>
+  <data name="Dashed" xml:space="preserve">
+    <value>Tirets</value>
+  </data>
+  <data name="Dashes" xml:space="preserve">
+    <value>Tirets</value>
+  </data>
+  <data name="Data" xml:space="preserve">
+    <value>Données</value>
+  </data>
+  <data name="Data Bar" xml:space="preserve">
+    <value>Barre de données</value>
+  </data>
+  <data name="Data Bars" xml:space="preserve">
+    <value>Barres de données</value>
+  </data>
+  <data name="Data Tools" xml:space="preserve">
+    <value>Outils de données</value>
+  </data>
+  <data name="Data Validation" xml:space="preserve">
+    <value>Validation des données</value>
+  </data>
+  <data name="Data Validation..." xml:space="preserve">
+    <value>Validation des données...</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Date &amp; Time" xml:space="preserve">
+    <value>Date et heure</value>
+  </data>
+  <data name="Date and time" xml:space="preserve">
+    <value>Date et heure</value>
+  </data>
+  <data name="Date occurring: {0}" xml:space="preserve">
+    <value>Date se produisant : {0}</value>
+  </data>
+  <data name="Decimal" xml:space="preserve">
+    <value>Décimal</value>
+  </data>
+  <data name="Decimal places" xml:space="preserve">
+    <value>Nombre de décimales</value>
+  </data>
+  <data name="Decrease" xml:space="preserve">
+    <value>Diminuer</value>
+  </data>
+  <data name="Decrease Decimal" xml:space="preserve">
+    <value>Réduire les décimales</value>
+  </data>
+  <data name="Decrease Font Size" xml:space="preserve">
+    <value>Réduire la taille de police</value>
+  </data>
+  <data name="Decrease Indent" xml:space="preserve">
+    <value>Diminuer le retrait</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Par défaut</value>
+  </data>
+  <data name="Default Section" xml:space="preserve">
+    <value>Section par défaut</value>
+  </data>
+  <data name="Define Name" xml:space="preserve">
+    <value>Définir un nom</value>
+  </data>
+  <data name="_Define name" xml:space="preserve">
+    <value>Définir un nom</value>
+  </data>
+  <data name="Defined" xml:space="preserve">
+    <value>Définies</value>
+  </data>
+  <data name="Defined Names" xml:space="preserve">
+    <value>Noms définis</value>
+  </data>
+  <data name="Delay" xml:space="preserve">
+    <value>Délai</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Delete Column" xml:space="preserve">
+    <value>Supprimer la colonne</value>
+  </data>
+  <data name="Delete Columns" xml:space="preserve">
+    <value>Supprimer les colonnes</value>
+  </data>
+  <data name="Delete Level" xml:space="preserve">
+    <value>Supprimer le niveau</value>
+  </data>
+  <data name="Delete name" xml:space="preserve">
+    <value>Supprimer le nom</value>
+  </data>
+  <data name="Delete Note" xml:space="preserve">
+    <value>Supprimer la note</value>
+  </data>
+  <data name="Delete Row" xml:space="preserve">
+    <value>Supprimer la ligne</value>
+  </data>
+  <data name="Delete Rows" xml:space="preserve">
+    <value>Supprimer les lignes</value>
+  </data>
+  <data name="Delete Rule" xml:space="preserve">
+    <value>Supprimer la règle</value>
+  </data>
+  <data name="Delete Sheet" xml:space="preserve">
+    <value>Supprimer la feuille</value>
+  </data>
+  <data name="Delete Sheet Columns" xml:space="preserve">
+    <value>Supprimer des colonnes dans la feuille</value>
+  </data>
+  <data name="Delete Sheet Rows" xml:space="preserve">
+    <value>Supprimer des lignes dans la feuille</value>
+  </data>
+  <data name="Delete Slide" xml:space="preserve">
+    <value>Supprimer la diapositive</value>
+  </data>
+  <data name="_Delete slide" xml:space="preserve">
+    <value>Supprimer la diapositive</value>
+  </data>
+  <data name="Delete Table" xml:space="preserve">
+    <value>Supprimer le tableau</value>
+  </data>
+  <data name="Describe the picture for people who cannot see it:" xml:space="preserve">
+    <value>Décrivez l'image pour les personnes qui ne peuvent pas la voir :</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="Design" xml:space="preserve">
+    <value>Création</value>
+  </data>
+  <data name="Diamond" xml:space="preserve">
+    <value>Losange</value>
+  </data>
+  <data name="Direction" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="Disappear" xml:space="preserve">
+    <value>Disparaître</value>
+  </data>
+  <data name="Distribute Horizontally" xml:space="preserve">
+    <value>Distribuer horizontalement</value>
+  </data>
+  <data name="Distribute Vertically" xml:space="preserve">
+    <value>Distribuer verticalement</value>
+  </data>
+  <data name="Document" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="Document editor" xml:space="preserve">
+    <value>Éditeur de documents</value>
+  </data>
+  <data name="Document Viewer" xml:space="preserve">
+    <value>Visionneuse de documents</value>
+  </data>
+  <data name="Document Views" xml:space="preserve">
+    <value>Affichages du document</value>
+  </data>
+  <data name="Does Not Contain" xml:space="preserve">
+    <value>Ne contient pas</value>
+  </data>
+  <data name="Does Not Equal" xml:space="preserve">
+    <value>Est différent de</value>
+  </data>
+  <data name="Don't show on title slide" xml:space="preserve">
+    <value>Ne pas afficher sur la diapositive de titre</value>
+  </data>
+  <data name="Donut" xml:space="preserve">
+    <value>Anneau</value>
+  </data>
+  <data name="Dotted" xml:space="preserve">
+    <value>Pointillés</value>
+  </data>
+  <data name="Double" xml:space="preserve">
+    <value>Double</value>
+  </data>
+  <data name="Double strikethrough" xml:space="preserve">
+    <value>Barré double</value>
+  </data>
+  <data name="Down" xml:space="preserve">
+    <value>Bas</value>
+  </data>
+  <data name="Down Arrow" xml:space="preserve">
+    <value>Flèche vers le bas</value>
+  </data>
+  <data name="Draw" xml:space="preserve">
+    <value>Dessin</value>
+  </data>
+  <data name="Drawing" xml:space="preserve">
+    <value>Dessin</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>Dupliquer</value>
+  </data>
+  <data name="_duplicate" xml:space="preserve">
+    <value>en double</value>
+  </data>
+  <data name="Duplicate Slide" xml:space="preserve">
+    <value>Dupliquer la diapositive</value>
+  </data>
+  <data name="_Duplicate slide" xml:space="preserve">
+    <value>Dupliquer la diapositive</value>
+  </data>
+  <data name="Duplicate Values" xml:space="preserve">
+    <value>Valeurs en double</value>
+  </data>
+  <data name="Duplicate Values..." xml:space="preserve">
+    <value>Valeurs en double...</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Durée</value>
+  </data>
+  <data name="Dynamic Array" xml:space="preserve">
+    <value>Matrice dynamique</value>
+  </data>
+  <data name="Edit Footer" xml:space="preserve">
+    <value>Modifier le pied de page</value>
+  </data>
+  <data name="Edit Header" xml:space="preserve">
+    <value>Modifier l'en-tête</value>
+  </data>
+  <data name="Edit Hyperlink..." xml:space="preserve">
+    <value>Modifier le lien hypertexte...</value>
+  </data>
+  <data name="Edit Note" xml:space="preserve">
+    <value>Modifier la note</value>
+  </data>
+  <data name="Edit notes" xml:space="preserve">
+    <value>Modifier les notes</value>
+  </data>
+  <data name="Edit Rule..." xml:space="preserve">
+    <value>Modifier la règle...</value>
+  </data>
+  <data name="Edit table" xml:space="preserve">
+    <value>Modifier le tableau</value>
+  </data>
+  <data name="Editing" xml:space="preserve">
+    <value>Édition</value>
+  </data>
+  <data name="Effect" xml:space="preserve">
+    <value>Effet</value>
+  </data>
+  <data name="Effect Options" xml:space="preserve">
+    <value>Options d'effet</value>
+  </data>
+  <data name="Effects" xml:space="preserve">
+    <value>Effets</value>
+  </data>
+  <data name="Ellipse" xml:space="preserve">
+    <value>Ellipse</value>
+  </data>
+  <data name="End" xml:space="preserve">
+    <value>Fin</value>
+  </data>
+  <data name="End of slide show" xml:space="preserve">
+    <value>Fin du diaporama</value>
+  </data>
+  <data name="End of slide show, click to exit." xml:space="preserve">
+    <value>Fin du diaporama, cliquez pour quitter.</value>
+  </data>
+  <data name="End Slide Show" xml:space="preserve">
+    <value>Arrêter le diaporama</value>
+  </data>
+  <data name="Ends With" xml:space="preserve">
+    <value>Se termine par</value>
+  </data>
+  <data name="Enter" xml:space="preserve">
+    <value>Entrer</value>
+  </data>
+  <data name="Enter a number, a date or a time, or a formula that starts with =" xml:space="preserve">
+    <value>Entrez un nombre, une date, une heure ou une formule commençant par =</value>
+  </data>
+  <data name="Equal To..." xml:space="preserve">
+    <value>Égal à...</value>
+  </data>
+  <data name="Equals" xml:space="preserve">
+    <value>Est égal à</value>
+  </data>
+  <data name="Eraser" xml:space="preserve">
+    <value>Gomme</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Erreur</value>
+  </data>
+  <data name="Error Alert" xml:space="preserve">
+    <value>Alerte d'erreur</value>
+  </data>
+  <data name="Error message" xml:space="preserve">
+    <value>Message d'erreur</value>
+  </data>
+  <data name="Exactly" xml:space="preserve">
+    <value>Exactement</value>
+  </data>
+  <data name="Excel 97-2003 Workbook" xml:space="preserve">
+    <value>Classeur Excel 97-2003</value>
+  </data>
+  <data name="Excel Macro-Enabled Workbook" xml:space="preserve">
+    <value>Classeur Excel (prenant en charge les macros)</value>
+  </data>
+  <data name="Excel Template" xml:space="preserve">
+    <value>Modèle Excel</value>
+  </data>
+  <data name="Excel Workbook" xml:space="preserve">
+    <value>Classeur Excel</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>Développer</value>
+  </data>
+  <data name="Expand All" xml:space="preserve">
+    <value>Développer tout</value>
+  </data>
+  <data name="Expand the ribbon" xml:space="preserve">
+    <value>Développer le ruban</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Exporter</value>
+  </data>
+  <data name="fields" xml:space="preserve">
+    <value>champs</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Fichier</value>
+  </data>
+  <data name="File name" xml:space="preserve">
+    <value>Nom de fichier</value>
+  </data>
+  <data name="Fill" xml:space="preserve">
+    <value>Remplissage</value>
+  </data>
+  <data name="Fill Color" xml:space="preserve">
+    <value>Couleur de remplissage</value>
+  </data>
+  <data name="_Fill color" xml:space="preserve">
+    <value>Couleur de remplissage</value>
+  </data>
+  <data name="Fill down" xml:space="preserve">
+    <value>Recopier vers le bas</value>
+  </data>
+  <data name="Fill right" xml:space="preserve">
+    <value>Recopier à droite</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtrer</value>
+  </data>
+  <data name="Filter by Selected Cell's Value" xml:space="preserve">
+    <value>Filtrer par la valeur de la cellule sélectionnée</value>
+  </data>
+  <data name="Filter {0}" xml:space="preserve">
+    <value>Filtrer {0}</value>
+  </data>
+  <data name="Filter..." xml:space="preserve">
+    <value>Filtrer...</value>
+  </data>
+  <data name="Filtering" xml:space="preserve">
+    <value>Filtrage</value>
+  </data>
+  <data name="Financial" xml:space="preserve">
+    <value>Finances</value>
+  </data>
+  <data name="Find" xml:space="preserve">
+    <value>Rechercher</value>
+  </data>
+  <data name="Find &amp; Select" xml:space="preserve">
+    <value>Rechercher et sélectionner</value>
+  </data>
+  <data name="Find and Replace" xml:space="preserve">
+    <value>Rechercher et remplacer</value>
+  </data>
+  <data name="Find Next" xml:space="preserve">
+    <value>Suivant</value>
+  </data>
+  <data name="Find what:" xml:space="preserve">
+    <value>Rechercher :</value>
+  </data>
+  <data name="Find whole words only" xml:space="preserve">
+    <value>Mot entier uniquement</value>
+  </data>
+  <data name="Find..." xml:space="preserve">
+    <value>Rechercher...</value>
+  </data>
+  <data name="First" xml:space="preserve">
+    <value>Premier</value>
+  </data>
+  <data name="First Column" xml:space="preserve">
+    <value>Première colonne</value>
+  </data>
+  <data name="First line" xml:space="preserve">
+    <value>Première ligne</value>
+  </data>
+  <data name="First Line Indent" xml:space="preserve">
+    <value>Retrait de première ligne</value>
+  </data>
+  <data name="Fit" xml:space="preserve">
+    <value>Ajuster</value>
+  </data>
+  <data name="Fit to Window" xml:space="preserve">
+    <value>Ajuster à la fenêtre</value>
+  </data>
+  <data name="Fixed" xml:space="preserve">
+    <value>Fixe</value>
+  </data>
+  <data name="Fixed date" xml:space="preserve">
+    <value>Date fixe</value>
+  </data>
+  <data name="Flags" xml:space="preserve">
+    <value>Drapeaux</value>
+  </data>
+  <data name="Flip Horizontal" xml:space="preserve">
+    <value>Retourner horizontalement</value>
+  </data>
+  <data name="Flip Vertical" xml:space="preserve">
+    <value>Retourner verticalement</value>
+  </data>
+  <data name="Fly In" xml:space="preserve">
+    <value>Entrée brusque</value>
+  </data>
+  <data name="Fly Out" xml:space="preserve">
+    <value>Sortie brusque</value>
+  </data>
+  <data name="Font" xml:space="preserve">
+    <value>Police</value>
+  </data>
+  <data name="Font Color" xml:space="preserve">
+    <value>Couleur de police</value>
+  </data>
+  <data name="_Font color" xml:space="preserve">
+    <value>Couleur de police</value>
+  </data>
+  <data name="Font Size" xml:space="preserve">
+    <value>Taille de police</value>
+  </data>
+  <data name="_Font size" xml:space="preserve">
+    <value>Taille de police</value>
+  </data>
+  <data name="Font..." xml:space="preserve">
+    <value>Police...</value>
+  </data>
+  <data name="Fonts" xml:space="preserve">
+    <value>Polices</value>
+  </data>
+  <data name="Footer" xml:space="preserve">
+    <value>Pied de page</value>
+  </data>
+  <data name="Footer text" xml:space="preserve">
+    <value>Texte du pied de page</value>
+  </data>
+  <data name="Forest" xml:space="preserve">
+    <value>Forêt</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Format all" xml:space="preserve">
+    <value>Mettre en forme toutes</value>
+  </data>
+  <data name="Format all cells with a color scale" xml:space="preserve">
+    <value>Mettre en forme toutes les cellules avec une échelle de couleurs</value>
+  </data>
+  <data name="Format all cells with a data bar" xml:space="preserve">
+    <value>Mettre en forme toutes les cellules avec une barre de données</value>
+  </data>
+  <data name="Format all cells with an icon set" xml:space="preserve">
+    <value>Mettre en forme toutes les cellules avec un jeu d'icônes</value>
+  </data>
+  <data name="Format as Table" xml:space="preserve">
+    <value>Mettre sous forme de tableau</value>
+  </data>
+  <data name="Format Cells" xml:space="preserve">
+    <value>Format de cellule</value>
+  </data>
+  <data name="_Format cells" xml:space="preserve">
+    <value>Format de cellule</value>
+  </data>
+  <data name="Format Cells..." xml:space="preserve">
+    <value>Format de cellule...</value>
+  </data>
+  <data name="Format only cells that contain a value" xml:space="preserve">
+    <value>Appliquer une mise en forme uniquement aux cellules qui contiennent une valeur</value>
+  </data>
+  <data name="Format only cells with" xml:space="preserve">
+    <value>Appliquer une mise en forme uniquement aux cellules contenant</value>
+  </data>
+  <data name="Format only cells with specific text" xml:space="preserve">
+    <value>Appliquer une mise en forme uniquement aux cellules contenant un texte spécifique</value>
+  </data>
+  <data name="Format only dates occurring" xml:space="preserve">
+    <value>Appliquer une mise en forme uniquement aux dates</value>
+  </data>
+  <data name="Format only top or bottom ranked values" xml:space="preserve">
+    <value>Appliquer une mise en forme uniquement aux valeurs rangées parmi les premières ou les dernières valeurs</value>
+  </data>
+  <data name="Format only unique or duplicate values" xml:space="preserve">
+    <value>Appliquer une mise en forme uniquement aux valeurs uniques ou aux doublons</value>
+  </data>
+  <data name="Format only values that are above or below average" xml:space="preserve">
+    <value>Appliquer une mise en forme uniquement aux valeurs au-dessus ou en dessous de la moyenne</value>
+  </data>
+  <data name="Format shape" xml:space="preserve">
+    <value>Format de la forme</value>
+  </data>
+  <data name="Format text" xml:space="preserve">
+    <value>Format du texte</value>
+  </data>
+  <data name="Format values that are" xml:space="preserve">
+    <value>Appliquer une mise en forme aux valeurs qui sont</value>
+  </data>
+  <data name="Format values that rank in the" xml:space="preserve">
+    <value>Appliquer une mise en forme aux valeurs figurant dans les</value>
+  </data>
+  <data name="Format values where this formula is true" xml:space="preserve">
+    <value>Appliquer une mise en forme aux valeurs pour lesquelles cette formule est vraie</value>
+  </data>
+  <data name="Format with" xml:space="preserve">
+    <value>Appliquer le format</value>
+  </data>
+  <data name="Formatting Marks" xml:space="preserve">
+    <value>Marques de mise en forme</value>
+  </data>
+  <data name="Formula" xml:space="preserve">
+    <value>Formule</value>
+  </data>
+  <data name="Formula Bar" xml:space="preserve">
+    <value>Barre de formule</value>
+  </data>
+  <data name="Formula: {0}" xml:space="preserve">
+    <value>Formule : {0}</value>
+  </data>
+  <data name="Formulas" xml:space="preserve">
+    <value>Formules</value>
+  </data>
+  <data name="Fraction" xml:space="preserve">
+    <value>Fraction</value>
+  </data>
+  <data name="Frame" xml:space="preserve">
+    <value>Cadre</value>
+  </data>
+  <data name="Freeze First Column" xml:space="preserve">
+    <value>Figer la première colonne</value>
+  </data>
+  <data name="Freeze Panes" xml:space="preserve">
+    <value>Figer les volets</value>
+  </data>
+  <data name="Freeze Top Row" xml:space="preserve">
+    <value>Figer la ligne supérieure</value>
+  </data>
+  <data name="From Beginning" xml:space="preserve">
+    <value>À partir du début</value>
+  </data>
+  <data name="From Bottom" xml:space="preserve">
+    <value>Par le bas</value>
+  </data>
+  <data name="From Current Slide" xml:space="preserve">
+    <value>À partir de la diapositive actuelle</value>
+  </data>
+  <data name="From Left" xml:space="preserve">
+    <value>Par la gauche</value>
+  </data>
+  <data name="From Right" xml:space="preserve">
+    <value>Par la droite</value>
+  </data>
+  <data name="From Top" xml:space="preserve">
+    <value>Par le haut</value>
+  </data>
+  <data name="Function" xml:space="preserve">
+    <value>Fonction</value>
+  </data>
+  <data name="Function Library" xml:space="preserve">
+    <value>Bibliothèque de fonctions</value>
+  </data>
+  <data name="Functions" xml:space="preserve">
+    <value>Fonctions</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Go To" xml:space="preserve">
+    <value>Atteindre</value>
+  </data>
+  <data name="Go To..." xml:space="preserve">
+    <value>Atteindre...</value>
+  </data>
+  <data name="Go to:" xml:space="preserve">
+    <value>Atteindre :</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>Satisfaisant</value>
+  </data>
+  <data name="Graded Color Scale" xml:space="preserve">
+    <value>Échelle de couleurs graduée</value>
+  </data>
+  <data name="Gray" xml:space="preserve">
+    <value>Gris</value>
+  </data>
+  <data name="Greater Than..." xml:space="preserve">
+    <value>Supérieur à...</value>
+  </data>
+  <data name="Green" xml:space="preserve">
+    <value>Vert</value>
+  </data>
+  <data name="Green - White" xml:space="preserve">
+    <value>Vert - Blanc</value>
+  </data>
+  <data name="Green - White - Red" xml:space="preserve">
+    <value>Vert - Blanc - Rouge</value>
+  </data>
+  <data name="Green - Yellow - Red" xml:space="preserve">
+    <value>Vert - Jaune - Rouge</value>
+  </data>
+  <data name="Green Fill with Dark Green Text" xml:space="preserve">
+    <value>Remplissage vert avec texte vert foncé</value>
+  </data>
+  <data name="Green Highlighter" xml:space="preserve">
+    <value>Surligneur vert</value>
+  </data>
+  <data name="Green Pen" xml:space="preserve">
+    <value>Stylo vert</value>
+  </data>
+  <data name="Grid" xml:space="preserve">
+    <value>Grille</value>
+  </data>
+  <data name="Gridlines" xml:space="preserve">
+    <value>Quadrillage</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Grouper</value>
+  </data>
+  <data name="Grow font" xml:space="preserve">
+    <value>Agrandir la police</value>
+  </data>
+  <data name="Hanging" xml:space="preserve">
+    <value>Négatif</value>
+  </data>
+  <data name="Header" xml:space="preserve">
+    <value>En-tête</value>
+  </data>
+  <data name="Header &amp; Footer" xml:space="preserve">
+    <value>En-tête et pied de page</value>
+  </data>
+  <data name="Header and Footer" xml:space="preserve">
+    <value>En-tête et pied de page</value>
+  </data>
+  <data name="Header Row" xml:space="preserve">
+    <value>Ligne d'en-tête</value>
+  </data>
+  <data name="headers and footers" xml:space="preserve">
+    <value>en-têtes et pieds de page</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>Titre</value>
+  </data>
+  <data name="Heading 1" xml:space="preserve">
+    <value>Titre 1</value>
+  </data>
+  <data name="Heading 2" xml:space="preserve">
+    <value>Titre 2</value>
+  </data>
+  <data name="Heading 3" xml:space="preserve">
+    <value>Titre 3</value>
+  </data>
+  <data name="Heading 4" xml:space="preserve">
+    <value>Titre 4</value>
+  </data>
+  <data name="Headings" xml:space="preserve">
+    <value>Titres</value>
+  </data>
+  <data name="Heart" xml:space="preserve">
+    <value>Cœur</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Hauteur</value>
+  </data>
+  <data name="Hexagon" xml:space="preserve">
+    <value>Hexagone</value>
+  </data>
+  <data name="Hidden" xml:space="preserve">
+    <value>Masqué</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Masquer</value>
+  </data>
+  <data name="Hide &amp; Unhide" xml:space="preserve">
+    <value>Masquer et afficher</value>
+  </data>
+  <data name="Hide Columns" xml:space="preserve">
+    <value>Masquer les colonnes</value>
+  </data>
+  <data name="Hide Rows" xml:space="preserve">
+    <value>Masquer les lignes</value>
+  </data>
+  <data name="Hide Sheet" xml:space="preserve">
+    <value>Masquer la feuille</value>
+  </data>
+  <data name="Hide Slide" xml:space="preserve">
+    <value>Masquer la diapositive</value>
+  </data>
+  <data name="_Hide slide" xml:space="preserve">
+    <value>Masquer la diapositive</value>
+  </data>
+  <data name="Highlight" xml:space="preserve">
+    <value>Surligner</value>
+  </data>
+  <data name="Highlight Cells Rules" xml:space="preserve">
+    <value>Règles de mise en surbrillance des cellules</value>
+  </data>
+  <data name="Highlight Color" xml:space="preserve">
+    <value>Couleur de surbrillance</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Accueil</value>
+  </data>
+  <data name="Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="HTML Colors" xml:space="preserve">
+    <value>Couleurs HTML</value>
+  </data>
+  <data name="Hyperlink" xml:space="preserve">
+    <value>Lien hypertexte</value>
+  </data>
+  <data name="Icon Set" xml:space="preserve">
+    <value>Jeu d'icônes</value>
+  </data>
+  <data name="Icon Sets" xml:space="preserve">
+    <value>Jeux d'icônes</value>
+  </data>
+  <data name="Icon Style" xml:space="preserve">
+    <value>Style d'icône</value>
+  </data>
+  <data name="Icons" xml:space="preserve">
+    <value>Icônes</value>
+  </data>
+  <data name="Ignore blank" xml:space="preserve">
+    <value>Ignorer si vide</value>
+  </data>
+  <data name="Illustrations" xml:space="preserve">
+    <value>Illustrations</value>
+  </data>
+  <data name="Images" xml:space="preserve">
+    <value>Images</value>
+  </data>
+  <data name="In the last 7 days" xml:space="preserve">
+    <value>Dans les 7 derniers jours</value>
+  </data>
+  <data name="In-cell dropdown" xml:space="preserve">
+    <value>Liste déroulante dans la cellule</value>
+  </data>
+  <data name="Include on slide" xml:space="preserve">
+    <value>Inclure sur la diapositive</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>Augmenter</value>
+  </data>
+  <data name="Increase Decimal" xml:space="preserve">
+    <value>Ajouter une décimale</value>
+  </data>
+  <data name="Increase Font Size" xml:space="preserve">
+    <value>Augmenter la taille de police</value>
+  </data>
+  <data name="Increase Indent" xml:space="preserve">
+    <value>Augmenter le retrait</value>
+  </data>
+  <data name="Indent" xml:space="preserve">
+    <value>Retrait</value>
+  </data>
+  <data name="Indent Left" xml:space="preserve">
+    <value>Retrait à gauche</value>
+  </data>
+  <data name="Indent Right" xml:space="preserve">
+    <value>Retrait à droite</value>
+  </data>
+  <data name="Indentation" xml:space="preserve">
+    <value>Retrait</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Informations</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Entrée</value>
+  </data>
+  <data name="Input Message" xml:space="preserve">
+    <value>Message de saisie</value>
+  </data>
+  <data name="_Input message" xml:space="preserve">
+    <value>Message de saisie</value>
+  </data>
+  <data name="Insert" xml:space="preserve">
+    <value>Insertion</value>
+  </data>
+  <data name="Insert Above" xml:space="preserve">
+    <value>Insérer au-dessus</value>
+  </data>
+  <data name="Insert Below" xml:space="preserve">
+    <value>Insérer en dessous</value>
+  </data>
+  <data name="Insert Column Left" xml:space="preserve">
+    <value>Insérer une colonne à gauche</value>
+  </data>
+  <data name="Insert Column Right" xml:space="preserve">
+    <value>Insérer une colonne à droite</value>
+  </data>
+  <data name="Insert Function" xml:space="preserve">
+    <value>Insérer une fonction</value>
+  </data>
+  <data name="Insert Hyperlink" xml:space="preserve">
+    <value>Insérer un lien hypertexte</value>
+  </data>
+  <data name="Insert Left" xml:space="preserve">
+    <value>Insérer à gauche</value>
+  </data>
+  <data name="Insert link" xml:space="preserve">
+    <value>Insérer un lien</value>
+  </data>
+  <data name="Insert Page Number" xml:space="preserve">
+    <value>Insérer un numéro de page</value>
+  </data>
+  <data name="Insert Right" xml:space="preserve">
+    <value>Insérer à droite</value>
+  </data>
+  <data name="Insert Row Above" xml:space="preserve">
+    <value>Insérer une ligne au-dessus</value>
+  </data>
+  <data name="Insert Row Below" xml:space="preserve">
+    <value>Insérer une ligne en dessous</value>
+  </data>
+  <data name="Insert Sheet" xml:space="preserve">
+    <value>Insérer une feuille</value>
+  </data>
+  <data name="Insert Sheet Columns" xml:space="preserve">
+    <value>Insérer des colonnes dans la feuille</value>
+  </data>
+  <data name="Insert Sheet Rows" xml:space="preserve">
+    <value>Insérer des lignes dans la feuille</value>
+  </data>
+  <data name="Insert Table" xml:space="preserve">
+    <value>Insérer un tableau</value>
+  </data>
+  <data name="_Insert table" xml:space="preserve">
+    <value>Insérer un tableau</value>
+  </data>
+  <data name="Insert Table..." xml:space="preserve">
+    <value>Insérer un tableau...</value>
+  </data>
+  <data name="Insert text box" xml:space="preserve">
+    <value>Insérer une zone de texte</value>
+  </data>
+  <data name="Invalid regular expression." xml:space="preserve">
+    <value>Expression régulière non valide.</value>
+  </data>
+  <data name="Is Greater Than" xml:space="preserve">
+    <value>Est supérieur à</value>
+  </data>
+  <data name="Is Greater Than Or Equal To" xml:space="preserve">
+    <value>Est supérieur ou égal à</value>
+  </data>
+  <data name="Is Less Than" xml:space="preserve">
+    <value>Est inférieur à</value>
+  </data>
+  <data name="Is Less Than Or Equal To" xml:space="preserve">
+    <value>Est inférieur ou égal à</value>
+  </data>
+  <data name="Isosceles Triangle" xml:space="preserve">
+    <value>Triangle isocèle</value>
+  </data>
+  <data name="Italic" xml:space="preserve">
+    <value>Italique</value>
+  </data>
+  <data name="Justify" xml:space="preserve">
+    <value>Justifier</value>
+  </data>
+  <data name="Keep lines together" xml:space="preserve">
+    <value>Lignes solidaires</value>
+  </data>
+  <data name="Keep with next" xml:space="preserve">
+    <value>Paragraphes solidaires</value>
+  </data>
+  <data name="Keep {0}" xml:space="preserve">
+    <value>Conserver {0}</value>
+  </data>
+  <data name="Keywords" xml:space="preserve">
+    <value>Mots clés</value>
+  </data>
+  <data name="Label" xml:space="preserve">
+    <value>Étiquette</value>
+  </data>
+  <data name="Landscape" xml:space="preserve">
+    <value>Paysage</value>
+  </data>
+  <data name="Larger notes" xml:space="preserve">
+    <value>Notes plus grandes</value>
+  </data>
+  <data name="Lasso Select" xml:space="preserve">
+    <value>Sélection au lasso</value>
+  </data>
+  <data name="Last Column" xml:space="preserve">
+    <value>Dernière colonne</value>
+  </data>
+  <data name="Last month" xml:space="preserve">
+    <value>Le mois dernier</value>
+  </data>
+  <data name="Last week" xml:space="preserve">
+    <value>La semaine dernière</value>
+  </data>
+  <data name="Layout" xml:space="preserve">
+    <value>Mise en page</value>
+  </data>
+  <data name="Layouts" xml:space="preserve">
+    <value>Dispositions</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>Gauche</value>
+  </data>
+  <data name="Left Arrow" xml:space="preserve">
+    <value>Flèche gauche</value>
+  </data>
+  <data name="Left Border" xml:space="preserve">
+    <value>Bordure gauche</value>
+  </data>
+  <data name="Left Indent" xml:space="preserve">
+    <value>Retrait gauche</value>
+  </data>
+  <data name="Left-Right Arrow" xml:space="preserve">
+    <value>Double flèche horizontale</value>
+  </data>
+  <data name="Legal" xml:space="preserve">
+    <value>Légal</value>
+  </data>
+  <data name="Legend" xml:space="preserve">
+    <value>Légende</value>
+  </data>
+  <data name="Less Than..." xml:space="preserve">
+    <value>Inférieur à...</value>
+  </data>
+  <data name="Letter" xml:space="preserve">
+    <value>Lettre US</value>
+  </data>
+  <data name="Level" xml:space="preserve">
+    <value>Niveau</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Clair</value>
+  </data>
+  <data name="Light Blue" xml:space="preserve">
+    <value>Bleu clair</value>
+  </data>
+  <data name="Light Red Fill" xml:space="preserve">
+    <value>Remplissage rouge clair</value>
+  </data>
+  <data name="Light Red Fill with Dark Red Text" xml:space="preserve">
+    <value>Remplissage rouge clair avec texte rouge foncé</value>
+  </data>
+  <data name="Line" xml:space="preserve">
+    <value>Ligne</value>
+  </data>
+  <data name="Line and page breaks" xml:space="preserve">
+    <value>Enchaînements</value>
+  </data>
+  <data name="Line and Paragraph Spacing" xml:space="preserve">
+    <value>Interligne et espacement de paragraphe</value>
+  </data>
+  <data name="Line spacing" xml:space="preserve">
+    <value>Interligne</value>
+  </data>
+  <data name="Lines" xml:space="preserve">
+    <value>Lignes</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Lien</value>
+  </data>
+  <data name="Link..." xml:space="preserve">
+    <value>Lien...</value>
+  </data>
+  <data name="Links" xml:space="preserve">
+    <value>Liens</value>
+  </data>
+  <data name="links and bookmarks" xml:space="preserve">
+    <value>liens et signets</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>Liste</value>
+  </data>
+  <data name="lists" xml:space="preserve">
+    <value>listes</value>
+  </data>
+  <data name="Loading document..." xml:space="preserve">
+    <value>Chargement du document...</value>
+  </data>
+  <data name="Lock Aspect Ratio" xml:space="preserve">
+    <value>Verrouiller les proportions</value>
+  </data>
+  <data name="Logical" xml:space="preserve">
+    <value>Logique</value>
+  </data>
+  <data name="Long Dash" xml:space="preserve">
+    <value>Tiret long</value>
+  </data>
+  <data name="Long Dash Dot" xml:space="preserve">
+    <value>Tiret long-point</value>
+  </data>
+  <data name="Long Dash Dot Dot" xml:space="preserve">
+    <value>Tiret long-point-point</value>
+  </data>
+  <data name="Long Date" xml:space="preserve">
+    <value>Date longue</value>
+  </data>
+  <data name="Look in:" xml:space="preserve">
+    <value>Regarder dans :</value>
+  </data>
+  <data name="Lookup &amp; Reference" xml:space="preserve">
+    <value>Recherche et matrices</value>
+  </data>
+  <data name="Magenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="Make Subpage" xml:space="preserve">
+    <value>Créer une sous-page</value>
+  </data>
+  <data name="Manage Rules..." xml:space="preserve">
+    <value>Gérer les règles...</value>
+  </data>
+  <data name="Margins" xml:space="preserve">
+    <value>Marges</value>
+  </data>
+  <data name="Match" xml:space="preserve">
+    <value>Correspondance</value>
+  </data>
+  <data name="Match case" xml:space="preserve">
+    <value>Respecter la casse</value>
+  </data>
+  <data name="Match entire cell contents" xml:space="preserve">
+    <value>Totalité du contenu de la cellule</value>
+  </data>
+  <data name="Math" xml:space="preserve">
+    <value>Maths</value>
+  </data>
+  <data name="Math &amp; Trig" xml:space="preserve">
+    <value>Maths et trigonométrie</value>
+  </data>
+  <data name="Max" xml:space="preserve">
+    <value>Max</value>
+  </data>
+  <data name="Maximum" xml:space="preserve">
+    <value>Maximum</value>
+  </data>
+  <data name="Medium" xml:space="preserve">
+    <value>Moyen</value>
+  </data>
+  <data name="Menu bar" xml:space="preserve">
+    <value>Barre de menus</value>
+  </data>
+  <data name="Merge" xml:space="preserve">
+    <value>Fusionner</value>
+  </data>
+  <data name="Merge &amp; Center" xml:space="preserve">
+    <value>Fusionner et centrer</value>
+  </data>
+  <data name="Merge Across" xml:space="preserve">
+    <value>Fusionner horizontalement</value>
+  </data>
+  <data name="Merge Cells" xml:space="preserve">
+    <value>Fusionner les cellules</value>
+  </data>
+  <data name="merged cells" xml:space="preserve">
+    <value>cellules fusionnées</value>
+  </data>
+  <data name="Middle Align" xml:space="preserve">
+    <value>Aligner au centre</value>
+  </data>
+  <data name="Midpoint" xml:space="preserve">
+    <value>Point milieu</value>
+  </data>
+  <data name="Min" xml:space="preserve">
+    <value>Min</value>
+  </data>
+  <data name="Minimum" xml:space="preserve">
+    <value>Minimum</value>
+  </data>
+  <data name="Mode" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="Modified" xml:space="preserve">
+    <value>Modifié</value>
+  </data>
+  <data name="More colors…" xml:space="preserve">
+    <value>Autres couleurs…</value>
+  </data>
+  <data name="More commands" xml:space="preserve">
+    <value>Autres commandes</value>
+  </data>
+  <data name="More options: {0}" xml:space="preserve">
+    <value>Plus d'options : {0}</value>
+  </data>
+  <data name="More Paper Sizes..." xml:space="preserve">
+    <value>Autres tailles de papier...</value>
+  </data>
+  <data name="More: {0}" xml:space="preserve">
+    <value>Plus : {0}</value>
+  </data>
+  <data name="Move" xml:space="preserve">
+    <value>Déplacer</value>
+  </data>
+  <data name="Move Down" xml:space="preserve">
+    <value>Descendre</value>
+  </data>
+  <data name="Move Left" xml:space="preserve">
+    <value>Déplacer vers la gauche</value>
+  </data>
+  <data name="Move Right" xml:space="preserve">
+    <value>Déplacer vers la droite</value>
+  </data>
+  <data name="Move Section Down" xml:space="preserve">
+    <value>Descendre la section</value>
+  </data>
+  <data name="Move Section Up" xml:space="preserve">
+    <value>Monter la section</value>
+  </data>
+  <data name="Move slide" xml:space="preserve">
+    <value>Déplacer la diapositive</value>
+  </data>
+  <data name="Move Up" xml:space="preserve">
+    <value>Monter</value>
+  </data>
+  <data name="Multilevel List" xml:space="preserve">
+    <value>Liste à plusieurs niveaux</value>
+  </data>
+  <data name="Multiple" xml:space="preserve">
+    <value>Multiple</value>
+  </data>
+  <data name="My data has headers" xml:space="preserve">
+    <value>Mes données ont des en-têtes</value>
+  </data>
+  <data name="My table has headers" xml:space="preserve">
+    <value>Mon tableau comporte des en-têtes</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="Name Box" xml:space="preserve">
+    <value>Zone Nom</value>
+  </data>
+  <data name="Name Manager" xml:space="preserve">
+    <value>Gestionnaire de noms</value>
+  </data>
+  <data name="Name:" xml:space="preserve">
+    <value>Nom :</value>
+  </data>
+  <data name="Names" xml:space="preserve">
+    <value>Noms</value>
+  </data>
+  <data name="Narrow" xml:space="preserve">
+    <value>Étroites</value>
+  </data>
+  <data name="Navigation" xml:space="preserve">
+    <value>Navigation</value>
+  </data>
+  <data name="Navigation Pane" xml:space="preserve">
+    <value>Volet de navigation</value>
+  </data>
+  <data name="nested tables" xml:space="preserve">
+    <value>tableaux imbriqués</value>
+  </data>
+  <data name="Neutral" xml:space="preserve">
+    <value>Neutre</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Nouveau</value>
+  </data>
+  <data name="New Name" xml:space="preserve">
+    <value>Nouveau nom</value>
+  </data>
+  <data name="New Note" xml:space="preserve">
+    <value>Nouvelle note</value>
+  </data>
+  <data name="New Rule..." xml:space="preserve">
+    <value>Nouvelle règle...</value>
+  </data>
+  <data name="New Section {0}" xml:space="preserve">
+    <value>Nouvelle section {0}</value>
+  </data>
+  <data name="New sheet" xml:space="preserve">
+    <value>Nouvelle feuille</value>
+  </data>
+  <data name="New Slide" xml:space="preserve">
+    <value>Nouvelle diapositive</value>
+  </data>
+  <data name="_New slide" xml:space="preserve">
+    <value>Nouvelle diapositive</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Suivant</value>
+  </data>
+  <data name="Next month" xml:space="preserve">
+    <value>Le mois prochain</value>
+  </data>
+  <data name="Next row" xml:space="preserve">
+    <value>Ligne suivante</value>
+  </data>
+  <data name="Next week" xml:space="preserve">
+    <value>La semaine prochaine</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Non</value>
+  </data>
+  <data name="No Border" xml:space="preserve">
+    <value>Aucune bordure</value>
+  </data>
+  <data name="No Color" xml:space="preserve">
+    <value>Aucune couleur</value>
+  </data>
+  <data name="No comments" xml:space="preserve">
+    <value>Aucun commentaire</value>
+  </data>
+  <data name="No Fill" xml:space="preserve">
+    <value>Aucun remplissage</value>
+  </data>
+  <data name="No headings" xml:space="preserve">
+    <value>Aucun titre</value>
+  </data>
+  <data name="No Outline" xml:space="preserve">
+    <value>Aucun contour</value>
+  </data>
+  <data name="No results" xml:space="preserve">
+    <value>Aucun résultat</value>
+  </data>
+  <data name="No rules." xml:space="preserve">
+    <value>Aucune règle.</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Aucun</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Not all items are shown. Use the search to find more." xml:space="preserve">
+    <value>Tous les éléments ne sont pas affichés. Utilisez la recherche pour en trouver d'autres.</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Note</value>
+  </data>
+  <data name="Notebook" xml:space="preserve">
+    <value>Bloc-notes</value>
+  </data>
+  <data name="Notebook editor" xml:space="preserve">
+    <value>Éditeur de bloc-notes</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Number Filters" xml:space="preserve">
+    <value>Filtres numériques</value>
+  </data>
+  <data name="Number Format" xml:space="preserve">
+    <value>Format de nombre</value>
+  </data>
+  <data name="_Number format" xml:space="preserve">
+    <value>Format de nombre</value>
+  </data>
+  <data name="Number of columns:" xml:space="preserve">
+    <value>Nombre de colonnes :</value>
+  </data>
+  <data name="Number of rows:" xml:space="preserve">
+    <value>Nombre de lignes :</value>
+  </data>
+  <data name="Numbering" xml:space="preserve">
+    <value>Numérotation</value>
+  </data>
+  <data name="Ocean" xml:space="preserve">
+    <value>Océan</value>
+  </data>
+  <data name="Octagon" xml:space="preserve">
+    <value>Octogone</value>
+  </data>
+  <data name="Office live viewer" xml:space="preserve">
+    <value>Visionneuse Office en direct</value>
+  </data>
+  <data name="Offset" xml:space="preserve">
+    <value>Décalage</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="On Click" xml:space="preserve">
+    <value>Au clic</value>
+  </data>
+  <data name="On Mouse Click" xml:space="preserve">
+    <value>Manuellement</value>
+  </data>
+  <data name="OneNote section" xml:space="preserve">
+    <value>Section OneNote</value>
+  </data>
+  <data name="Only http, https and mailto addresses can be opened." xml:space="preserve">
+    <value>Seules les adresses http, https et mailto peuvent être ouvertes.</value>
+  </data>
+  <data name="Only PNG, JPEG, GIF and BMP pictures can be inserted." xml:space="preserve">
+    <value>Seules les images PNG, JPEG, GIF et BMP peuvent être insérées.</value>
+  </data>
+  <data name="Only the active sheet &quot;{0}&quot; is saved. {1} files cannot hold several sheets." xml:space="preserve">
+    <value>Seule la feuille active « {0} » est enregistrée. Les fichiers {1} ne peuvent pas contenir plusieurs feuilles.</value>
+  </data>
+  <data name="Only the first {0} cells are printed." xml:space="preserve">
+    <value>Seules les {0} premières cellules sont imprimées.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="OpenDocument Text" xml:space="preserve">
+    <value>Texte OpenDocument</value>
+  </data>
+  <data name="Operator" xml:space="preserve">
+    <value>Opérateur</value>
+  </data>
+  <data name="Or" xml:space="preserve">
+    <value>Ou</value>
+  </data>
+  <data name="Orange" xml:space="preserve">
+    <value>Orange</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>Ordre</value>
+  </data>
+  <data name="Orientation" xml:space="preserve">
+    <value>Orientation</value>
+  </data>
+  <data name="other content" xml:space="preserve">
+    <value>autre contenu</value>
+  </data>
+  <data name="Outline Color" xml:space="preserve">
+    <value>Couleur du contour</value>
+  </data>
+  <data name="Outside Borders" xml:space="preserve">
+    <value>Bordures extérieures</value>
+  </data>
+  <data name="Oval" xml:space="preserve">
+    <value>Ovale</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>Page</value>
+  </data>
+  <data name="Page Break" xml:space="preserve">
+    <value>Saut de page</value>
+  </data>
+  <data name="Page break before" xml:space="preserve">
+    <value>Saut de page avant</value>
+  </data>
+  <data name="Page List" xml:space="preserve">
+    <value>Liste des pages</value>
+  </data>
+  <data name="Page Number" xml:space="preserve">
+    <value>Numéro de page</value>
+  </data>
+  <data name="Page Setup" xml:space="preserve">
+    <value>Mise en page</value>
+  </data>
+  <data name="Page title" xml:space="preserve">
+    <value>Titre de la page</value>
+  </data>
+  <data name="Page x of y" xml:space="preserve">
+    <value>Page x sur y</value>
+  </data>
+  <data name="Page {0} of {1}" xml:space="preserve">
+    <value>Page {0} sur {1}</value>
+  </data>
+  <data name="Pages" xml:space="preserve">
+    <value>Pages</value>
+  </data>
+  <data name="Pages / sheets" xml:space="preserve">
+    <value>Pages / feuilles</value>
+  </data>
+  <data name="Paper" xml:space="preserve">
+    <value>Papier</value>
+  </data>
+  <data name="Paper size" xml:space="preserve">
+    <value>Taille du papier</value>
+  </data>
+  <data name="Paragraph" xml:space="preserve">
+    <value>Paragraphe</value>
+  </data>
+  <data name="paragraph formatting" xml:space="preserve">
+    <value>mise en forme des paragraphes</value>
+  </data>
+  <data name="Paragraph {0}" xml:space="preserve">
+    <value>Paragraphe {0}</value>
+  </data>
+  <data name="Paragraph..." xml:space="preserve">
+    <value>Paragraphe...</value>
+  </data>
+  <data name="Parallelogram" xml:space="preserve">
+    <value>Parallélogramme</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>Coller</value>
+  </data>
+  <data name="Paste Values" xml:space="preserve">
+    <value>Coller les valeurs</value>
+  </data>
+  <data name="Pause timer" xml:space="preserve">
+    <value>Suspendre le minuteur</value>
+  </data>
+  <data name="Pens" xml:space="preserve">
+    <value>Stylos</value>
+  </data>
+  <data name="Pentagon Arrow" xml:space="preserve">
+    <value>Flèche pentagone</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>Pourcentage</value>
+  </data>
+  <data name="Percent Style" xml:space="preserve">
+    <value>Style de pourcentage</value>
+  </data>
+  <data name="Percentage" xml:space="preserve">
+    <value>Pourcentage</value>
+  </data>
+  <data name="Picture" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="Picture Tools" xml:space="preserve">
+    <value>Outils Image</value>
+  </data>
+  <data name="Pictures" xml:space="preserve">
+    <value>Images</value>
+  </data>
+  <data name="_pictures" xml:space="preserve">
+    <value>images</value>
+  </data>
+  <data name="Pie" xml:space="preserve">
+    <value>Secteurs</value>
+  </data>
+  <data name="Place in this document" xml:space="preserve">
+    <value>Emplacement dans ce document</value>
+  </data>
+  <data name="Plain Text" xml:space="preserve">
+    <value>Texte brut</value>
+  </data>
+  <data name="Portrait" xml:space="preserve">
+    <value>Portrait</value>
+  </data>
+  <data name="PowerPoint Presentation" xml:space="preserve">
+    <value>Présentation PowerPoint</value>
+  </data>
+  <data name="Presentation" xml:space="preserve">
+    <value>Présentation</value>
+  </data>
+  <data name="Presenter View" xml:space="preserve">
+    <value>Mode Présentateur</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Aperçu</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Précédent</value>
+  </data>
+  <data name="Previous row" xml:space="preserve">
+    <value>Ligne précédente</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>Imprimer</value>
+  </data>
+  <data name="Print Layout" xml:space="preserve">
+    <value>Page</value>
+  </data>
+  <data name="Print Page" xml:space="preserve">
+    <value>Imprimer la page</value>
+  </data>
+  <data name="Promote Subpage" xml:space="preserve">
+    <value>Promouvoir la sous-page</value>
+  </data>
+  <data name="Properties..." xml:space="preserve">
+    <value>Propriétés...</value>
+  </data>
+  <data name="Purple" xml:space="preserve">
+    <value>Violet</value>
+  </data>
+  <data name="Quick Access Toolbar" xml:space="preserve">
+    <value>Barre d'outils Accès rapide</value>
+  </data>
+  <data name="Random Bars" xml:space="preserve">
+    <value>Barres aléatoires</value>
+  </data>
+  <data name="Rank" xml:space="preserve">
+    <value>Rang</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Évaluation</value>
+  </data>
+  <data name="Reapply" xml:space="preserve">
+    <value>Réappliquer</value>
+  </data>
+  <data name="Rectangle" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="Rectangles" xml:space="preserve">
+    <value>Rectangles</value>
+  </data>
+  <data name="Rectangular Callout" xml:space="preserve">
+    <value>Bulle rectangulaire</value>
+  </data>
+  <data name="Red" xml:space="preserve">
+    <value>Rouge</value>
+  </data>
+  <data name="Red - Yellow - Green" xml:space="preserve">
+    <value>Rouge - Jaune - Vert</value>
+  </data>
+  <data name="Red Pen" xml:space="preserve">
+    <value>Stylo rouge</value>
+  </data>
+  <data name="Red Text" xml:space="preserve">
+    <value>Texte rouge</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>Rétablir</value>
+  </data>
+  <data name="Reference is not valid." xml:space="preserve">
+    <value>La référence n'est pas valide.</value>
+  </data>
+  <data name="Reference:" xml:space="preserve">
+    <value>Référence :</value>
+  </data>
+  <data name="Refers to:" xml:space="preserve">
+    <value>Fait référence à :</value>
+  </data>
+  <data name="Regular expression" xml:space="preserve">
+    <value>Expression régulière</value>
+  </data>
+  <data name="Regular Pentagon" xml:space="preserve">
+    <value>Pentagone régulier</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Remove All Sections" xml:space="preserve">
+    <value>Supprimer toutes les sections</value>
+  </data>
+  <data name="Remove Footer" xml:space="preserve">
+    <value>Supprimer le pied de page</value>
+  </data>
+  <data name="Remove from Quick Access Toolbar" xml:space="preserve">
+    <value>Supprimer de la barre d'outils Accès rapide</value>
+  </data>
+  <data name="Remove Header" xml:space="preserve">
+    <value>Supprimer l'en-tête</value>
+  </data>
+  <data name="Remove Hyperlink" xml:space="preserve">
+    <value>Supprimer le lien hypertexte</value>
+  </data>
+  <data name="Remove Link" xml:space="preserve">
+    <value>Supprimer le lien</value>
+  </data>
+  <data name="Remove Section" xml:space="preserve">
+    <value>Supprimer la section</value>
+  </data>
+  <data name="Remove Section &amp; Slides" xml:space="preserve">
+    <value>Supprimer la section et les diapositives</value>
+  </data>
+  <data name="Remove series" xml:space="preserve">
+    <value>Supprimer la série</value>
+  </data>
+  <data name="Remove Space After Paragraph" xml:space="preserve">
+    <value>Supprimer l'espace après le paragraphe</value>
+  </data>
+  <data name="Remove Space Before Paragraph" xml:space="preserve">
+    <value>Supprimer l'espace avant le paragraphe</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="Rename Section" xml:space="preserve">
+    <value>Renommer la section</value>
+  </data>
+  <data name="Rename Sheet" xml:space="preserve">
+    <value>Renommer la feuille</value>
+  </data>
+  <data name="Replace" xml:space="preserve">
+    <value>Remplacer</value>
+  </data>
+  <data name="Replace All" xml:space="preserve">
+    <value>Remplacer tout</value>
+  </data>
+  <data name="_Replace all" xml:space="preserve">
+    <value>Remplacer tout</value>
+  </data>
+  <data name="Replace with:" xml:space="preserve">
+    <value>Remplacer par :</value>
+  </data>
+  <data name="Replace..." xml:space="preserve">
+    <value>Remplacer...</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Réinitialiser</value>
+  </data>
+  <data name="Reset Size" xml:space="preserve">
+    <value>Rétablir la taille</value>
+  </data>
+  <data name="Restart timer" xml:space="preserve">
+    <value>Redémarrer le minuteur</value>
+  </data>
+  <data name="Resume timer" xml:space="preserve">
+    <value>Reprendre le minuteur</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Réessayer</value>
+  </data>
+  <data name="Reverse Icon Order" xml:space="preserve">
+    <value>Inverser l'ordre des icônes</value>
+  </data>
+  <data name="Ribbon" xml:space="preserve">
+    <value>Ruban</value>
+  </data>
+  <data name="Ribbon display options" xml:space="preserve">
+    <value>Options d'affichage du ruban</value>
+  </data>
+  <data name="Rich Text Format" xml:space="preserve">
+    <value>Texte mis en forme (RTF)</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>Droite</value>
+  </data>
+  <data name="Right Arrow" xml:space="preserve">
+    <value>Flèche droite</value>
+  </data>
+  <data name="Right Border" xml:space="preserve">
+    <value>Bordure droite</value>
+  </data>
+  <data name="Right Indent" xml:space="preserve">
+    <value>Retrait droit</value>
+  </data>
+  <data name="Right Triangle" xml:space="preserve">
+    <value>Triangle rectangle</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>Faire pivoter</value>
+  </data>
+  <data name="Rotate Left 90°" xml:space="preserve">
+    <value>Faire pivoter à gauche de 90°</value>
+  </data>
+  <data name="Rotate Right 90°" xml:space="preserve">
+    <value>Faire pivoter à droite de 90°</value>
+  </data>
+  <data name="Round Dot" xml:space="preserve">
+    <value>Pointillé rond</value>
+  </data>
+  <data name="Round Same Side Corner Rectangle" xml:space="preserve">
+    <value>Rectangle à coins arrondis du même côté</value>
+  </data>
+  <data name="Rounded Rectangle" xml:space="preserve">
+    <value>Rectangle à coins arrondis</value>
+  </data>
+  <data name="Rounded Rectangular Callout" xml:space="preserve">
+    <value>Bulle rectangulaire à coins arrondis</value>
+  </data>
+  <data name="Row" xml:space="preserve">
+    <value>Ligne</value>
+  </data>
+  <data name="Row Height" xml:space="preserve">
+    <value>Hauteur de ligne</value>
+  </data>
+  <data name="_Row height" xml:space="preserve">
+    <value>Hauteur de ligne</value>
+  </data>
+  <data name="Row Height..." xml:space="preserve">
+    <value>Hauteur de ligne...</value>
+  </data>
+  <data name="Row height:" xml:space="preserve">
+    <value>Hauteur de ligne :</value>
+  </data>
+  <data name="Rows" xml:space="preserve">
+    <value>Lignes</value>
+  </data>
+  <data name="Rows &amp; Columns" xml:space="preserve">
+    <value>Lignes et colonnes</value>
+  </data>
+  <data name="Rule" xml:space="preserve">
+    <value>Règle</value>
+  </data>
+  <data name="Ruler" xml:space="preserve">
+    <value>Règle</value>
+  </data>
+  <data name="Sample" xml:space="preserve">
+    <value>Exemple</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="Save as" xml:space="preserve">
+    <value>Enregistrer sous</value>
+  </data>
+  <data name="Save as {0}" xml:space="preserve">
+    <value>Enregistrer au format {0}</value>
+  </data>
+  <data name="Save it as a Word document to keep them?" xml:space="preserve">
+    <value>L'enregistrer en tant que document Word pour les conserver ?</value>
+  </data>
+  <data name="Scatter" xml:space="preserve">
+    <value>Nuages de points</value>
+  </data>
+  <data name="Scientific" xml:space="preserve">
+    <value>Scientifique</value>
+  </data>
+  <data name="ScreenTip:" xml:space="preserve">
+    <value>Info-bulle :</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Rechercher</value>
+  </data>
+  <data name="Search commands" xml:space="preserve">
+    <value>Rechercher des commandes</value>
+  </data>
+  <data name="Search for a function:" xml:space="preserve">
+    <value>Recherchez une fonction :</value>
+  </data>
+  <data name="Search Notebook" xml:space="preserve">
+    <value>Rechercher dans le bloc-notes</value>
+  </data>
+  <data name="Section" xml:space="preserve">
+    <value>Section</value>
+  </data>
+  <data name="Section 1" xml:space="preserve">
+    <value>Section 1</value>
+  </data>
+  <data name="Section name" xml:space="preserve">
+    <value>Nom de la section</value>
+  </data>
+  <data name="Section Tabs" xml:space="preserve">
+    <value>Onglets de section</value>
+  </data>
+  <data name="Sections" xml:space="preserve">
+    <value>Sections</value>
+  </data>
+  <data name="_sections" xml:space="preserve">
+    <value>sections</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Sélectionner</value>
+  </data>
+  <data name="Select a function:" xml:space="preserve">
+    <value>Sélectionnez une fonction :</value>
+  </data>
+  <data name="Select a Rule Type" xml:space="preserve">
+    <value>Sélectionnez un type de règle</value>
+  </data>
+  <data name="Select a shape and choose an effect to add an animation." xml:space="preserve">
+    <value>Sélectionnez une forme et choisissez un effet pour ajouter une animation.</value>
+  </data>
+  <data name="Select All" xml:space="preserve">
+    <value>Sélectionner tout</value>
+  </data>
+  <data name="_Select all" xml:space="preserve">
+    <value>Sélectionner tout</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>Sélection</value>
+  </data>
+  <data name="Send Backward" xml:space="preserve">
+    <value>Reculer</value>
+  </data>
+  <data name="Send to Back" xml:space="preserve">
+    <value>Mettre à l'arrière-plan</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>Séries</value>
+  </data>
+  <data name="Set Up" xml:space="preserve">
+    <value>Configurer</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Paramètres</value>
+  </data>
+  <data name="Shading" xml:space="preserve">
+    <value>Trame de fond</value>
+  </data>
+  <data name="Shape Fill" xml:space="preserve">
+    <value>Remplissage de forme</value>
+  </data>
+  <data name="Shape Outline" xml:space="preserve">
+    <value>Contour de forme</value>
+  </data>
+  <data name="Shapes" xml:space="preserve">
+    <value>Formes</value>
+  </data>
+  <data name="Sheet" xml:space="preserve">
+    <value>Feuille</value>
+  </data>
+  <data name="Sheet name" xml:space="preserve">
+    <value>Nom de la feuille</value>
+  </data>
+  <data name="Sheet name:" xml:space="preserve">
+    <value>Nom de la feuille :</value>
+  </data>
+  <data name="Sheet:" xml:space="preserve">
+    <value>Feuille :</value>
+  </data>
+  <data name="Sheets" xml:space="preserve">
+    <value>Feuilles</value>
+  </data>
+  <data name="Short Date" xml:space="preserve">
+    <value>Date courte</value>
+  </data>
+  <data name="Shortcuts" xml:space="preserve">
+    <value>Raccourcis</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Afficher</value>
+  </data>
+  <data name="Show Icon Only" xml:space="preserve">
+    <value>Afficher uniquement l'icône</value>
+  </data>
+  <data name="Show rules for this worksheet" xml:space="preserve">
+    <value>Afficher les règles de cette feuille</value>
+  </data>
+  <data name="Show Slide" xml:space="preserve">
+    <value>Afficher la diapositive</value>
+  </data>
+  <data name="_Show slide" xml:space="preserve">
+    <value>Afficher la diapositive</value>
+  </data>
+  <data name="Shrink font" xml:space="preserve">
+    <value>Réduire la police</value>
+  </data>
+  <data name="Simplified ribbon" xml:space="preserve">
+    <value>Ruban simplifié</value>
+  </data>
+  <data name="Single" xml:space="preserve">
+    <value>Simple</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Taille</value>
+  </data>
+  <data name="Slate" xml:space="preserve">
+    <value>Ardoise</value>
+  </data>
+  <data name="Slide" xml:space="preserve">
+    <value>Diapositive</value>
+  </data>
+  <data name="Slide editor" xml:space="preserve">
+    <value>Éditeur de diapositives</value>
+  </data>
+  <data name="Slide number" xml:space="preserve">
+    <value>Numéro de diapositive</value>
+  </data>
+  <data name="Slide Panel" xml:space="preserve">
+    <value>Volet des diapositives</value>
+  </data>
+  <data name="Slide Show" xml:space="preserve">
+    <value>Diaporama</value>
+  </data>
+  <data name="Slide Size" xml:space="preserve">
+    <value>Taille des diapositives</value>
+  </data>
+  <data name="_Slide size" xml:space="preserve">
+    <value>Taille des diapositives</value>
+  </data>
+  <data name="Slide {0} of {1}" xml:space="preserve">
+    <value>Diapositive {0} sur {1}</value>
+  </data>
+  <data name="Slides" xml:space="preserve">
+    <value>Diapositives</value>
+  </data>
+  <data name="Small caps" xml:space="preserve">
+    <value>Petites majuscules</value>
+  </data>
+  <data name="Smaller notes" xml:space="preserve">
+    <value>Notes plus petites</value>
+  </data>
+  <data name="Snip Single Corner Rectangle" xml:space="preserve">
+    <value>Rectangle à coin simple coupé</value>
+  </data>
+  <data name="Solid" xml:space="preserve">
+    <value>Continu</value>
+  </data>
+  <data name="Sort" xml:space="preserve">
+    <value>Trier</value>
+  </data>
+  <data name="Sort &amp; Filter" xml:space="preserve">
+    <value>Trier et filtrer</value>
+  </data>
+  <data name="Sort A to Z" xml:space="preserve">
+    <value>Trier de A à Z</value>
+  </data>
+  <data name="Sort by" xml:space="preserve">
+    <value>Trier par</value>
+  </data>
+  <data name="Sort Largest to Smallest" xml:space="preserve">
+    <value>Trier du plus grand au plus petit</value>
+  </data>
+  <data name="Sort Smallest to Largest" xml:space="preserve">
+    <value>Trier du plus petit au plus grand</value>
+  </data>
+  <data name="Sort Z to A" xml:space="preserve">
+    <value>Trier de Z à A</value>
+  </data>
+  <data name="Sort..." xml:space="preserve">
+    <value>Trier...</value>
+  </data>
+  <data name="Space after" xml:space="preserve">
+    <value>Espacement après</value>
+  </data>
+  <data name="Space before" xml:space="preserve">
+    <value>Espacement avant</value>
+  </data>
+  <data name="Spacing" xml:space="preserve">
+    <value>Espacement</value>
+  </data>
+  <data name="Spacing After" xml:space="preserve">
+    <value>Espacement après</value>
+  </data>
+  <data name="Spacing Before" xml:space="preserve">
+    <value>Espacement avant</value>
+  </data>
+  <data name="Special" xml:space="preserve">
+    <value>De 1re ligne</value>
+  </data>
+  <data name="Specific text: {0} {1}" xml:space="preserve">
+    <value>Texte spécifique : {0} {1}</value>
+  </data>
+  <data name="Split Cell" xml:space="preserve">
+    <value>Fractionner la cellule</value>
+  </data>
+  <data name="Spreadsheet" xml:space="preserve">
+    <value>Feuille de calcul</value>
+  </data>
+  <data name="Square Dot" xml:space="preserve">
+    <value>Pointillé carré</value>
+  </data>
+  <data name="Stacked" xml:space="preserve">
+    <value>Empilé</value>
+  </data>
+  <data name="Standard (4:3)" xml:space="preserve">
+    <value>Standard (4:3)</value>
+  </data>
+  <data name="Star: 5 Points" xml:space="preserve">
+    <value>Étoile à 5 branches</value>
+  </data>
+  <data name="Star: 6 Points" xml:space="preserve">
+    <value>Étoile à 6 branches</value>
+  </data>
+  <data name="Stars" xml:space="preserve">
+    <value>Étoiles</value>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>Début</value>
+  </data>
+  <data name="Start Slide Show" xml:space="preserve">
+    <value>Démarrer le diaporama</value>
+  </data>
+  <data name="Statistical" xml:space="preserve">
+    <value>Statistiques</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Arrêt</value>
+  </data>
+  <data name="Stop If True" xml:space="preserve">
+    <value>Interrompre si vrai</value>
+  </data>
+  <data name="Straight Connector" xml:space="preserve">
+    <value>Connecteur droit</value>
+  </data>
+  <data name="Strikethrough" xml:space="preserve">
+    <value>Barré</value>
+  </data>
+  <data name="Style" xml:space="preserve">
+    <value>Style</value>
+  </data>
+  <data name="Style Options" xml:space="preserve">
+    <value>Options de style</value>
+  </data>
+  <data name="Styles" xml:space="preserve">
+    <value>Styles</value>
+  </data>
+  <data name="_styles" xml:space="preserve">
+    <value>styles</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Objet</value>
+  </data>
+  <data name="Subscript" xml:space="preserve">
+    <value>Indice</value>
+  </data>
+  <data name="Sum" xml:space="preserve">
+    <value>Somme</value>
+  </data>
+  <data name="Sunset" xml:space="preserve">
+    <value>Coucher de soleil</value>
+  </data>
+  <data name="Superscript" xml:space="preserve">
+    <value>Exposant</value>
+  </data>
+  <data name="Symbol" xml:space="preserve">
+    <value>Symbole</value>
+  </data>
+  <data name="Symbols" xml:space="preserve">
+    <value>Symboles</value>
+  </data>
+  <data name="Tab Color" xml:space="preserve">
+    <value>Couleur d'onglet</value>
+  </data>
+  <data name="Tab Stop" xml:space="preserve">
+    <value>Tabulation</value>
+  </data>
+  <data name="Tab stops" xml:space="preserve">
+    <value>Tabulations</value>
+  </data>
+  <data name="Tabbed" xml:space="preserve">
+    <value>Avec onglets</value>
+  </data>
+  <data name="Table" xml:space="preserve">
+    <value>Tableau</value>
+  </data>
+  <data name="Table Design" xml:space="preserve">
+    <value>Création de tableau</value>
+  </data>
+  <data name="Table of Contents" xml:space="preserve">
+    <value>Table des matières</value>
+  </data>
+  <data name="Table Properties" xml:space="preserve">
+    <value>Propriétés du tableau</value>
+  </data>
+  <data name="_Table properties" xml:space="preserve">
+    <value>Propriétés du tableau</value>
+  </data>
+  <data name="Table Properties..." xml:space="preserve">
+    <value>Propriétés du tableau...</value>
+  </data>
+  <data name="Table Style" xml:space="preserve">
+    <value>Style de tableau</value>
+  </data>
+  <data name="Table Style Options" xml:space="preserve">
+    <value>Options de style de tableau</value>
+  </data>
+  <data name="Table Styles" xml:space="preserve">
+    <value>Styles de tableaux</value>
+  </data>
+  <data name="Table Tools" xml:space="preserve">
+    <value>Outils de tableau</value>
+  </data>
+  <data name="Tables" xml:space="preserve">
+    <value>Tableaux</value>
+  </data>
+  <data name="_tables" xml:space="preserve">
+    <value>tableaux</value>
+  </data>
+  <data name="Teal" xml:space="preserve">
+    <value>Bleu-vert</value>
+  </data>
+  <data name="Templates" xml:space="preserve">
+    <value>Modèles</value>
+  </data>
+  <data name="Text" xml:space="preserve">
+    <value>Texte</value>
+  </data>
+  <data name="Text (Tab delimited)" xml:space="preserve">
+    <value>Texte (séparateur : tabulation)</value>
+  </data>
+  <data name="Text Box" xml:space="preserve">
+    <value>Zone de texte</value>
+  </data>
+  <data name="Text Filters" xml:space="preserve">
+    <value>Filtres textuels</value>
+  </data>
+  <data name="Text Highlight Color" xml:space="preserve">
+    <value>Couleur de surbrillance du texte</value>
+  </data>
+  <data name="Text length" xml:space="preserve">
+    <value>Longueur du texte</value>
+  </data>
+  <data name="Text that Contains..." xml:space="preserve">
+    <value>Texte qui contient...</value>
+  </data>
+  <data name="Text to display:" xml:space="preserve">
+    <value>Texte à afficher :</value>
+  </data>
+  <data name="The browser blocked the audience window. The slide show runs in this window." xml:space="preserve">
+    <value>Le navigateur a bloqué la fenêtre du public. Le diaporama s'exécute dans cette fenêtre.</value>
+  </data>
+  <data name="The browser does not allow reading the clipboard here. Use Ctrl+V to paste." xml:space="preserve">
+    <value>Le navigateur n'autorise pas la lecture du presse-papiers ici. Utilisez Ctrl+V pour coller.</value>
+  </data>
+  <data name="The clipboard content cannot be pasted." xml:space="preserve">
+    <value>Impossible de coller le contenu du presse-papiers.</value>
+  </data>
+  <data name="The clipboard content is too large to paste." xml:space="preserve">
+    <value>Le contenu du presse-papiers est trop volumineux pour être collé.</value>
+  </data>
+  <data name="The file could not be loaded and cannot be saved." xml:space="preserve">
+    <value>Le fichier n'a pas pu être chargé et ne peut pas être enregistré.</value>
+  </data>
+  <data name="The file is empty." xml:space="preserve">
+    <value>Le fichier est vide.</value>
+  </data>
+  <data name="The file is not a supported document." xml:space="preserve">
+    <value>Le fichier n'est pas un document pris en charge.</value>
+  </data>
+  <data name="The formula contains an error." xml:space="preserve">
+    <value>La formule contient une erreur.</value>
+  </data>
+  <data name="The margins leave no room for text." xml:space="preserve">
+    <value>Les marges ne laissent pas de place pour le texte.</value>
+  </data>
+  <data name="The name '{0}' already exists." xml:space="preserve">
+    <value>Le nom '{0}' existe déjà.</value>
+  </data>
+  <data name="The page file is missing." xml:space="preserve">
+    <value>Le fichier de la page est introuvable.</value>
+  </data>
+  <data name="The picture format is not supported." xml:space="preserve">
+    <value>Le format d'image n'est pas pris en charge.</value>
+  </data>
+  <data name="The search took too long; results are incomplete." xml:space="preserve">
+    <value>La recherche a pris trop de temps ; les résultats sont incomplets.</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Thème</value>
+  </data>
+  <data name="Theme Colors" xml:space="preserve">
+    <value>Couleurs du thème</value>
+  </data>
+  <data name="Themes" xml:space="preserve">
+    <value>Thèmes</value>
+  </data>
+  <data name="Then by" xml:space="preserve">
+    <value>Puis par</value>
+  </data>
+  <data name="There is no document to export." xml:space="preserve">
+    <value>Aucun document à exporter.</value>
+  </data>
+  <data name="Thick" xml:space="preserve">
+    <value>Épais</value>
+  </data>
+  <data name="Thick Outside Borders" xml:space="preserve">
+    <value>Bordure extérieure épaisse</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Épaisseur</value>
+  </data>
+  <data name="This document contains tracked changes. They are shown accepted; paragraphs you edit are saved without their marks." xml:space="preserve">
+    <value>Ce document contient des modifications suivies. Elles sont affichées comme acceptées ; les paragraphes que vous modifiez sont enregistrés sans leurs marques.</value>
+  </data>
+  <data name="This document format is not supported by the viewer." xml:space="preserve">
+    <value>Ce format de document n'est pas pris en charge par la visionneuse.</value>
+  </data>
+  <data name="This footer contains formatting or objects that will be replaced by plain text. Continue?" xml:space="preserve">
+    <value>Ce pied de page contient une mise en forme ou des objets qui seront remplacés par du texte brut. Continuer ?</value>
+  </data>
+  <data name="This header contains formatting or objects that will be replaced by plain text. Continue?" xml:space="preserve">
+    <value>Cet en-tête contient une mise en forme ou des objets qui seront remplacés par du texte brut. Continuer ?</value>
+  </data>
+  <data name="This month" xml:space="preserve">
+    <value>Ce mois-ci</value>
+  </data>
+  <data name="This notebook does not contain any cells." xml:space="preserve">
+    <value>Ce bloc-notes ne contient aucune cellule.</value>
+  </data>
+  <data name="This Page" xml:space="preserve">
+    <value>Cette page</value>
+  </data>
+  <data name="This page could not be read. It is shown read-only and saved unchanged: {0}" xml:space="preserve">
+    <value>Impossible de lire cette page. Elle est affichée en lecture seule et enregistrée sans modification : {0}</value>
+  </data>
+  <data name="This presentation has no notes master, so notes cannot be added to this slide." xml:space="preserve">
+    <value>Cette présentation n'a pas de masque des pages de notes ; impossible d'ajouter des notes à cette diapositive.</value>
+  </data>
+  <data name="This value doesn't match the data validation restrictions defined for this cell." xml:space="preserve">
+    <value>Cette valeur ne correspond pas aux restrictions de validation des données définies pour cette cellule.</value>
+  </data>
+  <data name="This week" xml:space="preserve">
+    <value>Cette semaine</value>
+  </data>
+  <data name="This workbook contains content such as conditional formatting, tables, charts or pivot tables whose references are not updated when rows, columns or sheet names change. Check them before you save." xml:space="preserve">
+    <value>Ce classeur contient du contenu, comme des mises en forme conditionnelles, des tableaux, des graphiques ou des tableaux croisés dynamiques, dont les références ne sont pas mises à jour lorsque des lignes, des colonnes ou des noms de feuilles changent. Vérifiez-les avant d'enregistrer.</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Heure</value>
+  </data>
+  <data name="Timing" xml:space="preserve">
+    <value>Minutage</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Titre</value>
+  </data>
+  <data name="To Do" xml:space="preserve">
+    <value>Tâche</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>Aujourd'hui</value>
+  </data>
+  <data name="Tomorrow" xml:space="preserve">
+    <value>Demain</value>
+  </data>
+  <data name="Toolbar" xml:space="preserve">
+    <value>Barre d'outils</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>Outils</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>Haut</value>
+  </data>
+  <data name="Top 10 Items..." xml:space="preserve">
+    <value>10 premiers éléments...</value>
+  </data>
+  <data name="Top 10%..." xml:space="preserve">
+    <value>10 % supérieurs...</value>
+  </data>
+  <data name="Top Align" xml:space="preserve">
+    <value>Aligner en haut</value>
+  </data>
+  <data name="Top Border" xml:space="preserve">
+    <value>Bordure supérieure</value>
+  </data>
+  <data name="Top/Bottom Rules" xml:space="preserve">
+    <value>Règles des valeurs plus/moins élevées</value>
+  </data>
+  <data name="Total Row" xml:space="preserve">
+    <value>Ligne Total</value>
+  </data>
+  <data name="Transition to This Slide" xml:space="preserve">
+    <value>Transition vers cette diapositive</value>
+  </data>
+  <data name="Transitions" xml:space="preserve">
+    <value>Transitions</value>
+  </data>
+  <data name="Trapezoid" xml:space="preserve">
+    <value>Trapèze</value>
+  </data>
+  <data name="Triangle" xml:space="preserve">
+    <value>Triangle</value>
+  </data>
+  <data name="Triangles" xml:space="preserve">
+    <value>Triangles</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Underline" xml:space="preserve">
+    <value>Souligné</value>
+  </data>
+  <data name="Underline style" xml:space="preserve">
+    <value>Style de soulignement</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Unfreeze Panes" xml:space="preserve">
+    <value>Libérer les volets</value>
+  </data>
+  <data name="Ungroup" xml:space="preserve">
+    <value>Dissocier</value>
+  </data>
+  <data name="Unhide" xml:space="preserve">
+    <value>Afficher</value>
+  </data>
+  <data name="Unhide Columns" xml:space="preserve">
+    <value>Afficher les colonnes</value>
+  </data>
+  <data name="Unhide Rows" xml:space="preserve">
+    <value>Afficher les lignes</value>
+  </data>
+  <data name="Unhide Sheet" xml:space="preserve">
+    <value>Afficher la feuille</value>
+  </data>
+  <data name="Unhide..." xml:space="preserve">
+    <value>Afficher...</value>
+  </data>
+  <data name="unique" xml:space="preserve">
+    <value>uniques</value>
+  </data>
+  <data name="Unique Values" xml:space="preserve">
+    <value>Valeurs uniques</value>
+  </data>
+  <data name="Unlock" xml:space="preserve">
+    <value>Déverrouiller</value>
+  </data>
+  <data name="Unmerge Cells" xml:space="preserve">
+    <value>Annuler la fusion des cellules</value>
+  </data>
+  <data name="Unsupported Format" xml:space="preserve">
+    <value>Format non pris en charge</value>
+  </data>
+  <data name="Untitled page" xml:space="preserve">
+    <value>Page sans titre</value>
+  </data>
+  <data name="Untitled Section" xml:space="preserve">
+    <value>Section sans titre</value>
+  </data>
+  <data name="Up Arrow" xml:space="preserve">
+    <value>Flèche vers le haut</value>
+  </data>
+  <data name="Update automatically" xml:space="preserve">
+    <value>Mise à jour automatique</value>
+  </data>
+  <data name="Update {0} to Match Selection" xml:space="preserve">
+    <value>Mettre à jour {0} pour correspondre à la sélection</value>
+  </data>
+  <data name="Use 1000 Separator (,)" xml:space="preserve">
+    <value>Utiliser le séparateur de milliers ( )</value>
+  </data>
+  <data name="Use a formula to determine which cells to format" xml:space="preserve">
+    <value>Utiliser une formule pour déterminer pour quelles cellules le format sera appliqué</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Valeur</value>
+  </data>
+  <data name="Values" xml:space="preserve">
+    <value>Valeurs</value>
+  </data>
+  <data name="Variants" xml:space="preserve">
+    <value>Variantes</value>
+  </data>
+  <data name="Vertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>Affichage</value>
+  </data>
+  <data name="Visible" xml:space="preserve">
+    <value>Visible</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Avertissement</value>
+  </data>
+  <data name="Wave" xml:space="preserve">
+    <value>Vague</value>
+  </data>
+  <data name="Web Layout" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="Web Page" xml:space="preserve">
+    <value>Page web</value>
+  </data>
+  <data name="Web page or e-mail address" xml:space="preserve">
+    <value>Page web ou adresse e-mail</value>
+  </data>
+  <data name="Weight" xml:space="preserve">
+    <value>Épaisseur</value>
+  </data>
+  <data name="Where is the data for your table?" xml:space="preserve">
+    <value>Où se trouvent les données de votre tableau ?</value>
+  </data>
+  <data name="White" xml:space="preserve">
+    <value>Blanc</value>
+  </data>
+  <data name="White - Red" xml:space="preserve">
+    <value>Blanc - Rouge</value>
+  </data>
+  <data name="Whole number" xml:space="preserve">
+    <value>Nombre entier</value>
+  </data>
+  <data name="Whole word" xml:space="preserve">
+    <value>Mot entier</value>
+  </data>
+  <data name="Wide" xml:space="preserve">
+    <value>Larges</value>
+  </data>
+  <data name="Widescreen (16:9)" xml:space="preserve">
+    <value>Grand écran (16:9)</value>
+  </data>
+  <data name="Widow/Orphan control" xml:space="preserve">
+    <value>Éviter veuves et orphelines</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Largeur</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>Fenêtre</value>
+  </data>
+  <data name="With Previous" xml:space="preserve">
+    <value>Avec la précédente</value>
+  </data>
+  <data name="Within:" xml:space="preserve">
+    <value>Dans :</value>
+  </data>
+  <data name="Word 97-2003 Document" xml:space="preserve">
+    <value>Document Word 97-2003</value>
+  </data>
+  <data name="Word Document" xml:space="preserve">
+    <value>Document Word</value>
+  </data>
+  <data name="Word Macro-Enabled Document" xml:space="preserve">
+    <value>Document Word prenant en charge les macros</value>
+  </data>
+  <data name="Word Macro-Enabled Template" xml:space="preserve">
+    <value>Modèle Word prenant en charge les macros</value>
+  </data>
+  <data name="Word Template" xml:space="preserve">
+    <value>Modèle Word</value>
+  </data>
+  <data name="Words" xml:space="preserve">
+    <value>Mots</value>
+  </data>
+  <data name="Words only" xml:space="preserve">
+    <value>Mots uniquement</value>
+  </data>
+  <data name="Workbook" xml:space="preserve">
+    <value>Classeur</value>
+  </data>
+  <data name="Wrap Text" xml:space="preserve">
+    <value>Renvoyer à la ligne automatiquement</value>
+  </data>
+  <data name="_Wrap text" xml:space="preserve">
+    <value>Renvoyer à la ligne automatiquement</value>
+  </data>
+  <data name="Yellow" xml:space="preserve">
+    <value>Jaune</value>
+  </data>
+  <data name="Yellow Fill with Dark Yellow Text" xml:space="preserve">
+    <value>Remplissage jaune avec texte jaune foncé</value>
+  </data>
+  <data name="Yellow Highlighter" xml:space="preserve">
+    <value>Surligneur jaune</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Oui</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>Hier</value>
+  </data>
+  <data name="Z to A" xml:space="preserve">
+    <value>Z à A</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>Zoom</value>
+  </data>
+  <data name="Zoom In" xml:space="preserve">
+    <value>Zoom avant</value>
+  </data>
+  <data name="Zoom Out" xml:space="preserve">
+    <value>Zoom arrière</value>
+  </data>
+  <data name="Zoom to Selection" xml:space="preserve">
+    <value>Zoom sur la sélection</value>
+  </data>
+  <data name="{0} cannot keep everything in this document: {1}." xml:space="preserve">
+    <value>{0} ne peut pas conserver tout le contenu de ce document : {1}.</value>
+  </data>
+  <data name="{0} of {1}" xml:space="preserve">
+    <value>{0} sur {1}</value>
+  </data>
+  <data name="{0} replacement made" xml:space="preserve">
+    <value>{0} remplacement effectué</value>
+  </data>
+  <data name="{0} replacements made" xml:space="preserve">
+    <value>{0} remplacements effectués</value>
+  </data>
+  <data name="{0} word" xml:space="preserve">
+    <value>{0} mot</value>
+  </data>
+  <data name="{0} words" xml:space="preserve">
+    <value>{0} mots</value>
+  </data>
+  <data name="{0} {1}{2}" xml:space="preserve">
+    <value>{0} {1}{2}</value>
+  </data>
+</root>
